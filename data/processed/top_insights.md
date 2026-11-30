@@ -4,28 +4,28 @@
 
 | player | pos | club | price | top own% | global% | captain # |
 |---|---|---|---|---|---|---|
-| Sasha Vezenkov | F | OLY | 20.0 | 33 | 51 | 71 |
-| Kenan Kamenjas | C | KBA | 6.2 | 33 | 32 | 0 |
-| Theo Maledon | G | RMB | 13.8 | 30 | 29 | 7 |
-| Moses Wright | C | MIL | 14.2 | 24 | 13 | 21 |
+| Sasha Vezenkov | F | OLY | 20.0 | 33 | 52 | 71 |
+| Kenan Kamenjas | C | KBA | 6.2 | 33 | 30 | 0 |
+| Theo Maledon | G | RMB | 13.8 | 30 | 30 | 7 |
+| Moses Wright | C | MIL | 14.2 | 24 | 14 | 21 |
 | Nadir Hifi | G | PBB | 16.6 | 24 | 19 | 0 |
-| Ibon Navarro | H | CZV | 6.8 | 19 | 21 | 0 |
-| Collin Malcolm | F | EFS | 10.2 | 15 | 18 | 0 |
+| Ibon Navarro | H | CZV | 6.8 | 19 | 15 | 0 |
+| Collin Malcolm | F | EFS | 10.2 | 15 | 16 | 0 |
 | Giampaolo Ricci | F | MIL | 4.0 | 12 | 6 | 0 |
-| Tyson Carter | G | CZV | 8.9 | 12 | 20 | 0 |
-| DaQuan Jeffries | F | BJK | 7.4 | 10 | 4 | 0 |
-| TJ Shorts | G | VBC | 17.1 | 9 | 17 | 0 |
-| Scottie Wilbekin | G | BJK | 9.6 | 9 | 9 | 0 |
-| Yam Madar | G | MTA | 11.0 | 8 | 8 | 0 |
-| Aliou Diarra | C | VIR | 11.4 | 7 | 26 | 1 |
-| Duane Washington | G | BAY | 11.1 | 7 | 11 | 0 |
-| Kendrick Nunn | G | PAO | 15.2 | 7 | 16 | 0 |
-| Dario Saric | F | EFS | 14.6 | 5 | 6 | 0 |
+| Tyson Carter | G | CZV | 8.9 | 12 | 15 | 0 |
+| DaQuan Jeffries | F | BJK | 7.4 | 10 | 3 | 0 |
+| TJ Shorts | G | VBC | 17.1 | 9 | 16 | 0 |
+| Scottie Wilbekin | G | BJK | 9.6 | 9 | 8 | 0 |
+| Yam Madar | G | MTA | 11.0 | 8 | 9 | 0 |
+| Aliou Diarra | C | VIR | 11.4 | 7 | 29 | 1 |
+| Duane Washington | G | BAY | 11.1 | 7 | 10 | 0 |
+| Kendrick Nunn | G | PAO | 15.2 | 7 | 15 | 0 |
+| Dario Saric | F | EFS | 14.6 | 5 | 5 | 0 |
 | Joel Parra | F | BAR | 7.8 | 5 | 8 | 0 |
-| Andres Feliz | G | RMB | 9.6 | 5 | 16 | 0 |
+| Andres Feliz | G | RMB | 9.6 | 5 | 17 | 0 |
 | Azuolas Tubelis | F | ZAL | 13.4 | 5 | 22 | 0 |
 
-**Most over-owned by the elite vs the crowd** (where their edge is): Moses Wright (+11 pp), DaQuan Jeffries (+6 pp), Giampaolo Ricci (+6 pp), Nadir Hifi (+5 pp), Metecan Birsen (+2 pp), Theo Maledon (+1 pp), Kenan Kamenjas (+1 pp), Pedro Martinez (+1 pp)
+**Most over-owned by the elite vs the crowd** (where their edge is): Moses Wright (+10 pp), DaQuan Jeffries (+7 pp), Giampaolo Ricci (+6 pp), Nadir Hifi (+5 pp), Ibon Navarro (+4 pp), Kenan Kamenjas (+3 pp), Metecan Birsen (+2 pp), Pedro Martinez (+1 pp)
 
 ## Captain choices (top 3 per matchday)
 - MD1: Sasha Vezenkov (183), Jonas Valanciunas (31), Mathias Lessort (26)
@@ -59,7 +59,7 @@
 - MD11: IN Joan Penarroya (106), Nikola Tanaskovic (40), Carlik Jones (37), Collin Malcolm (32) · OUT Saras Jasikevicius (136), Mouhamed Faye (38), Yam Madar (27), Kostas Papanikolaou (26)
 - MD12: IN Theo Maledon (120), Kenan Kamenjas (84), Saras Jasikevicius (80), Tomas Masiulis (62) · OUT Joan Penarroya (119), Aliou Diarra (44), TJ Shorts (36), Nikola Tanaskovic (33)
 - MD13: IN Pablo Laso (52), Kenan Kamenjas (37), TJ Shorts (33), Anton Gavel (30) · OUT Saras Jasikevicius (66), Andres Feliz (57), Tomas Masiulis (51), Alberto Abalde (40)
-- MD14: IN Moses Wright (70), Ibon Navarro (57), Nadir Hifi (52), Tyson Carter (33) · OUT Elijah Bryant (40), Carlik Jones (39), Aliou Diarra (39), Pablo Laso (36)
+- MD14: IN Moses Wright (70), Ibon Navarro (57), Nadir Hifi (52), Tyson Carter (33) · OUT Elijah Bryant (40), Aliou Diarra (39), Carlik Jones (39), Pablo Laso (36)
 
 ## In-round management
 - Field players promoted from the bench during the round: MD1: 34%, MD2: 37%, MD3: 40%, MD4: 38%, MD5: 38%, MD6: 38%, MD7: 39%, MD8: 36%, MD9: 37%, MD10: 33%, MD11: 34%, MD12: 35%, MD13: 26%, MD14: 22%

@@ -3,8 +3,9 @@
 No drift flags.
 
 learn: train R4-R12, hold-out R13, R14
-- new core: hold-out MAE R13 6.65, R14 6.22 vs current 6.69, 6.29 (gain +0.06, every round)
-→ ADOPTED 'new core' (gain +0.06 on every hold-out round)
+- new core: hold-out MAE R13 6.65, R14 6.22 vs current 6.65, 6.22 (gain +0.00)
+→ kept current core
+- shadow challenger 202611131616 ('new core', since R11) - would be promoted after 3 straight newest-round wins
 - kept bias layer (9 segment(s)): hold-out mean |bias| 0.18 → 0.17, RMSE +0.006
 - kept tier layer (3 segment(s)): hold-out segment |bias| R13 1.12 → 1.24, R14 0.66 → 0.57, RMSE +0.027
 - sd scale kept at 1.096 (hold-out 80% band 83%; candidate ×1.088 → 83%)

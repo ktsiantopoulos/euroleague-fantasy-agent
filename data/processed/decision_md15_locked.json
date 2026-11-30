@@ -1,6 +1,6 @@
 {
  "matchday": 15,
- "frozen_utc": "2026-11-26T10:12:08Z",
+ "frozen_utc": "2026-11-30T19:54:47Z",
  "lock_utc": "2026-12-03T17:29:00Z",
  "budget": 115.7,
  "trades_left": 4,
@@ -18,7 +18,7 @@
   "7217"
  ],
  "hold": {
-  "expected": 156.3,
+  "expected": 154.4,
   "captain": "Sasha Vezenkov",
   "squad": [
    {
@@ -27,7 +27,7 @@
     "pos": "Forward",
     "role": "starter",
     "captain": true,
-    "md_pts": 28.56,
+    "md_pts": 28.46,
     "md_sd": 9.22
    },
    {
@@ -36,7 +36,7 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 20.18,
+    "md_pts": 20.08,
     "md_sd": 10.17
    },
    {
@@ -45,7 +45,7 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 19.32,
+    "md_pts": 19.35,
     "md_sd": 10.16
    },
    {
@@ -54,7 +54,7 @@
     "pos": "Center",
     "role": "starter",
     "captain": false,
-    "md_pts": 17.31,
+    "md_pts": 17.3,
     "md_sd": 11.08
    },
    {
@@ -63,7 +63,7 @@
     "pos": "Forward",
     "role": "starter",
     "captain": false,
-    "md_pts": 13.09,
+    "md_pts": 13.07,
     "md_sd": 7.26
    },
    {
@@ -72,7 +72,7 @@
     "pos": "Forward",
     "role": "sixth",
     "captain": false,
-    "md_pts": 12.34,
+    "md_pts": 12.4,
     "md_sd": 8.07
    },
    {
@@ -90,7 +90,7 @@
     "pos": "Guard",
     "role": "bench",
     "captain": false,
-    "md_pts": 10.22,
+    "md_pts": 10.18,
     "md_sd": 9.53
    },
    {
@@ -99,7 +99,7 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 10.07,
+    "md_pts": 10.09,
     "md_sd": 7.45
    },
    {
@@ -108,7 +108,7 @@
     "pos": "Guard",
     "role": "bench",
     "captain": false,
-    "md_pts": 6.05,
+    "md_pts": 6.02,
     "md_sd": 5.41
    },
    {
@@ -117,13 +117,13 @@
     "pos": "Head Coach",
     "role": "coach",
     "captain": false,
-    "md_pts": -2.11,
+    "md_pts": -3.72,
     "md_sd": 13.15
    }
   ]
  },
  "best": {
-  "expected": 172.0,
+  "expected": 170.5,
   "captain": "Sasha Vezenkov",
   "squad": [
    {
@@ -132,7 +132,7 @@
     "pos": "Forward",
     "role": "starter",
     "captain": true,
-    "md_pts": 28.56,
+    "md_pts": 28.46,
     "md_sd": 9.22
    },
    {
@@ -141,7 +141,7 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 20.18,
+    "md_pts": 20.08,
     "md_sd": 10.17
    },
    {
@@ -150,35 +150,44 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 19.32,
+    "md_pts": 19.35,
     "md_sd": 10.16
    },
    {
-    "platform_id": "3843",
-    "name": "Moses Wright",
+    "platform_id": "7424",
+    "name": "Aliou Diarra",
     "pos": "Center",
     "role": "starter",
     "captain": false,
-    "md_pts": 17.31,
-    "md_sd": 11.08
-   },
-   {
-    "platform_id": "3851",
-    "name": "Andres Feliz",
-    "pos": "Guard",
-    "role": "starter",
-    "captain": false,
-    "md_pts": 15.18,
-    "md_sd": 9.86
+    "md_pts": 17.44,
+    "md_sd": 7.33
    },
    {
     "platform_id": "3957",
     "name": "Oscar Da Silva",
     "pos": "Forward",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 12.4,
+    "md_sd": 8.07
+   },
+   {
+    "platform_id": "3838",
+    "name": "Collin Malcolm",
+    "pos": "Forward",
     "role": "sixth",
     "captain": false,
-    "md_pts": 12.34,
-    "md_sd": 8.07
+    "md_pts": 13.07,
+    "md_sd": 7.26
+   },
+   {
+    "platform_id": "4360",
+    "name": "Evan Fournier",
+    "pos": "Guard",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 15.77,
+    "md_sd": 9.87
    },
    {
     "platform_id": "8993",
@@ -186,7 +195,7 @@
     "pos": "Guard",
     "role": "bench",
     "captain": false,
-    "md_pts": 12.89,
+    "md_pts": 12.84,
     "md_sd": 9.23
    },
    {
@@ -204,41 +213,32 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 10.07,
+    "md_pts": 10.09,
     "md_sd": 7.45
    },
    {
-    "platform_id": "3936",
-    "name": "Nikos Rogkavopoulos",
-    "pos": "Forward",
-    "role": "bench",
-    "captain": false,
-    "md_pts": 7.28,
-    "md_sd": 8.61
-   },
-   {
-    "platform_id": "4172",
-    "name": "Dimitris Itoudis",
+    "platform_id": "3964",
+    "name": "Alex Mumbru",
     "pos": "Head Coach",
     "role": "coach",
     "captain": false,
-    "md_pts": 9.58,
+    "md_pts": 6.05,
     "md_sd": 13.15
    }
   ],
   "trades_out": [
-   "Collin Malcolm",
    "Vanja Marinkovic",
+   "Moses Wright",
    "Tyson Carter",
    "Ibon Navarro"
   ],
   "trades_in": [
-   "Andres Feliz",
+   "Aliou Diarra",
+   "Evan Fournier",
    "Cory Joseph",
-   "Dimitris Itoudis",
-   "Nikos Rogkavopoulos"
+   "Alex Mumbru"
   ],
-  "price_gain": -0.12
+  "price_gain": 0.09
  },
  "params": {
   "w_minutes": [
@@ -275,7 +275,7 @@
  },
  "variant": {
   "mu_price": 8.0,
-  "expected": 171.5,
+  "expected": 172.2,
   "captain": "Sasha Vezenkov",
   "squad": [
    {
@@ -284,7 +284,7 @@
     "pos": "Forward",
     "role": "starter",
     "captain": true,
-    "md_pts": 28.56,
+    "md_pts": 28.46,
     "md_sd": 9.22
    },
    {
@@ -293,7 +293,7 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 20.18,
+    "md_pts": 20.08,
     "md_sd": 10.17
    },
    {
@@ -302,7 +302,7 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 19.32,
+    "md_pts": 19.35,
     "md_sd": 10.16
    },
    {
@@ -311,7 +311,7 @@
     "pos": "Center",
     "role": "starter",
     "captain": false,
-    "md_pts": 17.31,
+    "md_pts": 17.3,
     "md_sd": 11.08
    },
    {
@@ -329,7 +329,7 @@
     "pos": "Forward",
     "role": "sixth",
     "captain": false,
-    "md_pts": 12.34,
+    "md_pts": 12.4,
     "md_sd": 8.07
    },
    {
@@ -338,7 +338,7 @@
     "pos": "Guard",
     "role": "bench",
     "captain": false,
-    "md_pts": 15.82,
+    "md_pts": 15.77,
     "md_sd": 9.87
    },
    {
@@ -347,7 +347,7 @@
     "pos": "Guard",
     "role": "bench",
     "captain": false,
-    "md_pts": 12.89,
+    "md_pts": 12.84,
     "md_sd": 9.23
    },
    {
@@ -356,7 +356,7 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 10.07,
+    "md_pts": 10.09,
     "md_sd": 7.45
    },
    {
@@ -365,7 +365,7 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 9.09,
+    "md_pts": 9.11,
     "md_sd": 7.42
    },
    {
@@ -374,14 +374,14 @@
     "pos": "Head Coach",
     "role": "coach",
     "captain": false,
-    "md_pts": 9.58,
+    "md_pts": 10.53,
     "md_sd": 13.15
    }
   ],
   "trades_out": [
-   "Collin Malcolm",
    "Vanja Marinkovic",
    "Tyson Carter",
+   "Collin Malcolm",
    "Ibon Navarro"
   ],
   "trades_in": [
@@ -390,6 +390,6 @@
    "Dimitris Itoudis",
    "Gabriele Procida"
   ],
-  "price_gain": 0.57
+  "price_gain": 0.56
  }
 }

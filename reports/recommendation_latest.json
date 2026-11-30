@@ -8,11 +8,11 @@
   "2026-12-03",
   "2026-12-04"
  ],
- "generated_utc": "2026-11-26T10:12:08Z",
+ "generated_utc": "2026-11-30T19:54:47Z",
  "team": "UnderTakers86",
  "budget": 115.7,
  "trades_left": 4,
- "odds_games": 0,
+ "odds_games": 10,
  "kept": [],
  "market": {
   "mu_price": 0.0,
@@ -32,9 +32,9 @@
    ],
    "fitted": true
   },
-  "best_price_gain": -0.12,
-  "hold_price_gain": -0.34,
-  "best_price_value": -0.0
+  "best_price_gain": 0.09,
+  "hold_price_gain": -0.35,
+  "best_price_value": 0.0
  },
  "baseline": {
   "label": "locked squad",
@@ -45,7 +45,7 @@
   "locked_known": true
  },
  "pending": {
-  "expected": 156.3,
+  "expected": 154.4,
   "cost": 115.2,
   "status": "Optimal (night-balance relaxed)",
   "captain": "Sasha Vezenkov",
@@ -57,16 +57,16 @@
     "pos": "Forward",
     "team": "OLY",
     "quotation": 20.1,
-    "dprice": 0.204,
-    "md_pts": 28.56,
-    "md_p90": 40.53,
+    "dprice": 0.196,
+    "md_pts": 28.46,
+    "md_p90": 40.44,
     "md_sd": 9.22,
     "elite_own": 33,
-    "why": "30 min proj (starter, last 31), 0.77 PIR/min over 14 g · T2 vs ASV (DvP +5.7, win 90%) → 28.2",
+    "why": "30 min proj (starter, last 31), 0.77 PIR/min over 14 g · T2 vs ASV (DvP +5.7, win 86%) → 28.1",
     "flags": "",
     "captain": true,
     "first_turn": 2,
-    "games_json": "[{\"turn\": 2, \"opp\": \"ASV\", \"home\": true, \"fp\": 28.19, \"sd\": 9.22, \"pw\": 0.897}]"
+    "games_json": "[{\"turn\": 2, \"opp\": \"ASV\", \"home\": true, \"fp\": 28.09, \"sd\": 9.22, \"pw\": 0.861}]"
    },
    {
     "role": "starter",
@@ -74,16 +74,16 @@
     "pos": "Guard",
     "team": "PBB",
     "quotation": 16.6,
-    "dprice": -0.102,
-    "md_pts": 20.18,
-    "md_p90": 33.34,
+    "dprice": -0.11,
+    "md_pts": 20.08,
+    "md_p90": 33.25,
     "md_sd": 10.17,
     "elite_own": 24,
-    "why": "25 min proj (starter, last 26), 0.70 PIR/min over 11 g · T1 @ MUN (DvP +5.2, win 51%) → 20.0",
+    "why": "25 min proj (starter, last 26), 0.70 PIR/min over 11 g · T1 @ MUN (DvP +5.2, win 46%) → 19.9",
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"MUN\", \"home\": false, \"fp\": 19.99, \"sd\": 10.17, \"pw\": 0.513}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"MUN\", \"home\": false, \"fp\": 19.89, \"sd\": 10.17, \"pw\": 0.464}]"
    },
    {
     "role": "starter",
@@ -91,16 +91,16 @@
     "pos": "Guard",
     "team": "RMB",
     "quotation": 13.9,
-    "dprice": -0.234,
-    "md_pts": 19.32,
-    "md_p90": 32.5,
+    "dprice": -0.232,
+    "md_pts": 19.35,
+    "md_p90": 32.54,
     "md_sd": 10.16,
     "elite_own": 30,
-    "why": "22 min proj (starter, last 19), 0.80 PIR/min over 12 g · T1 vs BAR (DvP -0.9, win 71%) → 19.1",
+    "why": "22 min proj (starter, last 19), 0.80 PIR/min over 12 g · T1 vs BAR (DvP -0.9, win 73%) → 19.1",
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"BAR\", \"home\": true, \"fp\": 19.09, \"sd\": 10.16, \"pw\": 0.709}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"BAR\", \"home\": true, \"fp\": 19.12, \"sd\": 10.16, \"pw\": 0.73}]"
    },
    {
     "role": "starter",
@@ -109,7 +109,7 @@
     "team": "MIL",
     "quotation": 15.1,
     "dprice": -0.02,
-    "md_pts": 17.31,
+    "md_pts": 17.3,
     "md_p90": 31.64,
     "md_sd": 11.08,
     "elite_own": 24,
@@ -117,7 +117,7 @@
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"HTA\", \"home\": false, \"fp\": 17.15, \"sd\": 11.08, \"pw\": 0.288}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"HTA\", \"home\": false, \"fp\": 17.14, \"sd\": 11.08, \"pw\": 0.287}]"
    },
    {
     "role": "starter",
@@ -125,16 +125,16 @@
     "pos": "Forward",
     "team": "EFS",
     "quotation": 10.2,
-    "dprice": -0.056,
-    "md_pts": 13.09,
-    "md_p90": 22.45,
+    "dprice": -0.057,
+    "md_pts": 13.07,
+    "md_p90": 22.43,
     "md_sd": 7.26,
     "elite_own": 15,
-    "why": "23 min proj (bench, last 21), 0.51 PIR/min over 14 g · T1 vs PAM (DvP +0.9, win 44%) → 13.0",
+    "why": "23 min proj (bench, last 21), 0.51 PIR/min over 14 g · T1 vs PAM (DvP +0.9, win 43%) → 13.0",
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"PAM\", \"home\": true, \"fp\": 13.01, \"sd\": 7.26, \"pw\": 0.441}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"PAM\", \"home\": true, \"fp\": 12.99, \"sd\": 7.26, \"pw\": 0.427}]"
    },
    {
     "role": "sixth",
@@ -142,16 +142,16 @@
     "pos": "Forward",
     "team": "BAY",
     "quotation": 8.2,
-    "dprice": 0.135,
-    "md_pts": 12.34,
-    "md_p90": 22.7,
+    "dprice": 0.14,
+    "md_pts": 12.4,
+    "md_p90": 22.76,
     "md_sd": 8.07,
     "elite_own": 1,
-    "why": "19 min proj (bench, last 17), 0.53 PIR/min over 12 g · T1 vs PRS (DvP +0.9, win 49%) → 12.3",
+    "why": "19 min proj (bench, last 17), 0.53 PIR/min over 12 g · T1 vs PRS (DvP +0.9, win 54%) → 12.4",
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"PRS\", \"home\": true, \"fp\": 12.34, \"sd\": 8.07, \"pw\": 0.487}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"PRS\", \"home\": true, \"fp\": 12.4, \"sd\": 8.07, \"pw\": 0.536}]"
    },
    {
     "role": "bench",
@@ -161,14 +161,14 @@
     "quotation": 6.2,
     "dprice": -0.395,
     "md_pts": 11.76,
-    "md_p90": 23.28,
+    "md_p90": 23.29,
     "md_sd": 8.88,
     "elite_own": 33,
     "why": "21 min proj (starter, last 15), 0.55 PIR/min over 3 g · T1 vs TEL (DvP -1.0, win 50%) → 11.6",
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"TEL\", \"home\": true, \"fp\": 11.61, \"sd\": 8.88, \"pw\": 0.497}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"TEL\", \"home\": true, \"fp\": 11.61, \"sd\": 8.88, \"pw\": 0.505}]"
    },
    {
     "role": "bench",
@@ -176,16 +176,16 @@
     "pos": "Guard",
     "team": "CZV",
     "quotation": 8.5,
-    "dprice": -0.073,
-    "md_pts": 10.22,
-    "md_p90": 22.5,
+    "dprice": -0.076,
+    "md_pts": 10.18,
+    "md_p90": 22.46,
     "md_sd": 9.53,
     "elite_own": 12,
-    "why": "22 min proj (starter, last 16), 0.51 PIR/min over 14 g · T1 @ ULK (DvP -3.9, win 32%) → 10.2",
+    "why": "22 min proj (starter, last 16), 0.51 PIR/min over 14 g · T1 @ ULK (DvP -3.9, win 28%) → 10.1",
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"ULK\", \"home\": false, \"fp\": 10.17, \"sd\": 9.53, \"pw\": 0.318}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"ULK\", \"home\": false, \"fp\": 10.13, \"sd\": 9.53, \"pw\": 0.282}]"
    },
    {
     "role": "bench",
@@ -193,16 +193,16 @@
     "pos": "Forward",
     "team": "RMB",
     "quotation": 6.0,
-    "dprice": 0.133,
-    "md_pts": 10.07,
-    "md_p90": 19.63,
+    "dprice": 0.135,
+    "md_pts": 10.09,
+    "md_p90": 19.65,
     "md_sd": 7.45,
     "elite_own": 4,
-    "why": "21 min proj (starter, last 23), 0.43 PIR/min over 14 g · T1 vs BAR (DvP +0.4, win 71%) → 10.0",
+    "why": "21 min proj (starter, last 23), 0.43 PIR/min over 14 g · T1 vs BAR (DvP +0.4, win 73%) → 10.1",
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"BAR\", \"home\": true, \"fp\": 10.05, \"sd\": 7.45, \"pw\": 0.709}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"BAR\", \"home\": true, \"fp\": 10.07, \"sd\": 7.45, \"pw\": 0.73}]"
    },
    {
     "role": "bench",
@@ -210,16 +210,16 @@
     "pos": "Guard",
     "team": "PAR",
     "quotation": 4.3,
-    "dprice": 0.068,
-    "md_pts": 6.05,
-    "md_p90": 13.0,
+    "dprice": 0.066,
+    "md_pts": 6.02,
+    "md_p90": 12.97,
     "md_sd": 5.41,
     "elite_own": 1,
-    "why": "17 min proj (bench, last 12), 0.33 PIR/min over 5 g · T1 @ VIR (DvP -1.5, win 48%) → 6.1",
+    "why": "17 min proj (bench, last 12), 0.33 PIR/min over 5 g · T1 @ VIR (DvP -1.5, win 42%) → 6.0",
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"VIR\", \"home\": false, \"fp\": 6.05, \"sd\": 5.41, \"pw\": 0.485}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"VIR\", \"home\": false, \"fp\": 6.02, \"sd\": 5.41, \"pw\": 0.424}]"
    },
    {
     "role": "coach",
@@ -228,15 +228,15 @@
     "team": "CZV",
     "quotation": 6.1,
     "dprice": 0.0,
-    "md_pts": -2.11,
-    "md_p90": 14.88,
+    "md_pts": -3.72,
+    "md_p90": 13.26,
     "md_sd": 13.15,
     "elite_own": 19,
-    "why": "@ ULK: margin -6, win 32% → EV -2.1",
+    "why": "@ ULK: margin -8, win 28% → EV -3.7",
     "flags": "coach",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"ULK\", \"home\": false, \"fp\": -2.09, \"sd\": 12.0, \"pw\": 0.318}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"ULK\", \"home\": false, \"fp\": -3.69, \"sd\": 12.0, \"pw\": 0.282}]"
    }
   ],
   "differs": false
@@ -244,67 +244,67 @@
  "changes_vs_pending": {
   "remove": [
    {
-    "name": "Collin Malcolm",
-    "pos": "Forward",
-    "team": "EFS",
-    "price": 10.2,
-    "md_pts": 13.09
+    "name": "Moses Wright",
+    "pos": "Center",
+    "team": "MIL",
+    "price": 15.1,
+    "md_pts": 17.3
    },
    {
     "name": "Ibon Navarro",
     "pos": "Head Coach",
     "team": "CZV",
     "price": 6.1,
-    "md_pts": -2.11
+    "md_pts": -3.72
    },
    {
     "name": "Vanja Marinkovic",
     "pos": "Guard",
     "team": "PAR",
     "price": 4.3,
-    "md_pts": 6.05
+    "md_pts": 6.02
    },
    {
     "name": "Tyson Carter",
     "pos": "Guard",
     "team": "CZV",
     "price": 8.5,
-    "md_pts": 10.22
+    "md_pts": 10.18
    }
   ],
   "add": [
    {
-    "name": "Andres Feliz",
-    "pos": "Guard",
-    "team": "RMB",
-    "price": 10.1,
-    "md_pts": 15.18
-   },
-   {
-    "name": "Nikos Rogkavopoulos",
-    "pos": "Forward",
-    "team": "PAO",
-    "price": 4.7,
-    "md_pts": 7.28
-   },
-   {
-    "name": "Dimitris Itoudis",
+    "name": "Alex Mumbru",
     "pos": "Head Coach",
-    "team": "HTA",
-    "price": 6.7,
-    "md_pts": 9.58
+    "team": "VIR",
+    "price": 4.5,
+    "md_pts": 6.05
+   },
+   {
+    "name": "Evan Fournier",
+    "pos": "Guard",
+    "team": "OLY",
+    "price": 10.4,
+    "md_pts": 15.77
+   },
+   {
+    "name": "Aliou Diarra",
+    "pos": "Center",
+    "team": "VIR",
+    "price": 12.1,
+    "md_pts": 17.44
    },
    {
     "name": "Cory Joseph",
     "pos": "Guard",
     "team": "OLY",
     "price": 7.2,
-    "md_pts": 12.89
+    "md_pts": 12.84
    }
   ]
  },
  "hold": {
-  "expected": 156.3,
+  "expected": 154.4,
   "inround_gain": 0.0,
   "cost": 115.2,
   "status": "Optimal (night-balance relaxed)",
@@ -317,16 +317,16 @@
     "pos": "Forward",
     "team": "OLY",
     "quotation": 20.1,
-    "dprice": 0.204,
-    "md_pts": 28.56,
-    "md_p90": 40.53,
+    "dprice": 0.196,
+    "md_pts": 28.46,
+    "md_p90": 40.44,
     "md_sd": 9.22,
     "elite_own": 33,
-    "why": "30 min proj (starter, last 31), 0.77 PIR/min over 14 g · T2 vs ASV (DvP +5.7, win 90%) → 28.2",
+    "why": "30 min proj (starter, last 31), 0.77 PIR/min over 14 g · T2 vs ASV (DvP +5.7, win 86%) → 28.1",
     "flags": "",
     "captain": true,
     "first_turn": 2,
-    "games_json": "[{\"turn\": 2, \"opp\": \"ASV\", \"home\": true, \"fp\": 28.19, \"sd\": 9.22, \"pw\": 0.897}]"
+    "games_json": "[{\"turn\": 2, \"opp\": \"ASV\", \"home\": true, \"fp\": 28.09, \"sd\": 9.22, \"pw\": 0.861}]"
    },
    {
     "role": "starter",
@@ -334,16 +334,16 @@
     "pos": "Guard",
     "team": "PBB",
     "quotation": 16.6,
-    "dprice": -0.102,
-    "md_pts": 20.18,
-    "md_p90": 33.34,
+    "dprice": -0.11,
+    "md_pts": 20.08,
+    "md_p90": 33.25,
     "md_sd": 10.17,
     "elite_own": 24,
-    "why": "25 min proj (starter, last 26), 0.70 PIR/min over 11 g · T1 @ MUN (DvP +5.2, win 51%) → 20.0",
+    "why": "25 min proj (starter, last 26), 0.70 PIR/min over 11 g · T1 @ MUN (DvP +5.2, win 46%) → 19.9",
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"MUN\", \"home\": false, \"fp\": 19.99, \"sd\": 10.17, \"pw\": 0.513}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"MUN\", \"home\": false, \"fp\": 19.89, \"sd\": 10.17, \"pw\": 0.464}]"
    },
    {
     "role": "starter",
@@ -351,16 +351,16 @@
     "pos": "Guard",
     "team": "RMB",
     "quotation": 13.9,
-    "dprice": -0.234,
-    "md_pts": 19.32,
-    "md_p90": 32.5,
+    "dprice": -0.232,
+    "md_pts": 19.35,
+    "md_p90": 32.54,
     "md_sd": 10.16,
     "elite_own": 30,
-    "why": "22 min proj (starter, last 19), 0.80 PIR/min over 12 g · T1 vs BAR (DvP -0.9, win 71%) → 19.1",
+    "why": "22 min proj (starter, last 19), 0.80 PIR/min over 12 g · T1 vs BAR (DvP -0.9, win 73%) → 19.1",
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"BAR\", \"home\": true, \"fp\": 19.09, \"sd\": 10.16, \"pw\": 0.709}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"BAR\", \"home\": true, \"fp\": 19.12, \"sd\": 10.16, \"pw\": 0.73}]"
    },
    {
     "role": "starter",
@@ -369,7 +369,7 @@
     "team": "MIL",
     "quotation": 15.1,
     "dprice": -0.02,
-    "md_pts": 17.31,
+    "md_pts": 17.3,
     "md_p90": 31.64,
     "md_sd": 11.08,
     "elite_own": 24,
@@ -377,7 +377,7 @@
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"HTA\", \"home\": false, \"fp\": 17.15, \"sd\": 11.08, \"pw\": 0.288}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"HTA\", \"home\": false, \"fp\": 17.14, \"sd\": 11.08, \"pw\": 0.287}]"
    },
    {
     "role": "starter",
@@ -385,16 +385,16 @@
     "pos": "Forward",
     "team": "EFS",
     "quotation": 10.2,
-    "dprice": -0.056,
-    "md_pts": 13.09,
-    "md_p90": 22.45,
+    "dprice": -0.057,
+    "md_pts": 13.07,
+    "md_p90": 22.43,
     "md_sd": 7.26,
     "elite_own": 15,
-    "why": "23 min proj (bench, last 21), 0.51 PIR/min over 14 g · T1 vs PAM (DvP +0.9, win 44%) → 13.0",
+    "why": "23 min proj (bench, last 21), 0.51 PIR/min over 14 g · T1 vs PAM (DvP +0.9, win 43%) → 13.0",
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"PAM\", \"home\": true, \"fp\": 13.01, \"sd\": 7.26, \"pw\": 0.441}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"PAM\", \"home\": true, \"fp\": 12.99, \"sd\": 7.26, \"pw\": 0.427}]"
    },
    {
     "role": "sixth",
@@ -402,16 +402,16 @@
     "pos": "Forward",
     "team": "BAY",
     "quotation": 8.2,
-    "dprice": 0.135,
-    "md_pts": 12.34,
-    "md_p90": 22.7,
+    "dprice": 0.14,
+    "md_pts": 12.4,
+    "md_p90": 22.76,
     "md_sd": 8.07,
     "elite_own": 1,
-    "why": "19 min proj (bench, last 17), 0.53 PIR/min over 12 g · T1 vs PRS (DvP +0.9, win 49%) → 12.3",
+    "why": "19 min proj (bench, last 17), 0.53 PIR/min over 12 g · T1 vs PRS (DvP +0.9, win 54%) → 12.4",
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"PRS\", \"home\": true, \"fp\": 12.34, \"sd\": 8.07, \"pw\": 0.487}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"PRS\", \"home\": true, \"fp\": 12.4, \"sd\": 8.07, \"pw\": 0.536}]"
    },
    {
     "role": "bench",
@@ -421,14 +421,14 @@
     "quotation": 6.2,
     "dprice": -0.395,
     "md_pts": 11.76,
-    "md_p90": 23.28,
+    "md_p90": 23.29,
     "md_sd": 8.88,
     "elite_own": 33,
     "why": "21 min proj (starter, last 15), 0.55 PIR/min over 3 g · T1 vs TEL (DvP -1.0, win 50%) → 11.6",
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"TEL\", \"home\": true, \"fp\": 11.61, \"sd\": 8.88, \"pw\": 0.497}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"TEL\", \"home\": true, \"fp\": 11.61, \"sd\": 8.88, \"pw\": 0.505}]"
    },
    {
     "role": "bench",
@@ -436,16 +436,16 @@
     "pos": "Guard",
     "team": "CZV",
     "quotation": 8.5,
-    "dprice": -0.073,
-    "md_pts": 10.22,
-    "md_p90": 22.5,
+    "dprice": -0.076,
+    "md_pts": 10.18,
+    "md_p90": 22.46,
     "md_sd": 9.53,
     "elite_own": 12,
-    "why": "22 min proj (starter, last 16), 0.51 PIR/min over 14 g · T1 @ ULK (DvP -3.9, win 32%) → 10.2",
+    "why": "22 min proj (starter, last 16), 0.51 PIR/min over 14 g · T1 @ ULK (DvP -3.9, win 28%) → 10.1",
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"ULK\", \"home\": false, \"fp\": 10.17, \"sd\": 9.53, \"pw\": 0.318}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"ULK\", \"home\": false, \"fp\": 10.13, \"sd\": 9.53, \"pw\": 0.282}]"
    },
    {
     "role": "bench",
@@ -453,16 +453,16 @@
     "pos": "Forward",
     "team": "RMB",
     "quotation": 6.0,
-    "dprice": 0.133,
-    "md_pts": 10.07,
-    "md_p90": 19.63,
+    "dprice": 0.135,
+    "md_pts": 10.09,
+    "md_p90": 19.65,
     "md_sd": 7.45,
     "elite_own": 4,
-    "why": "21 min proj (starter, last 23), 0.43 PIR/min over 14 g · T1 vs BAR (DvP +0.4, win 71%) → 10.0",
+    "why": "21 min proj (starter, last 23), 0.43 PIR/min over 14 g · T1 vs BAR (DvP +0.4, win 73%) → 10.1",
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"BAR\", \"home\": true, \"fp\": 10.05, \"sd\": 7.45, \"pw\": 0.709}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"BAR\", \"home\": true, \"fp\": 10.07, \"sd\": 7.45, \"pw\": 0.73}]"
    },
    {
     "role": "bench",
@@ -470,16 +470,16 @@
     "pos": "Guard",
     "team": "PAR",
     "quotation": 4.3,
-    "dprice": 0.068,
-    "md_pts": 6.05,
-    "md_p90": 13.0,
+    "dprice": 0.066,
+    "md_pts": 6.02,
+    "md_p90": 12.97,
     "md_sd": 5.41,
     "elite_own": 1,
-    "why": "17 min proj (bench, last 12), 0.33 PIR/min over 5 g · T1 @ VIR (DvP -1.5, win 48%) → 6.1",
+    "why": "17 min proj (bench, last 12), 0.33 PIR/min over 5 g · T1 @ VIR (DvP -1.5, win 42%) → 6.0",
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"VIR\", \"home\": false, \"fp\": 6.05, \"sd\": 5.41, \"pw\": 0.485}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"VIR\", \"home\": false, \"fp\": 6.02, \"sd\": 5.41, \"pw\": 0.424}]"
    },
    {
     "role": "coach",
@@ -488,83 +488,83 @@
     "team": "CZV",
     "quotation": 6.1,
     "dprice": 0.0,
-    "md_pts": -2.11,
-    "md_p90": 14.88,
+    "md_pts": -3.72,
+    "md_p90": 13.26,
     "md_sd": 13.15,
     "elite_own": 19,
-    "why": "@ ULK: margin -6, win 32% → EV -2.1",
+    "why": "@ ULK: margin -8, win 28% → EV -3.7",
     "flags": "coach",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"ULK\", \"home\": false, \"fp\": -2.09, \"sd\": 12.0, \"pw\": 0.318}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"ULK\", \"home\": false, \"fp\": -3.69, \"sd\": 12.0, \"pw\": 0.282}]"
    }
   ]
  },
  "best": {
-  "expected": 172.0,
-  "inround_gain": 3.1,
-  "cost": 114.8,
+  "expected": 170.5,
+  "inround_gain": 2.2,
+  "cost": 115.4,
   "status": "Optimal",
   "captain": "Sasha Vezenkov",
-  "coach": "Dimitris Itoudis",
+  "coach": "Alex Mumbru",
   "trades_out": [
-   {
-    "name": "Collin Malcolm",
-    "pos": "Forward",
-    "team": "EFS",
-    "price": 10.2,
-    "md_pts": 13.09
-   },
    {
     "name": "Vanja Marinkovic",
     "pos": "Guard",
     "team": "PAR",
     "price": 4.3,
-    "md_pts": 6.05
+    "md_pts": 6.02
+   },
+   {
+    "name": "Moses Wright",
+    "pos": "Center",
+    "team": "MIL",
+    "price": 15.1,
+    "md_pts": 17.3
    },
    {
     "name": "Tyson Carter",
     "pos": "Guard",
     "team": "CZV",
     "price": 8.5,
-    "md_pts": 10.22
+    "md_pts": 10.18
    },
    {
     "name": "Ibon Navarro",
     "pos": "Head Coach",
     "team": "CZV",
     "price": 6.1,
-    "md_pts": -2.11
+    "md_pts": -3.72
    }
   ],
   "trades_in": [
    {
-    "name": "Andres Feliz",
+    "name": "Aliou Diarra",
+    "pos": "Center",
+    "team": "VIR",
+    "price": 12.1,
+    "md_pts": 17.44
+   },
+   {
+    "name": "Evan Fournier",
     "pos": "Guard",
-    "team": "RMB",
-    "price": 10.1,
-    "md_pts": 15.18
+    "team": "OLY",
+    "price": 10.4,
+    "md_pts": 15.77
    },
    {
     "name": "Cory Joseph",
     "pos": "Guard",
     "team": "OLY",
     "price": 7.2,
-    "md_pts": 12.89
+    "md_pts": 12.84
    },
    {
-    "name": "Dimitris Itoudis",
+    "name": "Alex Mumbru",
     "pos": "Head Coach",
-    "team": "HTA",
-    "price": 6.7,
-    "md_pts": 9.58
-   },
-   {
-    "name": "Nikos Rogkavopoulos",
-    "pos": "Forward",
-    "team": "PAO",
-    "price": 4.7,
-    "md_pts": 7.28
+    "team": "VIR",
+    "price": 4.5,
+    "md_pts": 6.05
    }
   ],
   "squad": [
@@ -574,16 +574,16 @@
     "pos": "Forward",
     "team": "OLY",
     "quotation": 20.1,
-    "dprice": 0.204,
-    "md_pts": 28.56,
-    "md_p90": 40.53,
+    "dprice": 0.196,
+    "md_pts": 28.46,
+    "md_p90": 40.44,
     "md_sd": 9.22,
     "elite_own": 33,
-    "why": "30 min proj (starter, last 31), 0.77 PIR/min over 14 g · T2 vs ASV (DvP +5.7, win 90%) → 28.2",
+    "why": "30 min proj (starter, last 31), 0.77 PIR/min over 14 g · T2 vs ASV (DvP +5.7, win 86%) → 28.1",
     "flags": "",
     "captain": true,
     "first_turn": 2,
-    "games_json": "[{\"turn\": 2, \"opp\": \"ASV\", \"home\": true, \"fp\": 28.19, \"sd\": 9.22, \"pw\": 0.897}]"
+    "games_json": "[{\"turn\": 2, \"opp\": \"ASV\", \"home\": true, \"fp\": 28.09, \"sd\": 9.22, \"pw\": 0.861}]"
    },
    {
     "role": "starter",
@@ -591,16 +591,16 @@
     "pos": "Guard",
     "team": "PBB",
     "quotation": 16.6,
-    "dprice": -0.102,
-    "md_pts": 20.18,
-    "md_p90": 33.34,
+    "dprice": -0.11,
+    "md_pts": 20.08,
+    "md_p90": 33.25,
     "md_sd": 10.17,
     "elite_own": 24,
-    "why": "25 min proj (starter, last 26), 0.70 PIR/min over 11 g · T1 @ MUN (DvP +5.2, win 51%) → 20.0",
+    "why": "25 min proj (starter, last 26), 0.70 PIR/min over 11 g · T1 @ MUN (DvP +5.2, win 46%) → 19.9",
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"MUN\", \"home\": false, \"fp\": 19.99, \"sd\": 10.17, \"pw\": 0.513}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"MUN\", \"home\": false, \"fp\": 19.89, \"sd\": 10.17, \"pw\": 0.464}]"
    },
    {
     "role": "starter",
@@ -608,67 +608,84 @@
     "pos": "Guard",
     "team": "RMB",
     "quotation": 13.9,
-    "dprice": -0.234,
-    "md_pts": 19.32,
-    "md_p90": 32.5,
+    "dprice": -0.232,
+    "md_pts": 19.35,
+    "md_p90": 32.54,
     "md_sd": 10.16,
     "elite_own": 30,
-    "why": "22 min proj (starter, last 19), 0.80 PIR/min over 12 g · T1 vs BAR (DvP -0.9, win 71%) → 19.1",
+    "why": "22 min proj (starter, last 19), 0.80 PIR/min over 12 g · T1 vs BAR (DvP -0.9, win 73%) → 19.1",
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"BAR\", \"home\": true, \"fp\": 19.09, \"sd\": 10.16, \"pw\": 0.709}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"BAR\", \"home\": true, \"fp\": 19.12, \"sd\": 10.16, \"pw\": 0.73}]"
    },
    {
     "role": "starter",
-    "name": "Moses Wright",
+    "name": "Aliou Diarra",
     "pos": "Center",
-    "team": "MIL",
-    "quotation": 15.1,
-    "dprice": -0.02,
-    "md_pts": 17.31,
-    "md_p90": 31.64,
-    "md_sd": 11.08,
-    "elite_own": 24,
-    "why": "25 min proj (starter, last 31), 0.65 PIR/min over 14 g · T1 @ HTA (DvP +0.6, win 29%) → 17.1",
+    "team": "VIR",
+    "quotation": 12.1,
+    "dprice": -0.234,
+    "md_pts": 17.44,
+    "md_p90": 26.87,
+    "md_sd": 7.33,
+    "elite_own": 7,
+    "why": "19 min proj (bench, last 20), 0.85 PIR/min over 14 g · T1 vs PAR (DvP -1.1, win 58%) → 17.4",
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"HTA\", \"home\": false, \"fp\": 17.15, \"sd\": 11.08, \"pw\": 0.288}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"PAR\", \"home\": true, \"fp\": 17.39, \"sd\": 7.33, \"pw\": 0.576}]"
    },
    {
     "role": "starter",
-    "name": "Andres Feliz",
-    "pos": "Guard",
-    "team": "RMB",
-    "quotation": 10.1,
-    "dprice": -0.038,
-    "md_pts": 15.18,
-    "md_p90": 27.85,
-    "md_sd": 9.86,
-    "elite_own": 5,
-    "why": "22 min proj (bench, last 21), 0.62 PIR/min over 14 g · T1 vs BAR (DvP -0.9, win 71%) → 15.2",
-    "flags": "",
-    "captain": false,
-    "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"BAR\", \"home\": true, \"fp\": 15.15, \"sd\": 9.86, \"pw\": 0.709}]"
-   },
-   {
-    "role": "sixth",
     "name": "Oscar Da Silva",
     "pos": "Forward",
     "team": "BAY",
     "quotation": 8.2,
-    "dprice": 0.135,
-    "md_pts": 12.34,
-    "md_p90": 22.7,
+    "dprice": 0.14,
+    "md_pts": 12.4,
+    "md_p90": 22.76,
     "md_sd": 8.07,
     "elite_own": 1,
-    "why": "19 min proj (bench, last 17), 0.53 PIR/min over 12 g · T1 vs PRS (DvP +0.9, win 49%) → 12.3",
+    "why": "19 min proj (bench, last 17), 0.53 PIR/min over 12 g · T1 vs PRS (DvP +0.9, win 54%) → 12.4",
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"PRS\", \"home\": true, \"fp\": 12.34, \"sd\": 8.07, \"pw\": 0.487}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"PRS\", \"home\": true, \"fp\": 12.4, \"sd\": 8.07, \"pw\": 0.536}]"
+   },
+   {
+    "role": "sixth",
+    "name": "Collin Malcolm",
+    "pos": "Forward",
+    "team": "EFS",
+    "quotation": 10.2,
+    "dprice": -0.057,
+    "md_pts": 13.07,
+    "md_p90": 22.43,
+    "md_sd": 7.26,
+    "elite_own": 15,
+    "why": "23 min proj (bench, last 21), 0.51 PIR/min over 14 g · T1 vs PAM (DvP +0.9, win 43%) → 13.0",
+    "flags": "",
+    "captain": false,
+    "first_turn": 1,
+    "games_json": "[{\"turn\": 1, \"opp\": \"PAM\", \"home\": true, \"fp\": 12.99, \"sd\": 7.26, \"pw\": 0.427}]"
+   },
+   {
+    "role": "bench",
+    "name": "Evan Fournier",
+    "pos": "Guard",
+    "team": "OLY",
+    "quotation": 10.4,
+    "dprice": 0.223,
+    "md_pts": 15.77,
+    "md_p90": 28.43,
+    "md_sd": 9.87,
+    "elite_own": 3,
+    "why": "29 min proj (starter, last 32), 0.46 PIR/min over 11 g · T2 vs ASV (DvP +2.1, win 86%) → 15.7",
+    "flags": "",
+    "captain": false,
+    "first_turn": 2,
+    "games_json": "[{\"turn\": 2, \"opp\": \"ASV\", \"home\": true, \"fp\": 15.75, \"sd\": 9.87, \"pw\": 0.861}]"
    },
    {
     "role": "bench",
@@ -676,16 +693,16 @@
     "pos": "Guard",
     "team": "OLY",
     "quotation": 7.2,
-    "dprice": 0.429,
-    "md_pts": 12.89,
-    "md_p90": 24.71,
+    "dprice": 0.425,
+    "md_pts": 12.84,
+    "md_p90": 24.67,
     "md_sd": 9.23,
     "elite_own": 1,
-    "why": "26 min proj (starter, last 38), 0.41 PIR/min over 13 g · T2 vs ASV (DvP +2.1, win 90%) → 12.9",
+    "why": "26 min proj (starter, last 38), 0.41 PIR/min over 13 g · T2 vs ASV (DvP +2.1, win 86%) → 12.8",
     "flags": "",
     "captain": false,
     "first_turn": 2,
-    "games_json": "[{\"turn\": 2, \"opp\": \"ASV\", \"home\": true, \"fp\": 12.88, \"sd\": 9.23, \"pw\": 0.897}]"
+    "games_json": "[{\"turn\": 2, \"opp\": \"ASV\", \"home\": true, \"fp\": 12.83, \"sd\": 9.23, \"pw\": 0.861}]"
    },
    {
     "role": "bench",
@@ -695,14 +712,14 @@
     "quotation": 6.2,
     "dprice": -0.395,
     "md_pts": 11.76,
-    "md_p90": 23.28,
+    "md_p90": 23.29,
     "md_sd": 8.88,
     "elite_own": 33,
     "why": "21 min proj (starter, last 15), 0.55 PIR/min over 3 g · T1 vs TEL (DvP -1.0, win 50%) → 11.6",
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"TEL\", \"home\": true, \"fp\": 11.61, \"sd\": 8.88, \"pw\": 0.497}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"TEL\", \"home\": true, \"fp\": 11.61, \"sd\": 8.88, \"pw\": 0.505}]"
    },
    {
     "role": "bench",
@@ -710,61 +727,43 @@
     "pos": "Forward",
     "team": "RMB",
     "quotation": 6.0,
-    "dprice": 0.133,
-    "md_pts": 10.07,
-    "md_p90": 19.63,
+    "dprice": 0.135,
+    "md_pts": 10.09,
+    "md_p90": 19.65,
     "md_sd": 7.45,
     "elite_own": 4,
-    "why": "21 min proj (starter, last 23), 0.43 PIR/min over 14 g · T1 vs BAR (DvP +0.4, win 71%) → 10.0",
+    "why": "21 min proj (starter, last 23), 0.43 PIR/min over 14 g · T1 vs BAR (DvP +0.4, win 73%) → 10.1",
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"BAR\", \"home\": true, \"fp\": 10.05, \"sd\": 7.45, \"pw\": 0.709}]"
-   },
-   {
-    "role": "bench",
-    "name": "Nikos Rogkavopoulos",
-    "pos": "Forward",
-    "team": "PAO",
-    "quotation": 4.7,
-    "dprice": -0.228,
-    "md_pts": 7.28,
-    "md_p90": 18.33,
-    "md_sd": 8.61,
-    "elite_own": 3,
-    "why": "9 min proj (bench, last 17), 0.56 PIR/min over 7 g · T2 @ BES (DvP +1.7, win 63%) → 7.3",
-    "flags": "",
-    "captain": false,
-    "first_turn": 2,
-    "games_json": "[{\"turn\": 2, \"opp\": \"BES\", \"home\": false, \"fp\": 7.27, \"sd\": 8.61, \"pw\": 0.632}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"BAR\", \"home\": true, \"fp\": 10.07, \"sd\": 7.45, \"pw\": 0.73}]"
    },
    {
     "role": "coach",
-    "name": "Dimitris Itoudis",
+    "name": "Alex Mumbru",
     "pos": "Head Coach",
-    "team": "HTA",
-    "quotation": 6.7,
+    "team": "VIR",
+    "quotation": 4.5,
     "dprice": 0.0,
-    "md_pts": 9.58,
-    "md_p90": 26.43,
+    "md_pts": 6.05,
+    "md_p90": 22.91,
     "md_sd": 13.15,
     "elite_own": 0,
-    "why": "vs MIL: margin +7, win 71% → EV +9.6",
+    "why": "vs PAR: margin +3, win 58% → EV +6.1",
     "flags": "coach",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"MIL\", \"home\": true, \"fp\": 9.58, \"sd\": 12.0, \"pw\": 0.712}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"PAR\", \"home\": true, \"fp\": 6.05, \"sd\": 12.0, \"pw\": 0.576}]"
    }
   ],
   "plan": [
-   "Cory Joseph (G, T2) is promoted from the bench in 68% of simulations",
-   "Nikos Rogkavopoulos (F, T2) is promoted from the bench in 26% of simulations"
+   "Evan Fournier (G, T2) is promoted from the bench in 58% of simulations"
   ]
  },
  "variant": {
   "mu_price": 8.0,
-  "expected": 171.5,
-  "price_gain": 0.57,
+  "expected": 172.2,
+  "price_gain": 0.56,
   "cost": 115.3,
   "status": "Optimal",
   "captain": "Sasha Vezenkov",
@@ -772,49 +771,56 @@
   "differs": true,
   "swaps": [
    {
-    "out": "Nikos Rogkavopoulos",
+    "out": "Aliou Diarra",
+    "in": "Moses Wright",
+    "pos": "Center",
+    "d_pts": -0.1,
+    "d_price": 0.21
+   },
+   {
+    "out": "Collin Malcolm",
     "in": "Gabriele Procida",
     "pos": "Forward",
-    "d_pts": 1.8,
-    "d_price": 0.42
+    "d_pts": -4.0,
+    "d_price": 0.25
    },
    {
-    "out": "Andres Feliz",
-    "in": "Evan Fournier",
-    "pos": "Guard",
-    "d_pts": 0.6,
-    "d_price": 0.27
+    "out": "Alex Mumbru",
+    "in": "Dimitris Itoudis",
+    "pos": "Head Coach",
+    "d_pts": 4.5,
+    "d_price": 0.0
    }
   ],
-  "summary": "Nikos Rogkavopoulos → Gabriele Procida, Andres Feliz → Evan Fournier for -0.5 pts and +0.7 credits",
+  "summary": "Aliou Diarra → Moses Wright, Collin Malcolm → Gabriele Procida, Alex Mumbru → Dimitris Itoudis for +1.7 pts and +0.5 credits",
   "trades_out": [
-   {
-    "name": "Collin Malcolm",
-    "pos": "Forward",
-    "team": "EFS",
-    "price": 10.2,
-    "md_pts": 13.09
-   },
    {
     "name": "Vanja Marinkovic",
     "pos": "Guard",
     "team": "PAR",
     "price": 4.3,
-    "md_pts": 6.05
+    "md_pts": 6.02
    },
    {
     "name": "Tyson Carter",
     "pos": "Guard",
     "team": "CZV",
     "price": 8.5,
-    "md_pts": 10.22
+    "md_pts": 10.18
+   },
+   {
+    "name": "Collin Malcolm",
+    "pos": "Forward",
+    "team": "EFS",
+    "price": 10.2,
+    "md_pts": 13.07
    },
    {
     "name": "Ibon Navarro",
     "pos": "Head Coach",
     "team": "CZV",
     "price": 6.1,
-    "md_pts": -2.11
+    "md_pts": -3.72
    }
   ],
   "trades_in": [
@@ -823,28 +829,28 @@
     "pos": "Guard",
     "team": "OLY",
     "price": 10.4,
-    "md_pts": 15.82
+    "md_pts": 15.77
    },
    {
     "name": "Cory Joseph",
     "pos": "Guard",
     "team": "OLY",
     "price": 7.2,
-    "md_pts": 12.89
+    "md_pts": 12.84
    },
    {
     "name": "Dimitris Itoudis",
     "pos": "Head Coach",
     "team": "HTA",
     "price": 6.7,
-    "md_pts": 9.58
+    "md_pts": 10.53
    },
    {
     "name": "Gabriele Procida",
     "pos": "Forward",
     "team": "RMB",
     "price": 4.9,
-    "md_pts": 9.09
+    "md_pts": 9.11
    }
   ],
   "squad": [
@@ -854,16 +860,16 @@
     "pos": "Forward",
     "team": "OLY",
     "quotation": 20.1,
-    "dprice": 0.204,
-    "md_pts": 28.56,
-    "md_p90": 40.53,
+    "dprice": 0.196,
+    "md_pts": 28.46,
+    "md_p90": 40.44,
     "md_sd": 9.22,
     "elite_own": 33,
-    "why": "30 min proj (starter, last 31), 0.77 PIR/min over 14 g · T2 vs ASV (DvP +5.7, win 90%) → 28.2",
+    "why": "30 min proj (starter, last 31), 0.77 PIR/min over 14 g · T2 vs ASV (DvP +5.7, win 86%) → 28.1",
     "flags": "",
     "captain": true,
     "first_turn": 2,
-    "games_json": "[{\"turn\": 2, \"opp\": \"ASV\", \"home\": true, \"fp\": 28.19, \"sd\": 9.22, \"pw\": 0.897}]"
+    "games_json": "[{\"turn\": 2, \"opp\": \"ASV\", \"home\": true, \"fp\": 28.09, \"sd\": 9.22, \"pw\": 0.861}]"
    },
    {
     "role": "starter",
@@ -871,16 +877,16 @@
     "pos": "Guard",
     "team": "PBB",
     "quotation": 16.6,
-    "dprice": -0.102,
-    "md_pts": 20.18,
-    "md_p90": 33.34,
+    "dprice": -0.11,
+    "md_pts": 20.08,
+    "md_p90": 33.25,
     "md_sd": 10.17,
     "elite_own": 24,
-    "why": "25 min proj (starter, last 26), 0.70 PIR/min over 11 g · T1 @ MUN (DvP +5.2, win 51%) → 20.0",
+    "why": "25 min proj (starter, last 26), 0.70 PIR/min over 11 g · T1 @ MUN (DvP +5.2, win 46%) → 19.9",
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"MUN\", \"home\": false, \"fp\": 19.99, \"sd\": 10.17, \"pw\": 0.513}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"MUN\", \"home\": false, \"fp\": 19.89, \"sd\": 10.17, \"pw\": 0.464}]"
    },
    {
     "role": "starter",
@@ -888,16 +894,16 @@
     "pos": "Guard",
     "team": "RMB",
     "quotation": 13.9,
-    "dprice": -0.234,
-    "md_pts": 19.32,
-    "md_p90": 32.5,
+    "dprice": -0.232,
+    "md_pts": 19.35,
+    "md_p90": 32.54,
     "md_sd": 10.16,
     "elite_own": 30,
-    "why": "22 min proj (starter, last 19), 0.80 PIR/min over 12 g · T1 vs BAR (DvP -0.9, win 71%) → 19.1",
+    "why": "22 min proj (starter, last 19), 0.80 PIR/min over 12 g · T1 vs BAR (DvP -0.9, win 73%) → 19.1",
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"BAR\", \"home\": true, \"fp\": 19.09, \"sd\": 10.16, \"pw\": 0.709}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"BAR\", \"home\": true, \"fp\": 19.12, \"sd\": 10.16, \"pw\": 0.73}]"
    },
    {
     "role": "starter",
@@ -906,7 +912,7 @@
     "team": "MIL",
     "quotation": 15.1,
     "dprice": -0.02,
-    "md_pts": 17.31,
+    "md_pts": 17.3,
     "md_p90": 31.64,
     "md_sd": 11.08,
     "elite_own": 24,
@@ -914,7 +920,7 @@
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"HTA\", \"home\": false, \"fp\": 17.15, \"sd\": 11.08, \"pw\": 0.288}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"HTA\", \"home\": false, \"fp\": 17.14, \"sd\": 11.08, \"pw\": 0.287}]"
    },
    {
     "role": "starter",
@@ -924,14 +930,14 @@
     "quotation": 6.2,
     "dprice": -0.395,
     "md_pts": 11.76,
-    "md_p90": 23.28,
+    "md_p90": 23.29,
     "md_sd": 8.88,
     "elite_own": 33,
     "why": "21 min proj (starter, last 15), 0.55 PIR/min over 3 g · T1 vs TEL (DvP -1.0, win 50%) → 11.6",
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"TEL\", \"home\": true, \"fp\": 11.61, \"sd\": 8.88, \"pw\": 0.497}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"TEL\", \"home\": true, \"fp\": 11.61, \"sd\": 8.88, \"pw\": 0.505}]"
    },
    {
     "role": "sixth",
@@ -939,16 +945,16 @@
     "pos": "Forward",
     "team": "BAY",
     "quotation": 8.2,
-    "dprice": 0.135,
-    "md_pts": 12.34,
-    "md_p90": 22.7,
+    "dprice": 0.14,
+    "md_pts": 12.4,
+    "md_p90": 22.76,
     "md_sd": 8.07,
     "elite_own": 1,
-    "why": "19 min proj (bench, last 17), 0.53 PIR/min over 12 g · T1 vs PRS (DvP +0.9, win 49%) → 12.3",
+    "why": "19 min proj (bench, last 17), 0.53 PIR/min over 12 g · T1 vs PRS (DvP +0.9, win 54%) → 12.4",
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"PRS\", \"home\": true, \"fp\": 12.34, \"sd\": 8.07, \"pw\": 0.487}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"PRS\", \"home\": true, \"fp\": 12.4, \"sd\": 8.07, \"pw\": 0.536}]"
    },
    {
     "role": "bench",
@@ -956,16 +962,16 @@
     "pos": "Guard",
     "team": "OLY",
     "quotation": 10.4,
-    "dprice": 0.227,
-    "md_pts": 15.82,
-    "md_p90": 28.48,
+    "dprice": 0.223,
+    "md_pts": 15.77,
+    "md_p90": 28.43,
     "md_sd": 9.87,
     "elite_own": 3,
-    "why": "29 min proj (starter, last 32), 0.46 PIR/min over 11 g · T2 vs ASV (DvP +2.1, win 90%) → 15.8",
+    "why": "29 min proj (starter, last 32), 0.46 PIR/min over 11 g · T2 vs ASV (DvP +2.1, win 86%) → 15.7",
     "flags": "",
     "captain": false,
     "first_turn": 2,
-    "games_json": "[{\"turn\": 2, \"opp\": \"ASV\", \"home\": true, \"fp\": 15.8, \"sd\": 9.87, \"pw\": 0.897}]"
+    "games_json": "[{\"turn\": 2, \"opp\": \"ASV\", \"home\": true, \"fp\": 15.75, \"sd\": 9.87, \"pw\": 0.861}]"
    },
    {
     "role": "bench",
@@ -973,16 +979,16 @@
     "pos": "Guard",
     "team": "OLY",
     "quotation": 7.2,
-    "dprice": 0.429,
-    "md_pts": 12.89,
-    "md_p90": 24.71,
+    "dprice": 0.425,
+    "md_pts": 12.84,
+    "md_p90": 24.67,
     "md_sd": 9.23,
     "elite_own": 1,
-    "why": "26 min proj (starter, last 38), 0.41 PIR/min over 13 g · T2 vs ASV (DvP +2.1, win 90%) → 12.9",
+    "why": "26 min proj (starter, last 38), 0.41 PIR/min over 13 g · T2 vs ASV (DvP +2.1, win 86%) → 12.8",
     "flags": "",
     "captain": false,
     "first_turn": 2,
-    "games_json": "[{\"turn\": 2, \"opp\": \"ASV\", \"home\": true, \"fp\": 12.88, \"sd\": 9.23, \"pw\": 0.897}]"
+    "games_json": "[{\"turn\": 2, \"opp\": \"ASV\", \"home\": true, \"fp\": 12.83, \"sd\": 9.23, \"pw\": 0.861}]"
    },
    {
     "role": "bench",
@@ -990,16 +996,16 @@
     "pos": "Forward",
     "team": "RMB",
     "quotation": 6.0,
-    "dprice": 0.133,
-    "md_pts": 10.07,
-    "md_p90": 19.63,
+    "dprice": 0.135,
+    "md_pts": 10.09,
+    "md_p90": 19.65,
     "md_sd": 7.45,
     "elite_own": 4,
-    "why": "21 min proj (starter, last 23), 0.43 PIR/min over 14 g · T1 vs BAR (DvP +0.4, win 71%) → 10.0",
+    "why": "21 min proj (starter, last 23), 0.43 PIR/min over 14 g · T1 vs BAR (DvP +0.4, win 73%) → 10.1",
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"BAR\", \"home\": true, \"fp\": 10.05, \"sd\": 7.45, \"pw\": 0.709}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"BAR\", \"home\": true, \"fp\": 10.07, \"sd\": 7.45, \"pw\": 0.73}]"
    },
    {
     "role": "bench",
@@ -1007,16 +1013,16 @@
     "pos": "Forward",
     "team": "RMB",
     "quotation": 4.9,
-    "dprice": 0.195,
-    "md_pts": 9.09,
-    "md_p90": 18.61,
+    "dprice": 0.197,
+    "md_pts": 9.11,
+    "md_p90": 18.63,
     "md_sd": 7.42,
     "elite_own": 1,
-    "why": "15 min proj (bench, last 15), 0.45 PIR/min over 12 g · T1 vs BAR (DvP +0.4, win 71%) → 9.1",
+    "why": "15 min proj (bench, last 15), 0.45 PIR/min over 12 g · T1 vs BAR (DvP +0.4, win 73%) → 9.1",
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"BAR\", \"home\": true, \"fp\": 9.09, \"sd\": 7.42, \"pw\": 0.709}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"BAR\", \"home\": true, \"fp\": 9.11, \"sd\": 7.42, \"pw\": 0.73}]"
    },
    {
     "role": "coach",
@@ -1025,15 +1031,15 @@
     "team": "HTA",
     "quotation": 6.7,
     "dprice": 0.0,
-    "md_pts": 9.58,
-    "md_p90": 26.43,
+    "md_pts": 10.53,
+    "md_p90": 27.39,
     "md_sd": 13.15,
     "elite_own": 0,
-    "why": "vs MIL: margin +7, win 71% → EV +9.6",
+    "why": "vs MIL: margin +8, win 71% → EV +10.5",
     "flags": "coach",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"MIL\", \"home\": true, \"fp\": 9.58, \"sd\": 12.0, \"pw\": 0.712}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"MIL\", \"home\": true, \"fp\": 10.53, \"sd\": 12.0, \"pw\": 0.713}]"
    }
   ]
  },
@@ -1058,47 +1064,41 @@
   },
   {
    "rule": "bench price floor penalty",
-   "d_pts": -1.8,
+   "d_pts": 0.5,
    "out": [
-    "Andres Feliz",
-    "Moses Wright",
-    "Nikos Rogkavopoulos"
+    "Alex Mumbru",
+    "Collin Malcolm",
+    "Evan Fournier"
    ],
    "in": [
-    "Aliou Diarra",
     "Azuolas Tubelis",
+    "Dimitris Itoudis",
     "Vanja Marinkovic"
    ]
   },
   {
    "rule": "night balance",
-   "d_pts": -4.8,
+   "d_pts": -1.0,
    "out": [
+    "Collin Malcolm",
     "Cory Joseph",
-    "Dimitris Itoudis",
-    "Moses Wright",
-    "Nikos Rogkavopoulos"
+    "Evan Fournier"
    ],
    "in": [
-    "Alex Mumbru",
-    "Aliou Diarra",
+    "Andres Feliz",
     "Azuolas Tubelis",
     "Vanja Marinkovic"
    ]
   },
   {
    "rule": "3-matchday horizon (this matchday only)",
-   "d_pts": 3.3,
+   "d_pts": 4.9,
    "out": [
-    "Andres Feliz",
-    "Dimitris Itoudis",
-    "Moses Wright",
-    "Nikos Rogkavopoulos",
+    "Alex Mumbru",
+    "Evan Fournier",
     "Oscar Da Silva"
    ],
    "in": [
-    "Aliou Diarra",
-    "Collin Malcolm",
     "Georgios Bartzokas",
     "Marius Grigonis",
     "Vanja Marinkovic"
@@ -1119,7 +1119,7 @@
    "pos": "Center",
    "team": "KBA",
    "quotation": 9.3,
-   "md_pts": 8.58,
+   "md_pts": 8.59,
    "reason": "2 game(s), 18 min projected"
   }
  ],
@@ -1129,7 +1129,7 @@
     "name": "Cory Joseph",
     "team": "OLY",
     "price": 7.2,
-    "md_pts": 12.89,
+    "md_pts": 12.84,
     "elite_own": 1,
     "flags": ""
    },
@@ -1137,7 +1137,7 @@
     "name": "Omiros Netzipoglou",
     "team": "OLY",
     "price": 4.0,
-    "md_pts": 6.49,
+    "md_pts": 6.46,
     "elite_own": 0,
     "flags": ""
    },
@@ -1145,7 +1145,7 @@
     "name": "Sebastian Herrera",
     "team": "PBB",
     "price": 6.5,
-    "md_pts": 10.54,
+    "md_pts": 10.49,
     "elite_own": 1,
     "flags": ""
    },
@@ -1153,7 +1153,7 @@
     "name": "Justinian Jessup",
     "team": "BAY",
     "price": 7.6,
-    "md_pts": 11.94,
+    "md_pts": 12.0,
     "elite_own": 0,
     "flags": ""
    },
@@ -1161,7 +1161,7 @@
     "name": "Evan Fournier",
     "team": "OLY",
     "price": 10.4,
-    "md_pts": 15.82,
+    "md_pts": 15.77,
     "elite_own": 3,
     "flags": ""
    }
@@ -1171,7 +1171,7 @@
     "name": "Gabriele Procida",
     "team": "RMB",
     "price": 4.9,
-    "md_pts": 9.09,
+    "md_pts": 9.11,
     "elite_own": 1,
     "flags": ""
    },
@@ -1179,7 +1179,7 @@
     "name": "Clement Frisch",
     "team": "KBA",
     "price": 5.2,
-    "md_pts": 8.52,
+    "md_pts": 8.53,
     "elite_own": 2,
     "flags": ""
    },
@@ -1187,7 +1187,7 @@
     "name": "Nikos Rogkavopoulos",
     "team": "PAO",
     "price": 4.7,
-    "md_pts": 7.28,
+    "md_pts": 7.31,
     "elite_own": 3,
     "flags": ""
    },
@@ -1195,7 +1195,7 @@
     "name": "Kostas Papanikolaou",
     "team": "OLY",
     "price": 4.0,
-    "md_pts": 6.0,
+    "md_pts": 5.98,
     "elite_own": 2,
     "flags": ""
    },
@@ -1213,7 +1213,7 @@
     "name": "Mouhamed Faye",
     "team": "PBB",
     "price": 8.5,
-    "md_pts": 12.56,
+    "md_pts": 12.51,
     "elite_own": 0,
     "flags": ""
    },
@@ -1221,7 +1221,7 @@
     "name": "Aliou Diarra",
     "team": "VIR",
     "price": 12.1,
-    "md_pts": 17.34,
+    "md_pts": 17.44,
     "elite_own": 7,
     "flags": ""
    },
@@ -1229,7 +1229,7 @@
     "name": "Kevarrius Hayes",
     "team": "PAR",
     "price": 8.8,
-    "md_pts": 12.51,
+    "md_pts": 12.44,
     "elite_own": 0,
     "flags": ""
    },
@@ -1245,7 +1245,7 @@
     "name": "Johannes Thiemann",
     "team": "BAY",
     "price": 11.4,
-    "md_pts": 15.66,
+    "md_pts": 15.73,
     "elite_own": 0,
     "flags": ""
    }

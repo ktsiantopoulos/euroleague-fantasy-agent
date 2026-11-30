@@ -1,6 +1,6 @@
-## run reason: manual  (deadline 2026-12-03T17:29:00+00:00, 175.46 h away)
+## run reason: manual  (deadline 2026-12-03T17:29:00+00:00, 69.67 h away)
 ## pull-official
-E2026: 140 games played, 10 box scores fetched now
+E2026: 140 games played, 0 box scores fetched now
 
 ## pull-platform
 pulled -> 
@@ -143,9 +143,10 @@ no-trade squad, both on actual points
 
 ## learn
 learn: train R4-R12, hold-out R13, R14
-- new core: hold-out MAE R13 6.65, R14 6.22 vs current 6.69, 6.29 (gain +0.06, 
-every round)
-→ ADOPTED 'new core' (gain +0.06 on every hold-out round)
+- new core: hold-out MAE R13 6.65, R14 6.22 vs current 6.65, 6.22 (gain +0.00)
+→ kept current core
+- shadow challenger 202611131616 ('new core', since R11) - would be promoted 
+after 3 straight newest-round wins
 - kept bias layer (9 segment(s)): hold-out mean |bias| 0.18 → 0.17, RMSE +0.006
 - kept tier layer (3 segment(s)): hold-out segment |bias| R13 1.12 → 1.24, R14 
 0.66 → 0.57, RMSE +0.027
@@ -153,19 +154,19 @@ every round)
 health: no drift flags
 
 ## top-100
-top-100: 343 roster previews fetched now
+top-100: 0 roster previews fetched now
 # Top-298 managers — matchdays 1–14
 
 ## Ownership in the top 298, matchday 14
 
 | player | pos | club | price | top own% | global% | captain # |
 |---|---|---|---|---|---|---|
-| Sasha Vezenkov | F | OLY | 20.0 | 33 | 51 | 71 |
-| Kenan Kamenjas | C | KBA | 6.2 | 33 | 32 | 0 |
-| Theo Maledon | G | RMB | 13.8 | 30 | 29 | 7 |
-| Moses Wright | C | MIL | 14.2 | 24 | 13 | 21 |
+| Sasha Vezenkov | F | OLY | 20.0 | 33 | 52 | 71 |
+| Kenan Kamenjas | C | KBA | 6.2 | 33 | 30 | 0 |
+| Theo Maledon | G | RMB | 13.8 | 30 | 30 | 7 |
+| Moses Wright | C | MIL | 14.2 | 24 | 14 | 21 |
 | Nadir Hifi | G | PBB | 16.6 | 24 | 19 | 0 |
-| Ibon Navarro | H | CZV | 6.8 | 19 | 21 | 0 |
+| Ibon Navarro | H | CZV | 6.8 | 19 | 15 | 0 |
 
 ## backtest
              subset    n  mae_model  corr_model  mae_base_mean  corr_base_mean  
