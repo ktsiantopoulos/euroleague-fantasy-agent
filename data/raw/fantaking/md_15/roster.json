@@ -119,30 +119,30 @@
  ],
  "players": [
   {
-   "id": 3843,
-   "first_name": "Moses",
-   "last_name": "Wright",
+   "id": 7424,
+   "first_name": "Aliou",
+   "last_name": "Diarra",
    "position": {
     "id": 30,
     "name": "Center"
    },
    "team": {
-    "id": 145,
-    "name": "Armani Olimpia Milan",
-    "abbreviation": "MIL",
-    "position": "away"
+    "id": 154,
+    "name": "Virtus Bologna",
+    "abbreviation": "VIR",
+    "position": "home"
    },
    "opponent": {
-    "id": 165,
-    "name": "Hapoel IBI Tel Aviv",
-    "abbreviation": "HTA"
+    "id": 152,
+    "name": "Partizan Mozzart Bet Belgrade",
+    "abbreviation": "PAR"
    },
-   "quotation": 15.1,
+   "quotation": 12.1,
    "is_on_fire": true,
    "pts": 0,
    "is_injured": false,
    "probability_of_playing": 1,
-   "jersey": "5",
+   "jersey": "31",
    "face_path": null,
    "active": true,
    "court_position": 1,
@@ -155,7 +155,7 @@
     "number": 1
    },
    "is_on_trade": false,
-   "started_from_bench": false,
+   "started_from_bench": true,
    "label": "opponent",
    "match_live": false,
    "has_scored": null,
@@ -241,7 +241,7 @@
     "number": 1
    },
    "is_on_trade": false,
-   "started_from_bench": false,
+   "started_from_bench": true,
    "label": "opponent",
    "match_live": false,
    "has_scored": null,
@@ -312,8 +312,8 @@
    "quotation": 13.9,
    "is_on_fire": true,
    "pts": 0,
-   "is_injured": false,
-   "probability_of_playing": 1,
+   "is_injured": true,
+   "probability_of_playing": 0,
    "jersey": "12",
    "face_path": null,
    "active": true,
@@ -399,7 +399,7 @@
    "is_on_fire": false,
    "pts": 0,
    "is_injured": false,
-   "probability_of_playing": 1,
+   "probability_of_playing": 0.25,
    "jersey": "6",
    "face_path": null,
    "active": true,
@@ -413,7 +413,7 @@
     "number": 1
    },
    "is_on_trade": false,
-   "started_from_bench": true,
+   "started_from_bench": false,
    "label": "opponent",
    "match_live": false,
    "has_scored": null,
@@ -463,30 +463,30 @@
    "stats_items": []
   },
   {
-   "id": 7217,
-   "first_name": "Tyson",
-   "last_name": "Carter",
+   "id": 4360,
+   "first_name": "Evan",
+   "last_name": "Fournier",
    "position": {
     "id": 28,
     "name": "Guard"
    },
    "team": {
-    "id": 144,
-    "name": "Crvena Zvezda Meridianbet Belgrade",
-    "abbreviation": "CZV",
-    "position": "away"
+    "id": 149,
+    "name": "Olympiacos Piraeus",
+    "abbreviation": "OLY",
+    "position": "home"
    },
    "opponent": {
-    "id": 147,
-    "name": "Fenerbahce Tarfin Istanbul",
-    "abbreviation": "FBT"
+    "id": 139,
+    "name": "LDLC ASVEL Villeurbanne",
+    "abbreviation": "ASV"
    },
-   "quotation": 8.5,
+   "quotation": 10.4,
    "is_on_fire": false,
    "pts": 0,
    "is_injured": false,
    "probability_of_playing": 1,
-   "jersey": "11",
+   "jersey": "94",
    "face_path": null,
    "active": true,
    "court_position": 9,
@@ -495,8 +495,8 @@
    "captain_config": null,
    "match_played": false,
    "round": {
-    "id": 2556,
-    "number": 1
+    "id": 2557,
+    "number": 2
    },
    "is_on_trade": false,
    "started_from_bench": false,
@@ -506,30 +506,30 @@
    "stats_items": []
   },
   {
-   "id": 3971,
-   "first_name": "Vanja",
-   "last_name": "Marinkovic",
+   "id": 8993,
+   "first_name": "Cory",
+   "last_name": "Joseph",
    "position": {
     "id": 28,
     "name": "Guard"
    },
    "team": {
-    "id": 152,
-    "name": "Partizan Mozzart Bet Belgrade",
-    "abbreviation": "PAR",
-    "position": "away"
+    "id": 149,
+    "name": "Olympiacos Piraeus",
+    "abbreviation": "OLY",
+    "position": "home"
    },
    "opponent": {
-    "id": 154,
-    "name": "Virtus Bologna",
-    "abbreviation": "VIR"
+    "id": 139,
+    "name": "LDLC ASVEL Villeurbanne",
+    "abbreviation": "ASV"
    },
-   "quotation": 4.3,
+   "quotation": 7.2,
    "is_on_fire": false,
    "pts": 0,
    "is_injured": false,
    "probability_of_playing": 1,
-   "jersey": "9",
+   "jersey": "34",
    "face_path": null,
    "active": true,
    "court_position": 10,
@@ -538,36 +538,36 @@
    "captain_config": null,
    "match_played": false,
    "round": {
-    "id": 2556,
-    "number": 1
+    "id": 2557,
+    "number": 2
    },
    "is_on_trade": false,
-   "started_from_bench": true,
+   "started_from_bench": false,
    "label": "opponent",
    "match_live": false,
    "has_scored": null,
    "stats_items": []
   },
   {
-   "id": 3938,
-   "first_name": "Ibon",
-   "last_name": "Navarro",
+   "id": 3964,
+   "first_name": "Alex",
+   "last_name": "Mumbru",
    "position": {
     "id": 31,
     "name": "Head Coach"
    },
    "team": {
-    "id": 144,
-    "name": "Crvena Zvezda Meridianbet Belgrade",
-    "abbreviation": "CZV",
-    "position": "away"
+    "id": 154,
+    "name": "Virtus Bologna",
+    "abbreviation": "VIR",
+    "position": "home"
    },
    "opponent": {
-    "id": 147,
-    "name": "Fenerbahce Tarfin Istanbul",
-    "abbreviation": "FBT"
+    "id": 152,
+    "name": "Partizan Mozzart Bet Belgrade",
+    "abbreviation": "PAR"
    },
-   "quotation": 6.1,
+   "quotation": 4.5,
    "is_on_fire": null,
    "pts": 0,
    "is_injured": false,

@@ -1,6 +1,6 @@
 {
  "matchday": 15,
- "frozen_utc": "2026-11-30T19:54:47Z",
+ "frozen_utc": "2026-12-03T14:50:42Z",
  "lock_utc": "2026-12-03T17:29:00Z",
  "budget": 115.7,
  "trades_left": 4,
@@ -18,7 +18,7 @@
   "7217"
  ],
  "hold": {
-  "expected": 154.4,
+  "expected": 137.6,
   "captain": "Sasha Vezenkov",
   "squad": [
    {
@@ -27,7 +27,7 @@
     "pos": "Forward",
     "role": "starter",
     "captain": true,
-    "md_pts": 28.46,
+    "md_pts": 28.49,
     "md_sd": 9.22
    },
    {
@@ -36,17 +36,8 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 20.08,
+    "md_pts": 20.18,
     "md_sd": 10.17
-   },
-   {
-    "platform_id": "3850",
-    "name": "Theo Maledon",
-    "pos": "Guard",
-    "role": "starter",
-    "captain": false,
-    "md_pts": 19.35,
-    "md_sd": 10.16
    },
    {
     "platform_id": "3843",
@@ -54,35 +45,35 @@
     "pos": "Center",
     "role": "starter",
     "captain": false,
-    "md_pts": 17.3,
+    "md_pts": 17.38,
     "md_sd": 11.08
-   },
-   {
-    "platform_id": "3838",
-    "name": "Collin Malcolm",
-    "pos": "Forward",
-    "role": "starter",
-    "captain": false,
-    "md_pts": 13.07,
-    "md_sd": 7.26
    },
    {
     "platform_id": "3957",
     "name": "Oscar Da Silva",
     "pos": "Forward",
-    "role": "sixth",
+    "role": "starter",
     "captain": false,
-    "md_pts": 12.4,
+    "md_pts": 12.34,
     "md_sd": 8.07
    },
    {
     "platform_id": "4094",
     "name": "Kenan Kamenjas",
     "pos": "Center",
-    "role": "bench",
+    "role": "starter",
     "captain": false,
-    "md_pts": 11.76,
+    "md_pts": 11.75,
     "md_sd": 8.88
+   },
+   {
+    "platform_id": "3838",
+    "name": "Collin Malcolm",
+    "pos": "Forward",
+    "role": "sixth",
+    "captain": false,
+    "md_pts": 13.12,
+    "md_sd": 7.26
    },
    {
     "platform_id": "7217",
@@ -94,22 +85,31 @@
     "md_sd": 9.53
    },
    {
-    "platform_id": "3991",
-    "name": "Alberto Abalde",
-    "pos": "Forward",
-    "role": "bench",
-    "captain": false,
-    "md_pts": 10.09,
-    "md_sd": 7.45
-   },
-   {
     "platform_id": "3971",
     "name": "Vanja Marinkovic",
     "pos": "Guard",
     "role": "bench",
     "captain": false,
-    "md_pts": 6.02,
+    "md_pts": 6.04,
     "md_sd": 5.41
+   },
+   {
+    "platform_id": "3991",
+    "name": "Alberto Abalde",
+    "pos": "Forward",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 2.53,
+    "md_sd": 4.47
+   },
+   {
+    "platform_id": "3850",
+    "name": "Theo Maledon",
+    "pos": "Guard",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 0.0,
+    "md_sd": 0.0
    },
    {
     "platform_id": "3938",
@@ -117,13 +117,13 @@
     "pos": "Head Coach",
     "role": "coach",
     "captain": false,
-    "md_pts": -3.72,
+    "md_pts": -3.49,
     "md_sd": 13.15
    }
   ]
  },
  "best": {
-  "expected": 170.5,
+  "expected": 160.8,
   "captain": "Sasha Vezenkov",
   "squad": [
    {
@@ -132,7 +132,7 @@
     "pos": "Forward",
     "role": "starter",
     "captain": true,
-    "md_pts": 28.46,
+    "md_pts": 28.49,
     "md_sd": 9.22
    },
    {
@@ -141,26 +141,17 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 20.08,
+    "md_pts": 20.18,
     "md_sd": 10.17
    },
    {
-    "platform_id": "3850",
-    "name": "Theo Maledon",
-    "pos": "Guard",
-    "role": "starter",
-    "captain": false,
-    "md_pts": 19.35,
-    "md_sd": 10.16
-   },
-   {
-    "platform_id": "7424",
-    "name": "Aliou Diarra",
+    "platform_id": "3843",
+    "name": "Moses Wright",
     "pos": "Center",
     "role": "starter",
     "captain": false,
-    "md_pts": 17.44,
-    "md_sd": 7.33
+    "md_pts": 17.38,
+    "md_sd": 11.08
    },
    {
     "platform_id": "3957",
@@ -168,53 +159,62 @@
     "pos": "Forward",
     "role": "starter",
     "captain": false,
-    "md_pts": 12.4,
+    "md_pts": 12.34,
     "md_sd": 8.07
-   },
-   {
-    "platform_id": "3838",
-    "name": "Collin Malcolm",
-    "pos": "Forward",
-    "role": "sixth",
-    "captain": false,
-    "md_pts": 13.07,
-    "md_sd": 7.26
-   },
-   {
-    "platform_id": "4360",
-    "name": "Evan Fournier",
-    "pos": "Guard",
-    "role": "bench",
-    "captain": false,
-    "md_pts": 15.77,
-    "md_sd": 9.87
-   },
-   {
-    "platform_id": "8993",
-    "name": "Cory Joseph",
-    "pos": "Guard",
-    "role": "bench",
-    "captain": false,
-    "md_pts": 12.84,
-    "md_sd": 9.23
    },
    {
     "platform_id": "4094",
     "name": "Kenan Kamenjas",
     "pos": "Center",
-    "role": "bench",
+    "role": "starter",
     "captain": false,
-    "md_pts": 11.76,
+    "md_pts": 11.75,
     "md_sd": 8.88
    },
    {
-    "platform_id": "3991",
-    "name": "Alberto Abalde",
+    "platform_id": "3851",
+    "name": "Andres Feliz",
+    "pos": "Guard",
+    "role": "sixth",
+    "captain": false,
+    "md_pts": 15.27,
+    "md_sd": 9.86
+   },
+   {
+    "platform_id": "7221",
+    "name": "Azuolas Tubelis",
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 10.09,
-    "md_sd": 7.45
+    "md_pts": 16.2,
+    "md_sd": 7.48
+   },
+   {
+    "platform_id": "3918",
+    "name": "Marius Grigonis",
+    "pos": "Forward",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 11.02,
+    "md_sd": 7.56
+   },
+   {
+    "platform_id": "7217",
+    "name": "Tyson Carter",
+    "pos": "Guard",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 10.18,
+    "md_sd": 9.53
+   },
+   {
+    "platform_id": "3971",
+    "name": "Vanja Marinkovic",
+    "pos": "Guard",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 6.04,
+    "md_sd": 5.41
    },
    {
     "platform_id": "3964",
@@ -222,23 +222,23 @@
     "pos": "Head Coach",
     "role": "coach",
     "captain": false,
-    "md_pts": 6.05,
+    "md_pts": 5.18,
     "md_sd": 13.15
    }
   ],
   "trades_out": [
-   "Vanja Marinkovic",
-   "Moses Wright",
-   "Tyson Carter",
+   "Theo Maledon",
+   "Alberto Abalde",
+   "Collin Malcolm",
    "Ibon Navarro"
   ],
   "trades_in": [
-   "Aliou Diarra",
-   "Evan Fournier",
-   "Cory Joseph",
+   "Azuolas Tubelis",
+   "Andres Feliz",
+   "Marius Grigonis",
    "Alex Mumbru"
   ],
-  "price_gain": 0.09
+  "price_gain": -0.35
  },
  "params": {
   "w_minutes": [
@@ -275,7 +275,7 @@
  },
  "variant": {
   "mu_price": 8.0,
-  "expected": 172.2,
+  "expected": 163.5,
   "captain": "Sasha Vezenkov",
   "squad": [
    {
@@ -284,7 +284,7 @@
     "pos": "Forward",
     "role": "starter",
     "captain": true,
-    "md_pts": 28.46,
+    "md_pts": 28.49,
     "md_sd": 9.22
    },
    {
@@ -293,17 +293,8 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 20.08,
+    "md_pts": 20.18,
     "md_sd": 10.17
-   },
-   {
-    "platform_id": "3850",
-    "name": "Theo Maledon",
-    "pos": "Guard",
-    "role": "starter",
-    "captain": false,
-    "md_pts": 19.35,
-    "md_sd": 10.16
    },
    {
     "platform_id": "3843",
@@ -311,35 +302,35 @@
     "pos": "Center",
     "role": "starter",
     "captain": false,
-    "md_pts": 17.3,
+    "md_pts": 17.38,
     "md_sd": 11.08
    },
    {
-    "platform_id": "4094",
-    "name": "Kenan Kamenjas",
-    "pos": "Center",
+    "platform_id": "3838",
+    "name": "Collin Malcolm",
+    "pos": "Forward",
     "role": "starter",
     "captain": false,
-    "md_pts": 11.76,
-    "md_sd": 8.88
+    "md_pts": 13.12,
+    "md_sd": 7.26
    },
    {
     "platform_id": "3957",
     "name": "Oscar Da Silva",
     "pos": "Forward",
-    "role": "sixth",
+    "role": "starter",
     "captain": false,
-    "md_pts": 12.4,
+    "md_pts": 12.34,
     "md_sd": 8.07
    },
    {
-    "platform_id": "4360",
-    "name": "Evan Fournier",
+    "platform_id": "13960",
+    "name": "Killian Hayes",
     "pos": "Guard",
-    "role": "bench",
+    "role": "sixth",
     "captain": false,
-    "md_pts": 15.77,
-    "md_sd": 9.87
+    "md_pts": 13.1,
+    "md_sd": 7.91
    },
    {
     "platform_id": "8993",
@@ -347,49 +338,58 @@
     "pos": "Guard",
     "role": "bench",
     "captain": false,
-    "md_pts": 12.84,
+    "md_pts": 12.86,
     "md_sd": 9.23
    },
    {
-    "platform_id": "3991",
-    "name": "Alberto Abalde",
+    "platform_id": "4094",
+    "name": "Kenan Kamenjas",
+    "pos": "Center",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 11.75,
+    "md_sd": 8.88
+   },
+   {
+    "platform_id": "3918",
+    "name": "Marius Grigonis",
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 10.09,
-    "md_sd": 7.45
+    "md_pts": 11.02,
+    "md_sd": 7.56
    },
    {
-    "platform_id": "3916",
-    "name": "Gabriele Procida",
-    "pos": "Forward",
+    "platform_id": "7217",
+    "name": "Tyson Carter",
+    "pos": "Guard",
     "role": "bench",
     "captain": false,
-    "md_pts": 9.11,
-    "md_sd": 7.42
+    "md_pts": 10.18,
+    "md_sd": 9.53
    },
    {
-    "platform_id": "4172",
-    "name": "Dimitris Itoudis",
+    "platform_id": "4006",
+    "name": "Tomas Masiulis",
     "pos": "Head Coach",
     "role": "coach",
     "captain": false,
-    "md_pts": 10.53,
+    "md_pts": 7.52,
     "md_sd": 13.15
    }
   ],
   "trades_out": [
+   "Theo Maledon",
    "Vanja Marinkovic",
-   "Tyson Carter",
-   "Collin Malcolm",
+   "Alberto Abalde",
    "Ibon Navarro"
   ],
   "trades_in": [
-   "Evan Fournier",
+   "Killian Hayes",
+   "Marius Grigonis",
    "Cory Joseph",
-   "Dimitris Itoudis",
-   "Gabriele Procida"
+   "Tomas Masiulis"
   ],
-  "price_gain": 0.56
+  "price_gain": 1.14
  }
 }

@@ -1,4 +1,4 @@
-## run reason: manual  (deadline 2026-12-03T17:29:00+00:00, 69.67 h away)
+## run reason: manual  (deadline 2026-12-03T17:29:00+00:00, 2.79 h away)
 ## pull-official
 E2026: 140 games played, 0 box scores fetched now
 
@@ -6,11 +6,11 @@ E2026: 140 games played, 0 box scores fetched now
 pulled -> 
 /home/runner/work/euroleague-fantasy-agent/euroleague-fantasy-agent/data/raw/fan
 taking/md_15
-team: UnderTakers86  credits: 115.7  trades used: 0/4
+team: UnderTakers86  credits: 115.7  trades used: 4/4
 
 ## pull-external
   fantasyedge: 365 players, 15 columns kept
-price base: fantasyedge 238, top100_md1 122, first_seen 10
+price base: fantasyedge 239, top100_md1 122, first_seen 11
 
 ## build
         games  rows  mismatches
@@ -18,18 +18,18 @@ season
 E2026     140  3350           0
 teams mapped: 20; needs attention: 0
 method
-surname+team        314
-UNMATCHED            29
+surname+team        315
+UNMATCHED            30
 coach                20
 surname+any-team      1
 team context: 20 clubs · usage: 306 players · FDR: 20 clubs x next 5
-price base: fantasyedge 238, top100_md1 122, first_seen 10
+price base: fantasyedge 239, top100_md1 122, first_seen 11
 matchdays: 38 (one per round) · current MD 15 = R15, nights T1=2026-12-03, 
 T2=2026-12-04
 
 ## reconcile
-player-games compared: 5011
-exact matches: 3268 (65.2%)
+player-games compared: 5012
+exact matches: 3269 (65.2%)
   no_boxscore_row: 971
   no_player: 723
   MISMATCH: 49
@@ -163,10 +163,10 @@ top-100: 0 roster previews fetched now
 |---|---|---|---|---|---|---|
 | Sasha Vezenkov | F | OLY | 20.0 | 33 | 52 | 71 |
 | Kenan Kamenjas | C | KBA | 6.2 | 33 | 30 | 0 |
-| Theo Maledon | G | RMB | 13.8 | 30 | 30 | 7 |
+| Theo Maledon | G | RMB | 13.8 | 30 | 15 | 7 |
 | Moses Wright | C | MIL | 14.2 | 24 | 14 | 21 |
-| Nadir Hifi | G | PBB | 16.6 | 24 | 19 | 0 |
-| Ibon Navarro | H | CZV | 6.8 | 19 | 15 | 0 |
+| Nadir Hifi | G | PBB | 16.6 | 24 | 21 | 0 |
+| Ibon Navarro | H | CZV | 6.8 | 19 | 10 | 0 |
 
 ## backtest
              subset    n  mae_model  corr_model  mae_base_mean  corr_base_mean  

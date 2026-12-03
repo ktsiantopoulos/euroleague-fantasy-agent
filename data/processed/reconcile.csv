@@ -86,6 +86,7 @@ platform_id,matchday,person_code,game_code,platform_pts,official_pir,official_mi
 11492,12,014786,120,0.0,,,,,no_boxscore_row
 11492,13,014786,129,0.0,,,,,no_boxscore_row
 11492,14,014786,132,0.0,,,,,no_boxscore_row
+11493,14,015550,132,,0.0,0.0,False,0.0,ok
 11494,1,014728,1,0.0,,,,,no_boxscore_row
 11494,2,014728,12,0.0,,,,,no_boxscore_row
 11494,3,014728,21,0.0,,,,,no_boxscore_row

@@ -1011,17 +1011,17 @@ team_id,team_name,rank,matchday,team_pts_md,trades,formation_id,player_id,player
 2661380,mwlo☘️,39.0,1,182.9,0,27,3905,Iffe Lundberg,Guard,MTA,9,B,False,-3.0,8.3,False
 2661380,mwlo☘️,39.0,1,182.9,0,27,4009,Ousmane Diop,Center,MIL,10,B,False,0.0,4.0,True
 2661380,mwlo☘️,39.0,1,182.9,0,27,3897,Saras Jasikevicius,Head Coach,FBT,11,HC,False,10.0,9.0,True
-2788045,BB1,42.0,1,185.8,0,29,3768,Mathias Lessort,Center,PAO,1,S,False,30.8,14.4,True
-2788045,BB1,42.0,1,185.8,0,29,4009,Ousmane Diop,Center,MIL,2,S,False,0.0,4.0,True
-2788045,BB1,42.0,1,185.8,0,29,3766,Sasha Vezenkov,Forward,OLY,3,S,True,33.0,17.0,False
-2788045,BB1,42.0,1,185.8,0,29,8727,Braxton Key,Forward,FBT,4,S,False,24.2,8.0,False
-2788045,BB1,42.0,1,185.8,0,29,11540,Mario Saint-supery,Guard,VBC,5,S,False,11.0,4.7,False
-2788045,BB1,42.0,1,185.8,0,29,3791,Carlik Jones,Guard,PAR,6,6th,False,36.3,13.6,False
-2788045,BB1,42.0,1,185.8,0,29,3973,Joel Parra,Forward,BAR,7,B,False,0.0,7.0,False
-2788045,BB1,42.0,1,185.8,0,29,3793,Jordan Nwora,Forward,CZV,8,B,False,8.0,13.0,False
-2788045,BB1,42.0,1,185.8,0,29,8623,Kosta Kondic,Guard,DUB,9,B,False,0.0,4.2,True
-2788045,BB1,42.0,1,185.8,0,29,3975,Sebastian Herrera,Guard,PBB,10,B,False,7.0,5.0,False
-2788045,BB1,42.0,1,185.8,0,29,3897,Saras Jasikevicius,Head Coach,FBT,11,HC,False,10.0,9.0,True
+2788045,BigBen Tivat,42.0,1,185.8,0,29,3768,Mathias Lessort,Center,PAO,1,S,False,30.8,14.4,True
+2788045,BigBen Tivat,42.0,1,185.8,0,29,4009,Ousmane Diop,Center,MIL,2,S,False,0.0,4.0,True
+2788045,BigBen Tivat,42.0,1,185.8,0,29,3766,Sasha Vezenkov,Forward,OLY,3,S,True,33.0,17.0,False
+2788045,BigBen Tivat,42.0,1,185.8,0,29,8727,Braxton Key,Forward,FBT,4,S,False,24.2,8.0,False
+2788045,BigBen Tivat,42.0,1,185.8,0,29,11540,Mario Saint-supery,Guard,VBC,5,S,False,11.0,4.7,False
+2788045,BigBen Tivat,42.0,1,185.8,0,29,3791,Carlik Jones,Guard,PAR,6,6th,False,36.3,13.6,False
+2788045,BigBen Tivat,42.0,1,185.8,0,29,3973,Joel Parra,Forward,BAR,7,B,False,0.0,7.0,False
+2788045,BigBen Tivat,42.0,1,185.8,0,29,3793,Jordan Nwora,Forward,CZV,8,B,False,8.0,13.0,False
+2788045,BigBen Tivat,42.0,1,185.8,0,29,8623,Kosta Kondic,Guard,DUB,9,B,False,0.0,4.2,True
+2788045,BigBen Tivat,42.0,1,185.8,0,29,3975,Sebastian Herrera,Guard,PBB,10,B,False,7.0,5.0,False
+2788045,BigBen Tivat,42.0,1,185.8,0,29,3897,Saras Jasikevicius,Head Coach,FBT,11,HC,False,10.0,9.0,True
 2816161,,,1,117.9,0,28,4808,Bruno Fernando,Center,EFS,1,S,False,3.0,10.3,False
 2816161,,,1,117.9,0,28,3843,Moses Wright,Center,MIL,2,S,False,9.0,14.0,False
 2816161,,,1,117.9,0,28,3766,Sasha Vezenkov,Forward,OLY,3,S,True,33.0,17.0,False
@@ -4289,17 +4289,17 @@ team_id,team_name,rank,matchday,team_pts_md,trades,formation_id,player_id,player
 2661380,mwlo☘️,39.0,2,201.2,4,28,3915,Matteo Spagnolo,Guard,KBA,9,B,False,4.0,6.4,True
 2661380,mwlo☘️,39.0,2,201.2,4,28,8727,Braxton Key,Forward,FBT,10,B,False,0.0,8.6,False
 2661380,mwlo☘️,39.0,2,201.2,4,28,3897,Saras Jasikevicius,Head Coach,FBT,11,HC,False,25.0,9.0,True
-2788045,BB1,42.0,2,163.4,4,30,3768,Mathias Lessort,Center,PAO,1,S,False,24.2,15.0,True
-2788045,BB1,42.0,2,163.4,4,30,3766,Sasha Vezenkov,Forward,OLY,2,S,True,28.6,17.6,False
-2788045,BB1,42.0,2,163.4,4,30,3973,Joel Parra,Forward,BAR,3,S,False,7.0,6.7,False
-2788045,BB1,42.0,2,163.4,4,30,3936,Nikos Rogkavopoulos,Forward,PAO,4,S,False,19.8,4.4,True
-2788045,BB1,42.0,2,163.4,4,30,3791,Carlik Jones,Guard,PAR,5,S,False,28.6,14.5,False
-2788045,BB1,42.0,2,163.4,4,30,11521,Marc-owen Fodzo Dada,Guard,ASV,6,6th,False,-1.0,5.3,False
-2788045,BB1,42.0,2,163.4,4,30,8727,Braxton Key,Forward,FBT,7,B,False,0.0,8.6,False
-2788045,BB1,42.0,2,163.4,4,30,7226,Allan Dokossi,Center,PBB,8,B,False,-1.0,8.1,True
-2788045,BB1,42.0,2,163.4,4,30,11540,Mario Saint-supery,Guard,VBC,9,B,False,-1.8,4.9,False
-2788045,BB1,42.0,2,163.4,4,30,3975,Sebastian Herrera,Guard,PBB,10,B,False,8.0,5.1,False
-2788045,BB1,42.0,2,163.4,4,30,3868,Zeljko Obradovic,Head Coach,PAO,11,HC,False,25.0,10.3,True
+2788045,BigBen Tivat,42.0,2,163.4,4,30,3768,Mathias Lessort,Center,PAO,1,S,False,24.2,15.0,True
+2788045,BigBen Tivat,42.0,2,163.4,4,30,3766,Sasha Vezenkov,Forward,OLY,2,S,True,28.6,17.6,False
+2788045,BigBen Tivat,42.0,2,163.4,4,30,3973,Joel Parra,Forward,BAR,3,S,False,7.0,6.7,False
+2788045,BigBen Tivat,42.0,2,163.4,4,30,3936,Nikos Rogkavopoulos,Forward,PAO,4,S,False,19.8,4.4,True
+2788045,BigBen Tivat,42.0,2,163.4,4,30,3791,Carlik Jones,Guard,PAR,5,S,False,28.6,14.5,False
+2788045,BigBen Tivat,42.0,2,163.4,4,30,11521,Marc-owen Fodzo Dada,Guard,ASV,6,6th,False,-1.0,5.3,False
+2788045,BigBen Tivat,42.0,2,163.4,4,30,8727,Braxton Key,Forward,FBT,7,B,False,0.0,8.6,False
+2788045,BigBen Tivat,42.0,2,163.4,4,30,7226,Allan Dokossi,Center,PBB,8,B,False,-1.0,8.1,True
+2788045,BigBen Tivat,42.0,2,163.4,4,30,11540,Mario Saint-supery,Guard,VBC,9,B,False,-1.8,4.9,False
+2788045,BigBen Tivat,42.0,2,163.4,4,30,3975,Sebastian Herrera,Guard,PBB,10,B,False,8.0,5.1,False
+2788045,BigBen Tivat,42.0,2,163.4,4,30,3868,Zeljko Obradovic,Head Coach,PAO,11,HC,False,25.0,10.3,True
 2816161,,,2,189.75,4,27,3843,Moses Wright,Center,MIL,1,S,False,17.6,13.7,False
 2816161,,,2,189.75,4,27,3766,Sasha Vezenkov,Forward,OLY,2,S,True,28.6,17.6,False
 2816161,,,2,189.75,4,27,3973,Joel Parra,Forward,BAR,3,S,False,7.0,6.7,False
@@ -7567,17 +7567,17 @@ team_id,team_name,rank,matchday,team_pts_md,trades,formation_id,player_id,player
 2661380,mwlo☘️,39.0,3,163.85,3,27,4019,Panagiotis Kalaitzakis,Guard,PAO,9,B,False,4.4,4.3,True
 2661380,mwlo☘️,39.0,3,163.85,3,27,3973,Joel Parra,Forward,BAR,10,B,False,8.8,6.7,False
 2661380,mwlo☘️,39.0,3,163.85,3,27,4255,Xavier Albert,Head Coach,VBC,11,HC,False,20.0,7.6,True
-2788045,BB1,42.0,3,160.95,3,30,7424,Aliou Diarra,Center,VIR,1,S,False,33.0,7.2,True
-2788045,BB1,42.0,3,160.95,3,30,3766,Sasha Vezenkov,Forward,OLY,2,S,False,23.0,18.0,False
-2788045,BB1,42.0,3,160.95,3,30,7221,Azuolas Tubelis,Forward,ZAL,3,S,False,25.0,12.0,False
-2788045,BB1,42.0,3,160.95,3,30,3933,Leopold Cavaliere,Forward,PBB,4,S,False,11.0,4.8,True
-2788045,BB1,42.0,3,160.95,3,30,3791,Carlik Jones,Guard,PAR,5,S,True,14.3,15.0,False
-2788045,BB1,42.0,3,160.95,3,30,3768,Mathias Lessort,Center,PAO,6,6th,False,12.1,15.3,True
-2788045,BB1,42.0,3,160.95,3,30,3936,Nikos Rogkavopoulos,Forward,PAO,7,B,False,0.0,5.0,True
-2788045,BB1,42.0,3,160.95,3,30,11521,Marc-owen Fodzo Dada,Guard,ASV,8,B,False,3.0,5.0,False
-2788045,BB1,42.0,3,160.95,3,30,11540,Mario Saint-supery,Guard,VBC,9,B,False,-0.9,4.6,False
-2788045,BB1,42.0,3,160.95,3,30,3975,Sebastian Herrera,Guard,PBB,10,B,False,4.4,5.2,False
-2788045,BB1,42.0,3,160.95,3,30,3868,Zeljko Obradovic,Head Coach,PAO,11,HC,False,25.0,10.7,True
+2788045,BigBen Tivat,42.0,3,160.95,3,30,7424,Aliou Diarra,Center,VIR,1,S,False,33.0,7.2,True
+2788045,BigBen Tivat,42.0,3,160.95,3,30,3766,Sasha Vezenkov,Forward,OLY,2,S,False,23.0,18.0,False
+2788045,BigBen Tivat,42.0,3,160.95,3,30,7221,Azuolas Tubelis,Forward,ZAL,3,S,False,25.0,12.0,False
+2788045,BigBen Tivat,42.0,3,160.95,3,30,3933,Leopold Cavaliere,Forward,PBB,4,S,False,11.0,4.8,True
+2788045,BigBen Tivat,42.0,3,160.95,3,30,3791,Carlik Jones,Guard,PAR,5,S,True,14.3,15.0,False
+2788045,BigBen Tivat,42.0,3,160.95,3,30,3768,Mathias Lessort,Center,PAO,6,6th,False,12.1,15.3,True
+2788045,BigBen Tivat,42.0,3,160.95,3,30,3936,Nikos Rogkavopoulos,Forward,PAO,7,B,False,0.0,5.0,True
+2788045,BigBen Tivat,42.0,3,160.95,3,30,11521,Marc-owen Fodzo Dada,Guard,ASV,8,B,False,3.0,5.0,False
+2788045,BigBen Tivat,42.0,3,160.95,3,30,11540,Mario Saint-supery,Guard,VBC,9,B,False,-0.9,4.6,False
+2788045,BigBen Tivat,42.0,3,160.95,3,30,3975,Sebastian Herrera,Guard,PBB,10,B,False,4.4,5.2,False
+2788045,BigBen Tivat,42.0,3,160.95,3,30,3868,Zeljko Obradovic,Head Coach,PAO,11,HC,False,25.0,10.7,True
 2816161,,,3,168.4,3,27,3843,Moses Wright,Center,MIL,1,S,False,19.0,13.8,False
 2816161,,,3,168.4,3,27,7221,Azuolas Tubelis,Forward,ZAL,2,S,False,25.0,12.0,False
 2816161,,,3,168.4,3,27,3973,Joel Parra,Forward,BAR,3,S,False,8.8,6.7,False
@@ -10845,17 +10845,17 @@ team_id,team_name,rank,matchday,team_pts_md,trades,formation_id,player_id,player
 2661380,mwlo☘️,39.0,4,133.9,4,28,8644,Stefan Joksimovic,Forward,KBA,9,B,False,4.0,4.0,False
 2661380,mwlo☘️,39.0,4,133.9,4,28,3973,Joel Parra,Forward,BAR,10,B,False,4.0,6.8,False
 2661380,mwlo☘️,39.0,4,133.9,4,28,3872,Pedro Martinez,Head Coach,RMB,11,HC,False,10.0,8.1,True
-2788045,BB1,42.0,4,151.15,4,29,3768,Mathias Lessort,Center,PAO,1,S,False,33.0,15.1,True
-2788045,BB1,42.0,4,151.15,4,29,7424,Aliou Diarra,Center,VIR,2,S,False,19.8,8.2,True
-2788045,BB1,42.0,4,151.15,4,29,3766,Sasha Vezenkov,Forward,OLY,3,S,True,7.7,18.1,False
-2788045,BB1,42.0,4,151.15,4,29,3936,Nikos Rogkavopoulos,Forward,PAO,4,S,False,14.3,4.9,True
-2788045,BB1,42.0,4,151.15,4,29,3842,Scottie Wilbekin,Guard,BJK,5,S,False,18.7,8.5,False
-2788045,BB1,42.0,4,151.15,4,29,7221,Azuolas Tubelis,Forward,ZAL,6,6th,False,11.0,12.5,False
-2788045,BB1,42.0,4,151.15,4,29,11521,Marc-owen Fodzo Dada,Guard,ASV,7,B,False,0.0,4.9,False
-2788045,BB1,42.0,4,151.15,4,29,3850,Theo Maledon,Guard,RMB,8,B,False,13.2,11.2,False
-2788045,BB1,42.0,4,151.15,4,29,3933,Leopold Cavaliere,Forward,PBB,9,B,False,7.0,5.0,True
-2788045,BB1,42.0,4,151.15,4,29,4258,Josep Puerto,Guard,VBC,10,B,False,7.7,5.5,True
-2788045,BB1,42.0,4,151.15,4,29,3885,Georgios Bartzokas,Head Coach,OLY,11,HC,False,25.0,9.9,True
+2788045,BigBen Tivat,42.0,4,151.15,4,29,3768,Mathias Lessort,Center,PAO,1,S,False,33.0,15.1,True
+2788045,BigBen Tivat,42.0,4,151.15,4,29,7424,Aliou Diarra,Center,VIR,2,S,False,19.8,8.2,True
+2788045,BigBen Tivat,42.0,4,151.15,4,29,3766,Sasha Vezenkov,Forward,OLY,3,S,True,7.7,18.1,False
+2788045,BigBen Tivat,42.0,4,151.15,4,29,3936,Nikos Rogkavopoulos,Forward,PAO,4,S,False,14.3,4.9,True
+2788045,BigBen Tivat,42.0,4,151.15,4,29,3842,Scottie Wilbekin,Guard,BJK,5,S,False,18.7,8.5,False
+2788045,BigBen Tivat,42.0,4,151.15,4,29,7221,Azuolas Tubelis,Forward,ZAL,6,6th,False,11.0,12.5,False
+2788045,BigBen Tivat,42.0,4,151.15,4,29,11521,Marc-owen Fodzo Dada,Guard,ASV,7,B,False,0.0,4.9,False
+2788045,BigBen Tivat,42.0,4,151.15,4,29,3850,Theo Maledon,Guard,RMB,8,B,False,13.2,11.2,False
+2788045,BigBen Tivat,42.0,4,151.15,4,29,3933,Leopold Cavaliere,Forward,PBB,9,B,False,7.0,5.0,True
+2788045,BigBen Tivat,42.0,4,151.15,4,29,4258,Josep Puerto,Guard,VBC,10,B,False,7.7,5.5,True
+2788045,BigBen Tivat,42.0,4,151.15,4,29,3885,Georgios Bartzokas,Head Coach,OLY,11,HC,False,25.0,9.9,True
 2816161,,,4,158.25,4,27,7424,Aliou Diarra,Center,VIR,1,S,False,19.8,8.2,True
 2816161,,,4,158.25,4,27,3936,Nikos Rogkavopoulos,Forward,PAO,2,S,False,14.3,4.9,False
 2816161,,,4,158.25,4,27,7221,Azuolas Tubelis,Forward,ZAL,3,S,False,11.0,12.5,False
@@ -14123,17 +14123,17 @@ team_id,team_name,rank,matchday,team_pts_md,trades,formation_id,player_id,player
 2661380,mwlo☘️,39.0,5,122.25,4,27,8644,Stefan Joksimovic,Forward,KBA,9,B,False,-1.0,4.0,False
 2661380,mwlo☘️,39.0,5,122.25,4,27,11540,Mario Saint-supery,Guard,VBC,10,B,False,-3.0,4.3,True
 2661380,mwlo☘️,39.0,5,122.25,4,27,3921,Pablo Laso,Head Coach,EFS,11,HC,False,-5.0,6.3,True
-2788045,BB1,42.0,5,152.5,4,27,3768,Mathias Lessort,Center,PAO,1,S,False,16.5,15.8,True
-2788045,BB1,42.0,5,152.5,4,27,3766,Sasha Vezenkov,Forward,OLY,2,S,False,17.6,17.6,False
-2788045,BB1,42.0,5,152.5,4,27,4246,Semi Ojeleye,Forward,CZV,3,S,False,19.8,8.3,True
-2788045,BB1,42.0,5,152.5,4,27,3903,Elijah Bryant,Guard,HTA,4,S,True,16.5,17.3,False
-2788045,BB1,42.0,5,152.5,4,27,3850,Theo Maledon,Guard,RMB,5,S,False,25.3,11.2,False
-2788045,BB1,42.0,5,152.5,4,27,7424,Aliou Diarra,Center,VIR,6,6th,False,19.8,8.6,True
-2788045,BB1,42.0,5,152.5,4,27,11540,Mario Saint-supery,Guard,VBC,7,B,False,-3.0,4.3,False
-2788045,BB1,42.0,5,152.5,4,27,11521,Marc-owen Fodzo Dada,Guard,ASV,8,B,False,0.0,4.7,False
-2788045,BB1,42.0,5,152.5,4,27,3933,Leopold Cavaliere,Forward,PBB,9,B,False,4.0,5.1,True
-2788045,BB1,42.0,5,152.5,4,27,3936,Nikos Rogkavopoulos,Forward,PAO,10,B,False,0.0,5.3,True
-2788045,BB1,42.0,5,152.5,4,27,4172,Dimitris Itoudis,Head Coach,HTA,11,HC,False,20.0,7.8,True
+2788045,BigBen Tivat,42.0,5,152.5,4,27,3768,Mathias Lessort,Center,PAO,1,S,False,16.5,15.8,True
+2788045,BigBen Tivat,42.0,5,152.5,4,27,3766,Sasha Vezenkov,Forward,OLY,2,S,False,17.6,17.6,False
+2788045,BigBen Tivat,42.0,5,152.5,4,27,4246,Semi Ojeleye,Forward,CZV,3,S,False,19.8,8.3,True
+2788045,BigBen Tivat,42.0,5,152.5,4,27,3903,Elijah Bryant,Guard,HTA,4,S,True,16.5,17.3,False
+2788045,BigBen Tivat,42.0,5,152.5,4,27,3850,Theo Maledon,Guard,RMB,5,S,False,25.3,11.2,False
+2788045,BigBen Tivat,42.0,5,152.5,4,27,7424,Aliou Diarra,Center,VIR,6,6th,False,19.8,8.6,True
+2788045,BigBen Tivat,42.0,5,152.5,4,27,11540,Mario Saint-supery,Guard,VBC,7,B,False,-3.0,4.3,False
+2788045,BigBen Tivat,42.0,5,152.5,4,27,11521,Marc-owen Fodzo Dada,Guard,ASV,8,B,False,0.0,4.7,False
+2788045,BigBen Tivat,42.0,5,152.5,4,27,3933,Leopold Cavaliere,Forward,PBB,9,B,False,4.0,5.1,True
+2788045,BigBen Tivat,42.0,5,152.5,4,27,3936,Nikos Rogkavopoulos,Forward,PAO,10,B,False,0.0,5.3,True
+2788045,BigBen Tivat,42.0,5,152.5,4,27,4172,Dimitris Itoudis,Head Coach,HTA,11,HC,False,20.0,7.8,True
 2816161,,,5,167.1,4,27,4233,Mfiondu Kabengele,Center,DUB,1,S,False,25.3,14.5,False
 2816161,,,5,167.1,4,27,3766,Sasha Vezenkov,Forward,OLY,2,S,False,17.6,17.6,False
 2816161,,,5,167.1,4,27,8727,Braxton Key,Forward,FBT,3,S,False,15.4,8.7,False
@@ -17401,17 +17401,17 @@ team_id,team_name,rank,matchday,team_pts_md,trades,formation_id,player_id,player
 2661380,mwlo☘️,39.0,6,210.5,4,27,8644,Stefan Joksimovic,Forward,KBA,9,B,False,0.0,4.0,False
 2661380,mwlo☘️,39.0,6,210.5,4,27,11540,Mario Saint-supery,Guard,VBC,10,B,False,0.0,4.0,True
 2661380,mwlo☘️,39.0,6,210.5,4,27,3872,Pedro Martinez,Head Coach,RMB,11,HC,False,20.0,8.3,True
-2788045,BB1,42.0,6,184.45,4,27,3769,Walter Tavares,Center,RMB,1,S,False,15.4,14.7,False
-2788045,BB1,42.0,6,184.45,4,27,3766,Sasha Vezenkov,Forward,OLY,2,S,True,41.8,17.5,False
-2788045,BB1,42.0,6,184.45,4,27,4246,Semi Ojeleye,Forward,CZV,3,S,False,8.8,8.7,True
-2788045,BB1,42.0,6,184.45,4,27,3850,Theo Maledon,Guard,RMB,4,S,False,28.6,11.7,False
-2788045,BB1,42.0,6,184.45,4,27,3795,TJ Shorts,Guard,VBC,5,S,False,13.0,15.7,False
-2788045,BB1,42.0,6,184.45,4,27,7424,Aliou Diarra,Center,VIR,6,6th,False,16.5,9.0,True
-2788045,BB1,42.0,6,184.45,4,27,11540,Mario Saint-supery,Guard,VBC,7,B,False,0.0,4.0,False
-2788045,BB1,42.0,6,184.45,4,27,11521,Marc-owen Fodzo Dada,Guard,ASV,8,B,False,2.0,4.6,False
-2788045,BB1,42.0,6,184.45,4,27,3933,Leopold Cavaliere,Forward,PBB,9,B,False,3.0,5.0,True
-2788045,BB1,42.0,6,184.45,4,27,3869,Mikael Jantunen,Forward,RMB,10,B,False,12.1,6.0,False
-2788045,BB1,42.0,6,184.45,4,27,3897,Saras Jasikevicius,Head Coach,FBT,11,HC,False,10.0,9.2,True
+2788045,BigBen Tivat,42.0,6,184.45,4,27,3769,Walter Tavares,Center,RMB,1,S,False,15.4,14.7,False
+2788045,BigBen Tivat,42.0,6,184.45,4,27,3766,Sasha Vezenkov,Forward,OLY,2,S,True,41.8,17.5,False
+2788045,BigBen Tivat,42.0,6,184.45,4,27,4246,Semi Ojeleye,Forward,CZV,3,S,False,8.8,8.7,True
+2788045,BigBen Tivat,42.0,6,184.45,4,27,3850,Theo Maledon,Guard,RMB,4,S,False,28.6,11.7,False
+2788045,BigBen Tivat,42.0,6,184.45,4,27,3795,TJ Shorts,Guard,VBC,5,S,False,13.0,15.7,False
+2788045,BigBen Tivat,42.0,6,184.45,4,27,7424,Aliou Diarra,Center,VIR,6,6th,False,16.5,9.0,True
+2788045,BigBen Tivat,42.0,6,184.45,4,27,11540,Mario Saint-supery,Guard,VBC,7,B,False,0.0,4.0,False
+2788045,BigBen Tivat,42.0,6,184.45,4,27,11521,Marc-owen Fodzo Dada,Guard,ASV,8,B,False,2.0,4.6,False
+2788045,BigBen Tivat,42.0,6,184.45,4,27,3933,Leopold Cavaliere,Forward,PBB,9,B,False,3.0,5.0,True
+2788045,BigBen Tivat,42.0,6,184.45,4,27,3869,Mikael Jantunen,Forward,RMB,10,B,False,12.1,6.0,False
+2788045,BigBen Tivat,42.0,6,184.45,4,27,3897,Saras Jasikevicius,Head Coach,FBT,11,HC,False,10.0,9.2,True
 2816161,,,6,209.95,4,31,4233,Mfiondu Kabengele,Center,DUB,1,S,False,19.8,14.9,False
 2816161,,,6,209.95,4,31,3766,Sasha Vezenkov,Forward,OLY,2,S,True,41.8,17.5,False
 2816161,,,6,209.95,4,31,3851,Andres Feliz,Guard,RMB,3,S,False,33.0,7.2,False
@@ -20679,17 +20679,17 @@ team_id,team_name,rank,matchday,team_pts_md,trades,formation_id,player_id,player
 2661380,mwlo☘️,39.0,7,168.9,7,30,4084,Dustin Sleva,Forward,ZAL,9,B,False,14.3,6.0,True
 2661380,mwlo☘️,39.0,7,168.9,7,30,11540,Mario Saint-supery,Guard,VBC,10,B,False,1.1,4.0,True
 2661380,mwlo☘️,39.0,7,168.9,7,30,4006,Tomas Masiulis,Head Coach,ZAL,11,HC,False,20.0,6.3,True
-2788045,BB1,42.0,7,125.35,7,30,7424,Aliou Diarra,Center,VIR,1,S,False,22.0,9.3,True
-2788045,BB1,42.0,7,125.35,7,30,3838,Collin Malcolm,Forward,EFS,2,S,False,12.1,8.7,False
-2788045,BB1,42.0,7,125.35,7,30,4005,Edwin Jackson,Forward,ASV,3,S,False,0.0,4.5,True
-2788045,BB1,42.0,7,125.35,7,30,3766,Sasha Vezenkov,Forward,OLY,4,S,True,20.0,18.4,False
-2788045,BB1,42.0,7,125.35,7,30,3903,Elijah Bryant,Guard,HTA,5,S,False,14.3,17.4,False
-2788045,BB1,42.0,7,125.35,7,30,3851,Andres Feliz,Guard,RMB,6,6th,False,18.7,8.2,False
-2788045,BB1,42.0,7,125.35,7,30,3850,Theo Maledon,Guard,RMB,7,B,False,4.4,12.3,False
-2788045,BB1,42.0,7,125.35,7,30,4097,Nikola Tanaskovic,Center,PAR,8,B,False,0.0,7.7,True
-2788045,BB1,42.0,7,125.35,7,30,3836,Konstantinos Mitoglou,Forward,PAO,9,B,False,11.0,6.2,True
-2788045,BB1,42.0,7,125.35,7,30,11540,Mario Saint-supery,Guard,VBC,10,B,False,1.1,4.0,False
-2788045,BB1,42.0,7,125.35,7,30,3868,Zeljko Obradovic,Head Coach,PAO,11,HC,False,10.0,11.1,True
+2788045,BigBen Tivat,42.0,7,125.35,7,30,7424,Aliou Diarra,Center,VIR,1,S,False,22.0,9.3,True
+2788045,BigBen Tivat,42.0,7,125.35,7,30,3838,Collin Malcolm,Forward,EFS,2,S,False,12.1,8.7,False
+2788045,BigBen Tivat,42.0,7,125.35,7,30,4005,Edwin Jackson,Forward,ASV,3,S,False,0.0,4.5,True
+2788045,BigBen Tivat,42.0,7,125.35,7,30,3766,Sasha Vezenkov,Forward,OLY,4,S,True,20.0,18.4,False
+2788045,BigBen Tivat,42.0,7,125.35,7,30,3903,Elijah Bryant,Guard,HTA,5,S,False,14.3,17.4,False
+2788045,BigBen Tivat,42.0,7,125.35,7,30,3851,Andres Feliz,Guard,RMB,6,6th,False,18.7,8.2,False
+2788045,BigBen Tivat,42.0,7,125.35,7,30,3850,Theo Maledon,Guard,RMB,7,B,False,4.4,12.3,False
+2788045,BigBen Tivat,42.0,7,125.35,7,30,4097,Nikola Tanaskovic,Center,PAR,8,B,False,0.0,7.7,True
+2788045,BigBen Tivat,42.0,7,125.35,7,30,3836,Konstantinos Mitoglou,Forward,PAO,9,B,False,11.0,6.2,True
+2788045,BigBen Tivat,42.0,7,125.35,7,30,11540,Mario Saint-supery,Guard,VBC,10,B,False,1.1,4.0,False
+2788045,BigBen Tivat,42.0,7,125.35,7,30,3868,Zeljko Obradovic,Head Coach,PAO,11,HC,False,10.0,11.1,True
 2816161,,,7,180.6,6,28,7424,Aliou Diarra,Center,VIR,1,S,True,22.0,9.3,True
 2816161,,,7,180.6,6,28,4233,Mfiondu Kabengele,Center,DUB,2,S,False,31.9,15.0,False
 2816161,,,7,180.6,6,28,3838,Collin Malcolm,Forward,EFS,3,S,False,12.1,8.7,False
@@ -23814,17 +23814,17 @@ team_id,team_name,rank,matchday,team_pts_md,trades,formation_id,player_id,player
 2661380,mwlo☘️,39.0,8,188.7,4,27,4246,Semi Ojeleye,Forward,CZV,9,B,False,1.1,9.0,True
 2661380,mwlo☘️,39.0,8,188.7,4,27,3976,Arijan Lakic,Forward,PAR,10,B,False,0.0,4.0,True
 2661380,mwlo☘️,39.0,8,188.7,4,27,3938,Ibon Navarro,Head Coach,CZV,11,HC,False,25.0,6.7,True
-2788045,BB1,42.0,8,168.65,4,28,4233,Mfiondu Kabengele,Center,DUB,1,S,False,25.0,15.6,False
-2788045,BB1,42.0,8,168.65,4,28,7424,Aliou Diarra,Center,VIR,2,S,False,16.0,9.8,True
-2788045,BB1,42.0,8,168.65,4,28,3766,Sasha Vezenkov,Forward,OLY,3,S,False,20.9,18.4,False
-2788045,BB1,42.0,8,168.65,4,28,3850,Theo Maledon,Guard,RMB,4,S,False,17.6,11.9,False
-2788045,BB1,42.0,8,168.65,4,28,3903,Elijah Bryant,Guard,HTA,5,S,True,38.5,17.2,False
-2788045,BB1,42.0,8,168.65,4,28,8644,Stefan Joksimovic,Forward,KBA,6,6th,False,10.0,4.3,True
-2788045,BB1,42.0,8,168.65,4,28,3851,Andres Feliz,Guard,RMB,7,B,False,9.9,8.6,False
-2788045,BB1,42.0,8,168.65,4,28,3836,Konstantinos Mitoglou,Forward,PAO,8,B,False,0.0,6.4,True
-2788045,BB1,42.0,8,168.65,4,28,3983,Dejan Davidovac,Forward,CZV,9,B,False,4.4,4.4,True
-2788045,BB1,42.0,8,168.65,4,28,11540,Mario Saint-supery,Guard,VBC,10,B,False,0.0,4.0,False
-2788045,BB1,42.0,8,168.65,4,28,7235,Xavi Pascual,Head Coach,DUB,11,HC,False,-5.0,8.2,True
+2788045,BigBen Tivat,42.0,8,168.65,4,28,4233,Mfiondu Kabengele,Center,DUB,1,S,False,25.0,15.6,False
+2788045,BigBen Tivat,42.0,8,168.65,4,28,7424,Aliou Diarra,Center,VIR,2,S,False,16.0,9.8,True
+2788045,BigBen Tivat,42.0,8,168.65,4,28,3766,Sasha Vezenkov,Forward,OLY,3,S,False,20.9,18.4,False
+2788045,BigBen Tivat,42.0,8,168.65,4,28,3850,Theo Maledon,Guard,RMB,4,S,False,17.6,11.9,False
+2788045,BigBen Tivat,42.0,8,168.65,4,28,3903,Elijah Bryant,Guard,HTA,5,S,True,38.5,17.2,False
+2788045,BigBen Tivat,42.0,8,168.65,4,28,8644,Stefan Joksimovic,Forward,KBA,6,6th,False,10.0,4.3,True
+2788045,BigBen Tivat,42.0,8,168.65,4,28,3851,Andres Feliz,Guard,RMB,7,B,False,9.9,8.6,False
+2788045,BigBen Tivat,42.0,8,168.65,4,28,3836,Konstantinos Mitoglou,Forward,PAO,8,B,False,0.0,6.4,True
+2788045,BigBen Tivat,42.0,8,168.65,4,28,3983,Dejan Davidovac,Forward,CZV,9,B,False,4.4,4.4,True
+2788045,BigBen Tivat,42.0,8,168.65,4,28,11540,Mario Saint-supery,Guard,VBC,10,B,False,0.0,4.0,False
+2788045,BigBen Tivat,42.0,8,168.65,4,28,7235,Xavi Pascual,Head Coach,DUB,11,HC,False,-5.0,8.2,True
 2889864,Nablesnotesni,74.0,8,153.8,4,27,4233,Mfiondu Kabengele,Center,DUB,1,S,False,25.0,15.6,False
 2889864,Nablesnotesni,74.0,8,153.8,4,27,3991,Alberto Abalde,Forward,RMB,2,S,False,15.4,5.0,False
 2889864,Nablesnotesni,74.0,8,153.8,4,27,3766,Sasha Vezenkov,Forward,OLY,3,S,True,20.9,18.4,False
@@ -26696,17 +26696,17 @@ team_id,team_name,rank,matchday,team_pts_md,trades,formation_id,player_id,player
 2661380,mwlo☘️,39.0,9,121.8,4,27,4246,Semi Ojeleye,Forward,CZV,9,B,False,12.1,8.7,True
 2661380,mwlo☘️,39.0,9,121.8,4,27,3976,Arijan Lakic,Forward,PAR,10,B,False,-2.0,4.0,True
 2661380,mwlo☘️,39.0,9,121.8,4,27,3938,Ibon Navarro,Head Coach,CZV,11,HC,False,25.0,7.2,True
-2788045,BB1,42.0,9,161.3,4,28,3769,Walter Tavares,Center,RMB,1,S,False,18.7,15.1,False
-2788045,BB1,42.0,9,161.3,4,28,7424,Aliou Diarra,Center,VIR,2,S,False,12.0,10.0,True
-2788045,BB1,42.0,9,161.3,4,28,3766,Sasha Vezenkov,Forward,OLY,3,S,True,24.2,18.4,False
-2788045,BB1,42.0,9,161.3,4,28,3850,Theo Maledon,Guard,RMB,4,S,False,38.5,12.1,False
-2788045,BB1,42.0,9,161.3,4,28,7217,Tyson Carter,Guard,CZV,5,S,False,14.3,7.3,False
-2788045,BB1,42.0,9,161.3,4,28,3903,Elijah Bryant,Guard,HTA,6,6th,False,-6.0,18.0,False
-2788045,BB1,42.0,9,161.3,4,28,3851,Andres Feliz,Guard,RMB,7,B,False,6.6,8.6,False
-2788045,BB1,42.0,9,161.3,4,28,8644,Stefan Joksimovic,Forward,KBA,8,B,False,1.0,4.5,True
-2788045,BB1,42.0,9,161.3,4,28,3983,Dejan Davidovac,Forward,CZV,9,B,False,13.2,4.4,True
-2788045,BB1,42.0,9,161.3,4,28,3933,Leopold Cavaliere,Forward,PBB,10,B,False,0.0,4.5,True
-2788045,BB1,42.0,9,161.3,4,28,3938,Ibon Navarro,Head Coach,CZV,11,HC,False,25.0,7.2,True
+2788045,BigBen Tivat,42.0,9,161.3,4,28,3769,Walter Tavares,Center,RMB,1,S,False,18.7,15.1,False
+2788045,BigBen Tivat,42.0,9,161.3,4,28,7424,Aliou Diarra,Center,VIR,2,S,False,12.0,10.0,True
+2788045,BigBen Tivat,42.0,9,161.3,4,28,3766,Sasha Vezenkov,Forward,OLY,3,S,True,24.2,18.4,False
+2788045,BigBen Tivat,42.0,9,161.3,4,28,3850,Theo Maledon,Guard,RMB,4,S,False,38.5,12.1,False
+2788045,BigBen Tivat,42.0,9,161.3,4,28,7217,Tyson Carter,Guard,CZV,5,S,False,14.3,7.3,False
+2788045,BigBen Tivat,42.0,9,161.3,4,28,3903,Elijah Bryant,Guard,HTA,6,6th,False,-6.0,18.0,False
+2788045,BigBen Tivat,42.0,9,161.3,4,28,3851,Andres Feliz,Guard,RMB,7,B,False,6.6,8.6,False
+2788045,BigBen Tivat,42.0,9,161.3,4,28,8644,Stefan Joksimovic,Forward,KBA,8,B,False,1.0,4.5,True
+2788045,BigBen Tivat,42.0,9,161.3,4,28,3983,Dejan Davidovac,Forward,CZV,9,B,False,13.2,4.4,True
+2788045,BigBen Tivat,42.0,9,161.3,4,28,3933,Leopold Cavaliere,Forward,PBB,10,B,False,0.0,4.5,True
+2788045,BigBen Tivat,42.0,9,161.3,4,28,3938,Ibon Navarro,Head Coach,CZV,11,HC,False,25.0,7.2,True
 2889864,Nablesnotesni,74.0,9,165.55,4,31,7226,Allan Dokossi,Center,PBB,1,S,False,17.6,8.5,True
 2889864,Nablesnotesni,74.0,9,165.55,4,31,3766,Sasha Vezenkov,Forward,OLY,2,S,False,24.2,18.4,False
 2889864,Nablesnotesni,74.0,9,165.55,4,31,3903,Elijah Bryant,Guard,HTA,3,S,False,-6.0,18.0,False
@@ -29204,17 +29204,17 @@ team_id,team_name,rank,matchday,team_pts_md,trades,formation_id,player_id,player
 2661380,mwlo☘️,39.0,10,215.05,4,27,7424,Aliou Diarra,Center,VIR,9,B,False,30.0,10.0,True
 2661380,mwlo☘️,39.0,10,215.05,4,27,3976,Arijan Lakic,Forward,PAR,10,B,False,-0.9,4.0,True
 2661380,mwlo☘️,39.0,10,215.05,4,27,3943,Joan Penarroya,Head Coach,PAR,11,HC,False,25.0,5.7,True
-2788045,BB1,42.0,10,216.75,4,27,3769,Walter Tavares,Center,RMB,1,S,False,16.0,15.2,False
-2788045,BB1,42.0,10,216.75,4,27,3838,Collin Malcolm,Forward,EFS,2,S,False,21.0,9.4,False
-2788045,BB1,42.0,10,216.75,4,27,3766,Sasha Vezenkov,Forward,OLY,3,S,False,28.0,18.6,False
-2788045,BB1,42.0,10,216.75,4,27,3851,Andres Feliz,Guard,RMB,4,S,False,28.0,8.5,False
-2788045,BB1,42.0,10,216.75,4,27,3903,Elijah Bryant,Guard,HTA,5,S,True,35.0,17.0,False
-2788045,BB1,42.0,10,216.75,4,27,3791,Carlik Jones,Guard,PAR,6,6th,False,6.6,14.1,False
-2788045,BB1,42.0,10,216.75,4,27,3933,Leopold Cavaliere,Forward,PBB,7,B,False,3.3,4.3,True
-2788045,BB1,42.0,10,216.75,4,27,8644,Stefan Joksimovic,Forward,KBA,8,B,False,2.0,4.3,True
-2788045,BB1,42.0,10,216.75,4,27,7424,Aliou Diarra,Center,VIR,9,B,False,30.0,10.0,True
-2788045,BB1,42.0,10,216.75,4,27,3977,Sergio Llull,Guard,RMB,10,B,False,9.0,4.0,True
-2788045,BB1,42.0,10,216.75,4,27,3943,Joan Penarroya,Head Coach,PAR,11,HC,False,25.0,5.7,True
+2788045,BigBen Tivat,42.0,10,216.75,4,27,3769,Walter Tavares,Center,RMB,1,S,False,16.0,15.2,False
+2788045,BigBen Tivat,42.0,10,216.75,4,27,3838,Collin Malcolm,Forward,EFS,2,S,False,21.0,9.4,False
+2788045,BigBen Tivat,42.0,10,216.75,4,27,3766,Sasha Vezenkov,Forward,OLY,3,S,False,28.0,18.6,False
+2788045,BigBen Tivat,42.0,10,216.75,4,27,3851,Andres Feliz,Guard,RMB,4,S,False,28.0,8.5,False
+2788045,BigBen Tivat,42.0,10,216.75,4,27,3903,Elijah Bryant,Guard,HTA,5,S,True,35.0,17.0,False
+2788045,BigBen Tivat,42.0,10,216.75,4,27,3791,Carlik Jones,Guard,PAR,6,6th,False,6.6,14.1,False
+2788045,BigBen Tivat,42.0,10,216.75,4,27,3933,Leopold Cavaliere,Forward,PBB,7,B,False,3.3,4.3,True
+2788045,BigBen Tivat,42.0,10,216.75,4,27,8644,Stefan Joksimovic,Forward,KBA,8,B,False,2.0,4.3,True
+2788045,BigBen Tivat,42.0,10,216.75,4,27,7424,Aliou Diarra,Center,VIR,9,B,False,30.0,10.0,True
+2788045,BigBen Tivat,42.0,10,216.75,4,27,3977,Sergio Llull,Guard,RMB,10,B,False,9.0,4.0,True
+2788045,BigBen Tivat,42.0,10,216.75,4,27,3943,Joan Penarroya,Head Coach,PAR,11,HC,False,25.0,5.7,True
 2889864,Nablesnotesni,74.0,10,234.45,4,31,11549,Jonas Valanciunas,Center,ZAL,1,S,False,25.3,16.6,False
 2889864,Nablesnotesni,74.0,10,234.45,4,31,3991,Alberto Abalde,Forward,RMB,2,S,False,23.0,5.4,False
 2889864,Nablesnotesni,74.0,10,234.45,4,31,3903,Elijah Bryant,Guard,HTA,3,S,False,35.0,17.0,False
@@ -31426,17 +31426,17 @@ team_id,team_name,rank,matchday,team_pts_md,trades,formation_id,player_id,player
 2661380,mwlo☘️,39.0,11,187.95,3,31,8730,Kenneth Faried,Center,KBA,9,B,False,14.0,10.8,False
 2661380,mwlo☘️,39.0,11,187.95,3,31,3976,Arijan Lakic,Forward,PAR,10,B,False,3.3,4.0,True
 2661380,mwlo☘️,39.0,11,187.95,3,31,3943,Joan Penarroya,Head Coach,PAR,11,HC,False,20.0,6.2,True
-2788045,BB1,42.0,11,175.25,4,27,7424,Aliou Diarra,Center,VIR,1,S,False,11.0,10.8,True
-2788045,BB1,42.0,11,175.25,4,27,3766,Sasha Vezenkov,Forward,OLY,2,S,True,28.6,18.9,False
-2788045,BB1,42.0,11,175.25,4,27,3838,Collin Malcolm,Forward,EFS,3,S,False,24.2,9.8,False
-2788045,BB1,42.0,11,175.25,4,27,3791,Carlik Jones,Guard,PAR,4,S,False,18.7,13.7,False
-2788045,BB1,42.0,11,175.25,4,27,3967,Dario Brizuela,Guard,BAR,5,S,False,0.0,6.3,False
-2788045,BB1,42.0,11,175.25,4,27,3851,Andres Feliz,Guard,RMB,6,6th,False,20.9,9.3,False
-2788045,BB1,42.0,11,175.25,4,27,7223,Clement Frisch,Forward,KBA,7,B,False,10.0,5.3,True
-2788045,BB1,42.0,11,175.25,4,27,8727,Braxton Key,Forward,FBT,8,B,False,3.0,7.8,False
-2788045,BB1,42.0,11,175.25,4,27,4097,Nikola Tanaskovic,Center,PAR,9,B,False,16.5,8.4,True
-2788045,BB1,42.0,11,175.25,4,27,3903,Elijah Bryant,Guard,HTA,10,B,False,17.0,17.7,False
-2788045,BB1,42.0,11,175.25,4,27,3943,Joan Penarroya,Head Coach,PAR,11,HC,False,20.0,6.2,True
+2788045,BigBen Tivat,42.0,11,175.25,4,27,7424,Aliou Diarra,Center,VIR,1,S,False,11.0,10.8,True
+2788045,BigBen Tivat,42.0,11,175.25,4,27,3766,Sasha Vezenkov,Forward,OLY,2,S,True,28.6,18.9,False
+2788045,BigBen Tivat,42.0,11,175.25,4,27,3838,Collin Malcolm,Forward,EFS,3,S,False,24.2,9.8,False
+2788045,BigBen Tivat,42.0,11,175.25,4,27,3791,Carlik Jones,Guard,PAR,4,S,False,18.7,13.7,False
+2788045,BigBen Tivat,42.0,11,175.25,4,27,3967,Dario Brizuela,Guard,BAR,5,S,False,0.0,6.3,False
+2788045,BigBen Tivat,42.0,11,175.25,4,27,3851,Andres Feliz,Guard,RMB,6,6th,False,20.9,9.3,False
+2788045,BigBen Tivat,42.0,11,175.25,4,27,7223,Clement Frisch,Forward,KBA,7,B,False,10.0,5.3,True
+2788045,BigBen Tivat,42.0,11,175.25,4,27,8727,Braxton Key,Forward,FBT,8,B,False,3.0,7.8,False
+2788045,BigBen Tivat,42.0,11,175.25,4,27,4097,Nikola Tanaskovic,Center,PAR,9,B,False,16.5,8.4,True
+2788045,BigBen Tivat,42.0,11,175.25,4,27,3903,Elijah Bryant,Guard,HTA,10,B,False,17.0,17.7,False
+2788045,BigBen Tivat,42.0,11,175.25,4,27,3943,Joan Penarroya,Head Coach,PAR,11,HC,False,20.0,6.2,True
 2889864,Nablesnotesni,74.0,11,190.45,4,31,11549,Jonas Valanciunas,Center,ZAL,1,S,False,39.6,16.9,False
 2889864,Nablesnotesni,74.0,11,190.45,4,31,3766,Sasha Vezenkov,Forward,OLY,2,S,True,28.6,18.9,False
 2889864,Nablesnotesni,74.0,11,190.45,4,31,3791,Carlik Jones,Guard,PAR,3,S,False,18.7,13.7,False
@@ -33252,17 +33252,17 @@ team_id,team_name,rank,matchday,team_pts_md,trades,formation_id,player_id,player
 2661380,mwlo☘️,39.0,12,204.7,4,31,4258,Josep Puerto,Guard,VBC,9,B,False,11.0,5.0,True
 2661380,mwlo☘️,39.0,12,204.7,4,31,3976,Arijan Lakic,Forward,PAR,10,B,False,1.0,4.0,False
 2661380,mwlo☘️,39.0,12,204.7,4,31,4006,Tomas Masiulis,Head Coach,ZAL,11,HC,False,10.0,7.4,True
-2788045,BB1,42.0,12,228.4,4,31,4094,Kenan Kamenjas,Center,KBA,1,S,False,19.0,4.8,False
-2788045,BB1,42.0,12,228.4,4,31,3766,Sasha Vezenkov,Forward,OLY,2,S,True,45.1,19.2,False
-2788045,BB1,42.0,12,228.4,4,31,3791,Carlik Jones,Guard,PAR,3,S,False,27.0,13.9,False
-2788045,BB1,42.0,12,228.4,4,31,3903,Elijah Bryant,Guard,HTA,4,S,False,18.7,17.6,False
-2788045,BB1,42.0,12,228.4,4,31,3850,Theo Maledon,Guard,RMB,5,S,False,26.0,12.9,False
-2788045,BB1,42.0,12,228.4,4,31,3851,Andres Feliz,Guard,RMB,6,6th,False,15.0,9.7,False
-2788045,BB1,42.0,12,228.4,4,31,7223,Clement Frisch,Forward,KBA,7,B,False,7.0,5.5,True
-2788045,BB1,42.0,12,228.4,4,31,8644,Stefan Joksimovic,Forward,KBA,8,B,False,0.0,4.1,True
-2788045,BB1,42.0,12,228.4,4,31,4097,Nikola Tanaskovic,Center,PAR,9,B,False,2.0,8.7,True
-2788045,BB1,42.0,12,228.4,4,31,3838,Collin Malcolm,Forward,EFS,10,B,False,6.0,10.3,False
-2788045,BB1,42.0,12,228.4,4,31,3897,Saras Jasikevicius,Head Coach,FBT,11,HC,False,25.0,8.3,True
+2788045,BigBen Tivat,42.0,12,228.4,4,31,4094,Kenan Kamenjas,Center,KBA,1,S,False,19.0,4.8,False
+2788045,BigBen Tivat,42.0,12,228.4,4,31,3766,Sasha Vezenkov,Forward,OLY,2,S,True,45.1,19.2,False
+2788045,BigBen Tivat,42.0,12,228.4,4,31,3791,Carlik Jones,Guard,PAR,3,S,False,27.0,13.9,False
+2788045,BigBen Tivat,42.0,12,228.4,4,31,3903,Elijah Bryant,Guard,HTA,4,S,False,18.7,17.6,False
+2788045,BigBen Tivat,42.0,12,228.4,4,31,3850,Theo Maledon,Guard,RMB,5,S,False,26.0,12.9,False
+2788045,BigBen Tivat,42.0,12,228.4,4,31,3851,Andres Feliz,Guard,RMB,6,6th,False,15.0,9.7,False
+2788045,BigBen Tivat,42.0,12,228.4,4,31,7223,Clement Frisch,Forward,KBA,7,B,False,7.0,5.5,True
+2788045,BigBen Tivat,42.0,12,228.4,4,31,8644,Stefan Joksimovic,Forward,KBA,8,B,False,0.0,4.1,True
+2788045,BigBen Tivat,42.0,12,228.4,4,31,4097,Nikola Tanaskovic,Center,PAR,9,B,False,2.0,8.7,True
+2788045,BigBen Tivat,42.0,12,228.4,4,31,3838,Collin Malcolm,Forward,EFS,10,B,False,6.0,10.3,False
+2788045,BigBen Tivat,42.0,12,228.4,4,31,3897,Saras Jasikevicius,Head Coach,FBT,11,HC,False,25.0,8.3,True
 2889864,Nablesnotesni,74.0,12,219.55,4,31,11549,Jonas Valanciunas,Center,ZAL,1,S,False,19.8,17.7,False
 2889864,Nablesnotesni,74.0,12,219.55,4,31,3766,Sasha Vezenkov,Forward,OLY,2,S,True,45.1,19.2,False
 2889864,Nablesnotesni,74.0,12,219.55,4,31,3903,Elijah Bryant,Guard,HTA,3,S,False,18.7,17.6,False
@@ -34836,17 +34836,17 @@ team_id,team_name,rank,matchday,team_pts_md,trades,formation_id,player_id,player
 2661380,mwlo☘️,39.0,13,182.3,4,27,3850,Theo Maledon,Guard,RMB,9,B,False,24.0,13.4,False
 2661380,mwlo☘️,39.0,13,182.3,4,27,3976,Arijan Lakic,Forward,PAR,10,B,False,-1.8,4.0,False
 2661380,mwlo☘️,39.0,13,182.3,4,27,3921,Pablo Laso,Head Coach,EFS,11,HC,False,25.0,6.0,True
-2788045,BB1,42.0,13,196.45,3,27,4094,Kenan Kamenjas,Center,KBA,1,S,False,25.0,5.4,False
-2788045,BB1,42.0,13,196.45,3,27,3766,Sasha Vezenkov,Forward,OLY,2,S,True,16.5,20.2,False
-2788045,BB1,42.0,13,196.45,3,27,3838,Collin Malcolm,Forward,EFS,3,S,False,13.2,10.1,False
-2788045,BB1,42.0,13,196.45,3,27,3850,Theo Maledon,Guard,RMB,4,S,False,24.0,13.4,False
-2788045,BB1,42.0,13,196.45,3,27,3806,Duane Washington,Guard,BAY,5,S,False,36.3,10.1,True
-2788045,BB1,42.0,13,196.45,3,27,3791,Carlik Jones,Guard,PAR,6,6th,False,25.3,14.4,False
-2788045,BB1,42.0,13,196.45,3,27,7223,Clement Frisch,Forward,KBA,7,B,False,3.0,5.5,True
-2788045,BB1,42.0,13,196.45,3,27,11504,Johannes Thiemann,Center,BAY,8,B,False,14.3,11.5,False
-2788045,BB1,42.0,13,196.45,3,27,3903,Elijah Bryant,Guard,HTA,9,B,False,13.0,17.6,False
-2788045,BB1,42.0,13,196.45,3,27,8644,Stefan Joksimovic,Forward,KBA,10,B,False,-1.0,4.0,True
-2788045,BB1,42.0,13,196.45,3,27,3921,Pablo Laso,Head Coach,EFS,11,HC,False,25.0,6.0,True
+2788045,BigBen Tivat,42.0,13,196.45,3,27,4094,Kenan Kamenjas,Center,KBA,1,S,False,25.0,5.4,False
+2788045,BigBen Tivat,42.0,13,196.45,3,27,3766,Sasha Vezenkov,Forward,OLY,2,S,True,16.5,20.2,False
+2788045,BigBen Tivat,42.0,13,196.45,3,27,3838,Collin Malcolm,Forward,EFS,3,S,False,13.2,10.1,False
+2788045,BigBen Tivat,42.0,13,196.45,3,27,3850,Theo Maledon,Guard,RMB,4,S,False,24.0,13.4,False
+2788045,BigBen Tivat,42.0,13,196.45,3,27,3806,Duane Washington,Guard,BAY,5,S,False,36.3,10.1,True
+2788045,BigBen Tivat,42.0,13,196.45,3,27,3791,Carlik Jones,Guard,PAR,6,6th,False,25.3,14.4,False
+2788045,BigBen Tivat,42.0,13,196.45,3,27,7223,Clement Frisch,Forward,KBA,7,B,False,3.0,5.5,True
+2788045,BigBen Tivat,42.0,13,196.45,3,27,11504,Johannes Thiemann,Center,BAY,8,B,False,14.3,11.5,False
+2788045,BigBen Tivat,42.0,13,196.45,3,27,3903,Elijah Bryant,Guard,HTA,9,B,False,13.0,17.6,False
+2788045,BigBen Tivat,42.0,13,196.45,3,27,8644,Stefan Joksimovic,Forward,KBA,10,B,False,-1.0,4.0,True
+2788045,BigBen Tivat,42.0,13,196.45,3,27,3921,Pablo Laso,Head Coach,EFS,11,HC,False,25.0,6.0,True
 2889864,Nablesnotesni,74.0,13,172.6,4,28,4094,Kenan Kamenjas,Center,KBA,1,S,False,25.0,5.4,False
 2889864,Nablesnotesni,74.0,13,172.6,4,28,4233,Mfiondu Kabengele,Center,DUB,2,S,False,16.5,16.2,False
 2889864,Nablesnotesni,74.0,13,172.6,4,28,3766,Sasha Vezenkov,Forward,OLY,3,S,True,16.5,20.2,False
@@ -36101,17 +36101,17 @@ team_id,team_name,rank,matchday,team_pts_md,trades,formation_id,player_id,player
 2661380,mwlo☘️,39.0,14,161.15,7,27,7217,Tyson Carter,Guard,CZV,9,B,False,0.0,8.9,False
 2661380,mwlo☘️,39.0,14,161.15,7,27,3957,Oscar Da Silva,Forward,BAY,10,B,False,2.0,8.5,True
 2661380,mwlo☘️,39.0,14,161.15,7,27,7235,Xavi Pascual,Head Coach,DUB,11,HC,False,-10.0,8.0,True
-2788045,BB1,42.0,14,171.7,6,27,3843,Moses Wright,Center,MIL,1,S,False,38.5,14.2,False
-2788045,BB1,42.0,14,171.7,6,27,3766,Sasha Vezenkov,Forward,OLY,2,S,True,25.3,20.0,False
-2788045,BB1,42.0,14,171.7,6,27,3838,Collin Malcolm,Forward,EFS,3,S,False,11.0,10.2,False
-2788045,BB1,42.0,14,171.7,6,27,3834,Nadir Hifi,Guard,PBB,4,S,False,17.6,16.6,False
-2788045,BB1,42.0,14,171.7,6,27,3850,Theo Maledon,Guard,RMB,5,S,False,18.7,13.8,False
-2788045,BB1,42.0,14,171.7,6,27,4094,Kenan Kamenjas,Center,KBA,6,6th,False,5.5,6.2,False
-2788045,BB1,42.0,14,171.7,6,27,12460,DaQuan Jeffries,Forward,BJK,7,B,False,-2.0,7.4,False
-2788045,BB1,42.0,14,171.7,6,27,3917,Kamar Baldwin,Guard,MTA,8,B,False,6.6,6.3,False
-2788045,BB1,42.0,14,171.7,6,27,3806,Duane Washington,Guard,BAY,9,B,False,5.0,11.1,True
-2788045,BB1,42.0,14,171.7,6,27,4008,Metecan Birsen,Forward,BJK,10,B,False,0.0,4.3,False
-2788045,BB1,42.0,14,171.7,6,27,3885,Georgios Bartzokas,Head Coach,OLY,11,HC,False,25.0,10.2,True
+2788045,BigBen Tivat,42.0,14,171.7,6,27,3843,Moses Wright,Center,MIL,1,S,False,38.5,14.2,False
+2788045,BigBen Tivat,42.0,14,171.7,6,27,3766,Sasha Vezenkov,Forward,OLY,2,S,True,25.3,20.0,False
+2788045,BigBen Tivat,42.0,14,171.7,6,27,3838,Collin Malcolm,Forward,EFS,3,S,False,11.0,10.2,False
+2788045,BigBen Tivat,42.0,14,171.7,6,27,3834,Nadir Hifi,Guard,PBB,4,S,False,17.6,16.6,False
+2788045,BigBen Tivat,42.0,14,171.7,6,27,3850,Theo Maledon,Guard,RMB,5,S,False,18.7,13.8,False
+2788045,BigBen Tivat,42.0,14,171.7,6,27,4094,Kenan Kamenjas,Center,KBA,6,6th,False,5.5,6.2,False
+2788045,BigBen Tivat,42.0,14,171.7,6,27,12460,DaQuan Jeffries,Forward,BJK,7,B,False,-2.0,7.4,False
+2788045,BigBen Tivat,42.0,14,171.7,6,27,3917,Kamar Baldwin,Guard,MTA,8,B,False,6.6,6.3,False
+2788045,BigBen Tivat,42.0,14,171.7,6,27,3806,Duane Washington,Guard,BAY,9,B,False,5.0,11.1,True
+2788045,BigBen Tivat,42.0,14,171.7,6,27,4008,Metecan Birsen,Forward,BJK,10,B,False,0.0,4.3,False
+2788045,BigBen Tivat,42.0,14,171.7,6,27,3885,Georgios Bartzokas,Head Coach,OLY,11,HC,False,25.0,10.2,True
 2889864,Nablesnotesni,74.0,14,125.05,9,28,3843,Moses Wright,Center,MIL,1,S,False,38.5,14.2,False
 2889864,Nablesnotesni,74.0,14,125.05,9,28,4094,Kenan Kamenjas,Center,KBA,2,S,False,5.5,6.2,False
 2889864,Nablesnotesni,74.0,14,125.05,9,28,11487,Dario Saric,Forward,EFS,3,S,False,13.0,14.6,False
