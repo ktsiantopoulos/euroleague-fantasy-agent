@@ -28,7 +28,11 @@
   "Guard|15-20": 1.092,
   "Guard|<10": 1.6
  },
- "tier_bias": {},
+ "tier_bias": {
+  "cheap": 0.764,
+  "mid": 1.02,
+  "premium": 1.065
+ },
  "flags": {},
- "note": "2026-11-26: ADOPTED 'new core' (gain +0.06 on every hold-out round)"
+ "note": "2026-12-05: ADOPTED tier layer (3 segment(s)): hold-out segment |bias| R14 0.66 \u2192 0.47, R15 1.14 \u2192 1.09, RMSE -0.023"
 }

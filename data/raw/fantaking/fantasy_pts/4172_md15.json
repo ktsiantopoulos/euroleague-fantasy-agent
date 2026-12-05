@@ -1,0 +1,38 @@
+{
+ "matchday": {
+  "id": 1542,
+  "number": 15
+ },
+ "round": {
+  "id": 2556,
+  "number": 1
+ },
+ "match": {
+  "id": 12065,
+  "status": "played",
+  "ot": false,
+  "started_at": "2026-12-03T18:45:00.000000Z",
+  "home_team": {
+   "id": 165,
+   "name": "Hapoel IBI Tel Aviv",
+   "abbreviation": "HTA",
+   "score": 74
+  },
+  "away_team": {
+   "id": 145,
+   "name": "Armani Olimpia Milan",
+   "abbreviation": "MIL",
+   "score": 83
+  }
+ },
+ "fantasy_pts": -5,
+ "stats_items": [
+  {
+   "id": 206,
+   "name": "loss_1-10",
+   "value": 1,
+   "fantasy_pts": -5
+  }
+ ],
+ "label": "opponent"
+}

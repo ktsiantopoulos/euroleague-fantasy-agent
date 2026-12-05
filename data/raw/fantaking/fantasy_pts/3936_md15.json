@@ -1,0 +1,50 @@
+{
+ "matchday": {
+  "id": 1542,
+  "number": 15
+ },
+ "round": {
+  "id": 2557,
+  "number": 2
+ },
+ "match": {
+  "id": 12070,
+  "status": "played",
+  "ot": false,
+  "started_at": "2026-12-04T17:00:00.000000Z",
+  "home_team": {
+   "id": 158,
+   "name": "Besiktas Fuzul Istanbul",
+   "abbreviation": "BJK",
+   "score": 72
+  },
+  "away_team": {
+   "id": 151,
+   "name": "Panathinaikos AKTOR Athens",
+   "abbreviation": "PAO",
+   "score": 84
+  }
+ },
+ "fantasy_pts": 4.4,
+ "stats_items": [
+  {
+   "id": 191,
+   "name": "pts",
+   "value": 3,
+   "fantasy_pts": 3
+  },
+  {
+   "id": 192,
+   "name": "reb",
+   "value": 2,
+   "fantasy_pts": 2
+  },
+  {
+   "id": 199,
+   "name": "pf",
+   "value": 1,
+   "fantasy_pts": -1
+  }
+ ],
+ "label": "opponent"
+}

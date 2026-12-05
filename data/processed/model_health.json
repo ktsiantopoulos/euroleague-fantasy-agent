@@ -1,23 +1,23 @@
 {
- "generated_utc": "2026-12-03T14:50:24Z",
+ "generated_utc": "2026-12-05T16:58:54Z",
  "drift": false,
  "reasons": [],
  "per_round": [
   {
    "round": 4,
-   "mae_model": 6.13,
+   "mae_model": 6.05,
    "mae_best_baseline": 6.75,
    "model_wins": true
   },
   {
    "round": 5,
-   "mae_model": 6.03,
+   "mae_model": 5.97,
    "mae_best_baseline": 6.47,
    "model_wins": true
   },
   {
    "round": 6,
-   "mae_model": 6.15,
+   "mae_model": 6.14,
    "mae_best_baseline": 6.4,
    "model_wins": true
   },
@@ -29,7 +29,7 @@
   },
   {
    "round": 8,
-   "mae_model": 6.07,
+   "mae_model": 6.08,
    "mae_best_baseline": 6.2,
    "model_wins": true
   },
@@ -41,19 +41,19 @@
   },
   {
    "round": 10,
-   "mae_model": 6.91,
+   "mae_model": 6.89,
    "mae_best_baseline": 6.89,
    "model_wins": false
   },
   {
    "round": 11,
-   "mae_model": 6.18,
+   "mae_model": 6.21,
    "mae_best_baseline": 6.23,
    "model_wins": true
   },
   {
    "round": 12,
-   "mae_model": 5.81,
+   "mae_model": 5.74,
    "mae_best_baseline": 5.66,
    "model_wins": false
   },
@@ -68,23 +68,29 @@
    "mae_model": 6.22,
    "mae_best_baseline": 6.63,
    "model_wins": true
+  },
+  {
+   "round": 15,
+   "mae_model": 5.87,
+   "mae_best_baseline": 5.98,
+   "model_wins": true
   }
  ],
  "calibration": {
-  "n": 2497,
-  "above_p90": 0.121,
-  "below_p10": 0.07,
-  "inside_80": 0.809,
-  "z_sd": 1.038,
-  "sd_scale": 0.977
+  "n": 2729,
+  "above_p90": 0.115,
+  "below_p10": 0.073,
+  "inside_80": 0.813,
+  "z_sd": 1.026,
+  "sd_scale": 0.973
  },
  "attribution": {
-  "n": 2486,
-  "minutes_mae": 5.04,
-  "minutes_share": 0.343,
-  "rate_share": 0.657,
-  "dnp_misses": 26,
-  "dnp_cost": 164.6
+  "n": 2716,
+  "minutes_mae": 5.0,
+  "minutes_share": 0.34,
+  "rate_share": 0.66,
+  "dnp_misses": 31,
+  "dnp_cost": 185.8
  },
  "params": {
   "w_minutes": [
@@ -116,44 +122,11 @@
    "Guard|15-20": 1.092,
    "Guard|<10": 1.6
   },
-  "tier_bias": {}
- },
- "challenger": {
-  "id": "202611131616",
-  "since_round": 11,
-  "name": "new core",
-  "params": {
-   "w_minutes": [
-    0.1,
-    0.3,
-    0.6
-   ],
-   "rate_prior_minutes": 80.0,
-   "lam_recent": 0.3,
-   "eta_home": 0.02,
-   "gamma_dvp": 1.0,
-   "sd_prior_games": 4.0,
-   "horizon_weights": [
-    1.0,
-    0.6,
-    0.3
-   ],
-   "dnp_recent_penalty": 0.8,
-   "minutes_sample_prior": 0.5,
-   "sd_scale": 1.0,
-   "bias": {
-    "Center|10-15": 1.078,
-    "Center|15-20": 1.048,
-    "Center|<10": 1.131,
-    "Forward|10-15": 1.203,
-    "Forward|15-20": 1.069,
-    "Forward|<10": 1.284,
-    "Guard|10-15": 1.042,
-    "Guard|15-20": 1.092,
-    "Guard|<10": 1.6
-   },
-   "tier_bias": {},
-   "flags": {}
+  "tier_bias": {
+   "cheap": 0.764,
+   "mid": 1.02,
+   "premium": 1.065
   }
- }
+ },
+ "challenger": null
 }

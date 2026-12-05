@@ -1,0 +1,397 @@
+{
+ "matchday": 16,
+ "frozen_utc": "2026-12-05T17:02:03Z",
+ "lock_utc": "2026-12-10T17:44:00Z",
+ "budget": 115.1,
+ "trades_left": 4,
+ "baseline_ids": [
+  "3766",
+  "3834",
+  "3843",
+  "3851",
+  "3918",
+  "3957",
+  "3964",
+  "3971",
+  "4094",
+  "7217",
+  "7221"
+ ],
+ "hold": {
+  "expected": 154.0,
+  "captain": "Moses Wright",
+  "squad": [
+   {
+    "platform_id": "3843",
+    "name": "Moses Wright",
+    "pos": "Center",
+    "role": "starter",
+    "captain": true,
+    "md_pts": 23.67,
+    "md_sd": 10.98
+   },
+   {
+    "platform_id": "3834",
+    "name": "Nadir Hifi",
+    "pos": "Guard",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 20.76,
+    "md_sd": 9.86
+   },
+   {
+    "platform_id": "7221",
+    "name": "Azuolas Tubelis",
+    "pos": "Forward",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 16.13,
+    "md_sd": 7.83
+   },
+   {
+    "platform_id": "3851",
+    "name": "Andres Feliz",
+    "pos": "Guard",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 15.94,
+    "md_sd": 9.72
+   },
+   {
+    "platform_id": "3918",
+    "name": "Marius Grigonis",
+    "pos": "Forward",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 11.34,
+    "md_sd": 7.5
+   },
+   {
+    "platform_id": "7217",
+    "name": "Tyson Carter",
+    "pos": "Guard",
+    "role": "sixth",
+    "captain": false,
+    "md_pts": 11.02,
+    "md_sd": 9.49
+   },
+   {
+    "platform_id": "3766",
+    "name": "Sasha Vezenkov",
+    "pos": "Forward",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 20.56,
+    "md_sd": 9.23
+   },
+   {
+    "platform_id": "3957",
+    "name": "Oscar Da Silva",
+    "pos": "Forward",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 10.28,
+    "md_sd": 7.84
+   },
+   {
+    "platform_id": "4094",
+    "name": "Kenan Kamenjas",
+    "pos": "Center",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 7.81,
+    "md_sd": 8.43
+   },
+   {
+    "platform_id": "3971",
+    "name": "Vanja Marinkovic",
+    "pos": "Guard",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 4.89,
+    "md_sd": 5.41
+   },
+   {
+    "platform_id": "3964",
+    "name": "Alex Mumbru",
+    "pos": "Head Coach",
+    "role": "coach",
+    "captain": false,
+    "md_pts": 9.68,
+    "md_sd": 13.15
+   }
+  ]
+ },
+ "best": {
+  "expected": 166.5,
+  "captain": "Moses Wright",
+  "squad": [
+   {
+    "platform_id": "3843",
+    "name": "Moses Wright",
+    "pos": "Center",
+    "role": "starter",
+    "captain": true,
+    "md_pts": 23.67,
+    "md_sd": 10.98
+   },
+   {
+    "platform_id": "3834",
+    "name": "Nadir Hifi",
+    "pos": "Guard",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 20.76,
+    "md_sd": 9.86
+   },
+   {
+    "platform_id": "3791",
+    "name": "Carlik Jones",
+    "pos": "Guard",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 20.74,
+    "md_sd": 11.03
+   },
+   {
+    "platform_id": "7424",
+    "name": "Aliou Diarra",
+    "pos": "Center",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 19.04,
+    "md_sd": 7.8
+   },
+   {
+    "platform_id": "7221",
+    "name": "Azuolas Tubelis",
+    "pos": "Forward",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 16.13,
+    "md_sd": 7.83
+   },
+   {
+    "platform_id": "3851",
+    "name": "Andres Feliz",
+    "pos": "Guard",
+    "role": "sixth",
+    "captain": false,
+    "md_pts": 15.94,
+    "md_sd": 9.72
+   },
+   {
+    "platform_id": "3918",
+    "name": "Marius Grigonis",
+    "pos": "Forward",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 11.34,
+    "md_sd": 7.5
+   },
+   {
+    "platform_id": "3957",
+    "name": "Oscar Da Silva",
+    "pos": "Forward",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 10.28,
+    "md_sd": 7.84
+   },
+   {
+    "platform_id": "11558",
+    "name": "Justin Minaya",
+    "pos": "Forward",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 7.18,
+    "md_sd": 6.99
+   },
+   {
+    "platform_id": "3971",
+    "name": "Vanja Marinkovic",
+    "pos": "Guard",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 4.89,
+    "md_sd": 5.41
+   },
+   {
+    "platform_id": "3964",
+    "name": "Alex Mumbru",
+    "pos": "Head Coach",
+    "role": "coach",
+    "captain": false,
+    "md_pts": 9.68,
+    "md_sd": 13.15
+   }
+  ],
+  "trades_out": [
+   "Sasha Vezenkov",
+   "Kenan Kamenjas",
+   "Tyson Carter"
+  ],
+  "trades_in": [
+   "Carlik Jones",
+   "Aliou Diarra",
+   "Justin Minaya"
+  ],
+  "price_gain": 0.5
+ },
+ "params": {
+  "w_minutes": [
+   0.1,
+   0.3,
+   0.6
+  ],
+  "rate_prior_minutes": 80.0,
+  "lam_recent": 0.3,
+  "eta_home": 0.02,
+  "gamma_dvp": 1.0,
+  "sd_prior_games": 4.0,
+  "horizon_weights": [
+   1.0,
+   0.6,
+   0.3
+  ],
+  "dnp_recent_penalty": 0.8,
+  "minutes_sample_prior": 0.5,
+  "sd_scale": 1.096,
+  "bias": {
+   "Center|10-15": 1.078,
+   "Center|15-20": 1.048,
+   "Center|<10": 1.131,
+   "Forward|10-15": 1.203,
+   "Forward|15-20": 1.069,
+   "Forward|<10": 1.284,
+   "Guard|10-15": 1.042,
+   "Guard|15-20": 1.092,
+   "Guard|<10": 1.6
+  },
+  "tier_bias": {
+   "cheap": 0.764,
+   "mid": 1.02,
+   "premium": 1.065
+  },
+  "flags": {}
+ },
+ "variant": {
+  "mu_price": 8.0,
+  "expected": 167.8,
+  "captain": "Moses Wright",
+  "squad": [
+   {
+    "platform_id": "3843",
+    "name": "Moses Wright",
+    "pos": "Center",
+    "role": "starter",
+    "captain": true,
+    "md_pts": 23.67,
+    "md_sd": 10.98
+   },
+   {
+    "platform_id": "3834",
+    "name": "Nadir Hifi",
+    "pos": "Guard",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 20.76,
+    "md_sd": 9.86
+   },
+   {
+    "platform_id": "3791",
+    "name": "Carlik Jones",
+    "pos": "Guard",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 20.74,
+    "md_sd": 11.03
+   },
+   {
+    "platform_id": "7424",
+    "name": "Aliou Diarra",
+    "pos": "Center",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 19.04,
+    "md_sd": 7.8
+   },
+   {
+    "platform_id": "7221",
+    "name": "Azuolas Tubelis",
+    "pos": "Forward",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 16.13,
+    "md_sd": 7.83
+   },
+   {
+    "platform_id": "3851",
+    "name": "Andres Feliz",
+    "pos": "Guard",
+    "role": "sixth",
+    "captain": false,
+    "md_pts": 15.94,
+    "md_sd": 9.72
+   },
+   {
+    "platform_id": "3918",
+    "name": "Marius Grigonis",
+    "pos": "Forward",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 11.34,
+    "md_sd": 7.5
+   },
+   {
+    "platform_id": "3973",
+    "name": "Joel Parra",
+    "pos": "Forward",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 10.11,
+    "md_sd": 8.92
+   },
+   {
+    "platform_id": "4167",
+    "name": "Ish Wainright",
+    "pos": "Forward",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 10.09,
+    "md_sd": 6.32
+   },
+   {
+    "platform_id": "3971",
+    "name": "Vanja Marinkovic",
+    "pos": "Guard",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 4.89,
+    "md_sd": 5.41
+   },
+   {
+    "platform_id": "3964",
+    "name": "Alex Mumbru",
+    "pos": "Head Coach",
+    "role": "coach",
+    "captain": false,
+    "md_pts": 9.68,
+    "md_sd": 13.15
+   }
+  ],
+  "trades_out": [
+   "Sasha Vezenkov",
+   "Oscar Da Silva",
+   "Kenan Kamenjas",
+   "Tyson Carter"
+  ],
+  "trades_in": [
+   "Carlik Jones",
+   "Aliou Diarra",
+   "Joel Parra",
+   "Ish Wainright"
+  ],
+  "price_gain": 0.7
+ }
+}
