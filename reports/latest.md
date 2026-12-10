@@ -1,16 +1,16 @@
-## run reason: manual  (deadline 2026-12-10T17:44:00+00:00, 120.97 h away)
+## run reason: daily  (deadline 2026-12-10T17:44:00+00:00, 8.27 h away)
 ## pull-official
-E2026: 150 games played, 10 box scores fetched now
+E2026: 150 games played, 0 box scores fetched now
 
 ## pull-platform
 pulled -> 
 /home/runner/work/euroleague-fantasy-agent/euroleague-fantasy-agent/data/raw/fan
 taking/md_16
-team: UnderTakers86  credits: 115.1  trades used: 0/4
+team: UnderTakers86  credits: 115.1  trades used: 3/4
 
 ## pull-external
   fantasyedge: 365 players, 15 columns kept
-price base: fantasyedge 239, top100_md1 122, first_seen 11
+price base: fantasyedge 240, top100_md1 122, first_seen 12
 
 ## build
         games  rows  mismatches
@@ -22,15 +22,15 @@ surname+team    317
 UNMATCHED        28
 coach            20
 team context: 20 clubs · usage: 309 players · FDR: 20 clubs x next 5
-price base: fantasyedge 239, top100_md1 122, first_seen 11
+price base: fantasyedge 240, top100_md1 122, first_seen 12
 matchdays: 38 (one per round) · current MD 16 = R16, nights T1=2026-12-10, 
 T2=2026-12-11
 
 ## reconcile
-player-games compared: 5377
-exact matches: 3513 (65.3%)
+player-games compared: 5378
+exact matches: 3499 (65.1%)
   no_boxscore_row: 1056
-  no_player: 758
+  no_player: 773
   MISMATCH: 50
 
 first mismatches:
@@ -146,28 +146,27 @@ minus no-trade squad, both on actual points
 
 ## learn
 learn: train R4-R13, hold-out R14, R15
-- new core: hold-out MAE R14 6.21, R15 5.89 vs current 6.21, 5.89 (gain +0.00)
+- new core: hold-out MAE R14 6.22, R15 5.87 vs current 6.22, 5.87 (gain +0.00)
 → kept current core
 - kept bias layer (9 segment(s)): hold-out mean |bias| 0.36 → 0.31, RMSE +0.019
-→ ADOPTED tier layer (3 segment(s)): hold-out segment |bias| R14 0.66 → 0.47, 
-R15 1.14 → 1.09, RMSE -0.023
+- tier layer unchanged (3 segment(s))
 - sd scale kept at 1.096 (hold-out 80% band 85%; candidate ×1.081 → 84%)
 health: no drift flags
 
 ## top-100
-top-100: 340 roster previews fetched now
+top-100: 0 roster previews fetched now
 # Top-314 managers — matchdays 1–15
 
 ## Ownership in the top 314, matchday 15
 
 | player | pos | club | price | top own% | global% | captain # |
 |---|---|---|---|---|---|---|
-| Sasha Vezenkov | F | OLY | 20.1 | 32 | 52 | 45 |
-| Georgios Bartzokas | H | OLY | 10.6 | 27 | 11 | 0 |
-| Kenan Kamenjas | C | KBA | 6.2 | 26 | 27 | 0 |
+| Sasha Vezenkov | F | OLY | 20.1 | 32 | 50 | 45 |
+| Georgios Bartzokas | H | OLY | 10.6 | 27 | 7 | 0 |
+| Kenan Kamenjas | C | KBA | 6.2 | 26 | 23 | 0 |
 | Andres Feliz | G | RMB | 10.1 | 25 | 25 | 0 |
 | Nadir Hifi | G | PBB | 16.6 | 22 | 20 | 20 |
-| Moses Wright | C | MIL | 15.1 | 20 | 16 | 14 |
+| Moses Wright | C | MIL | 15.1 | 20 | 19 | 14 |
 
 ## backtest
              subset    n  mae_model  corr_model  mae_base_mean  corr_base_mean  

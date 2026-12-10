@@ -4,28 +4,28 @@
 
 | player | pos | club | price | top own% | global% | captain # |
 |---|---|---|---|---|---|---|
-| Sasha Vezenkov | F | OLY | 20.1 | 32 | 52 | 45 |
-| Georgios Bartzokas | H | OLY | 10.6 | 27 | 11 | 0 |
-| Kenan Kamenjas | C | KBA | 6.2 | 26 | 27 | 0 |
+| Sasha Vezenkov | F | OLY | 20.1 | 32 | 50 | 45 |
+| Georgios Bartzokas | H | OLY | 10.6 | 27 | 7 | 0 |
+| Kenan Kamenjas | C | KBA | 6.2 | 26 | 23 | 0 |
 | Andres Feliz | G | RMB | 10.1 | 25 | 25 | 0 |
 | Nadir Hifi | G | PBB | 16.6 | 22 | 20 | 20 |
-| Moses Wright | C | MIL | 15.1 | 20 | 16 | 14 |
-| Evan Fournier | G | OLY | 10.4 | 16 | 16 | 0 |
-| Collin Malcolm | F | EFS | 10.2 | 15 | 16 | 0 |
-| Aliou Diarra | C | VIR | 12.1 | 15 | 34 | 2 |
+| Moses Wright | C | MIL | 15.1 | 20 | 19 | 14 |
+| Evan Fournier | G | OLY | 10.4 | 16 | 19 | 0 |
+| Collin Malcolm | F | EFS | 10.2 | 15 | 17 | 0 |
+| Aliou Diarra | C | VIR | 12.1 | 15 | 33 | 2 |
 | Giampaolo Ricci | F | MIL | 4.1 | 11 | 7 | 0 |
-| Azuolas Tubelis | F | ZAL | 13.5 | 11 | 23 | 0 |
-| Carlik Jones | G | PAR | 15.3 | 9 | 26 | 13 |
-| Kendrick Nunn | G | PAO | 14.9 | 8 | 15 | 0 |
+| Azuolas Tubelis | F | ZAL | 13.5 | 11 | 22 | 0 |
+| Carlik Jones | G | PAR | 15.3 | 9 | 28 | 13 |
+| Kendrick Nunn | G | PAO | 14.9 | 8 | 14 | 0 |
 | Nikos Rogkavopoulos | F | PAO | 4.7 | 8 | 12 | 0 |
-| Stefan Joksimovic | F | KBA | 4.7 | 7 | 15 | 0 |
-| TJ Shorts | G | VBC | 17.1 | 7 | 17 | 1 |
-| Yam Madar | G | MTA | 11.1 | 6 | 8 | 0 |
-| Duane Washington | G | BAY | 10.8 | 6 | 8 | 0 |
+| Stefan Joksimovic | F | KBA | 4.7 | 7 | 17 | 0 |
+| TJ Shorts | G | VBC | 17.1 | 7 | 18 | 1 |
+| Yam Madar | G | MTA | 11.1 | 6 | 7 | 0 |
+| Duane Washington | G | BAY | 10.8 | 6 | 6 | 0 |
 | Joel Parra | F | BAR | 7.6 | 5 | 7 | 0 |
-| Gabriele Procida | F | RMB | 4.9 | 4 | 11 | 0 |
+| Gabriele Procida | F | RMB | 4.9 | 4 | 12 | 0 |
 
-**Most over-owned by the elite vs the crowd** (where their edge is): Georgios Bartzokas (+16 pp), Moses Wright (+4 pp), Giampaolo Ricci (+4 pp), Nadir Hifi (+2 pp), DaQuan Jeffries (+1 pp), Kobi Simmons (+1 pp), Evan Fournier (+0 pp), Metecan Birsen (+0 pp)
+**Most over-owned by the elite vs the crowd** (where their edge is): Georgios Bartzokas (+20 pp), Giampaolo Ricci (+4 pp), Kenan Kamenjas (+3 pp), Nadir Hifi (+2 pp), DaQuan Jeffries (+2 pp), Moses Wright (+1 pp), Andres Feliz (+0 pp), Duane Washington (+0 pp)
 
 ## Captain choices (top 3 per matchday)
 - MD1: Sasha Vezenkov (197), Jonas Valanciunas (32), Mathias Lessort (26)

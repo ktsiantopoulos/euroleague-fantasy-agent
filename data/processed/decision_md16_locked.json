@@ -1,6 +1,6 @@
 {
  "matchday": 16,
- "frozen_utc": "2026-12-05T17:02:03Z",
+ "frozen_utc": "2026-12-10T09:34:17Z",
  "lock_utc": "2026-12-10T17:44:00Z",
  "budget": 115.1,
  "trades_left": 4,
@@ -18,7 +18,7 @@
   "7221"
  ],
  "hold": {
-  "expected": 154.0,
+  "expected": 151.0,
   "captain": "Moses Wright",
   "squad": [
    {
@@ -27,7 +27,7 @@
     "pos": "Center",
     "role": "starter",
     "captain": true,
-    "md_pts": 23.67,
+    "md_pts": 23.72,
     "md_sd": 10.98
    },
    {
@@ -36,7 +36,7 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 20.76,
+    "md_pts": 20.78,
     "md_sd": 9.86
    },
    {
@@ -45,7 +45,7 @@
     "pos": "Forward",
     "role": "starter",
     "captain": false,
-    "md_pts": 16.13,
+    "md_pts": 16.18,
     "md_sd": 7.83
    },
    {
@@ -54,7 +54,7 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 15.94,
+    "md_pts": 15.92,
     "md_sd": 9.72
    },
    {
@@ -63,7 +63,7 @@
     "pos": "Forward",
     "role": "starter",
     "captain": false,
-    "md_pts": 11.34,
+    "md_pts": 11.37,
     "md_sd": 7.5
    },
    {
@@ -72,7 +72,7 @@
     "pos": "Guard",
     "role": "sixth",
     "captain": false,
-    "md_pts": 11.02,
+    "md_pts": 10.99,
     "md_sd": 9.49
    },
    {
@@ -81,7 +81,7 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 20.56,
+    "md_pts": 20.54,
     "md_sd": 9.23
    },
    {
@@ -90,7 +90,7 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 10.28,
+    "md_pts": 10.25,
     "md_sd": 7.84
    },
    {
@@ -99,7 +99,7 @@
     "pos": "Center",
     "role": "bench",
     "captain": false,
-    "md_pts": 7.81,
+    "md_pts": 7.79,
     "md_sd": 8.43
    },
    {
@@ -108,7 +108,7 @@
     "pos": "Guard",
     "role": "bench",
     "captain": false,
-    "md_pts": 4.89,
+    "md_pts": 4.86,
     "md_sd": 5.41
    },
    {
@@ -117,13 +117,13 @@
     "pos": "Head Coach",
     "role": "coach",
     "captain": false,
-    "md_pts": 9.68,
+    "md_pts": 6.57,
     "md_sd": 13.15
    }
   ]
  },
  "best": {
-  "expected": 166.5,
+  "expected": 163.2,
   "captain": "Moses Wright",
   "squad": [
    {
@@ -132,17 +132,8 @@
     "pos": "Center",
     "role": "starter",
     "captain": true,
-    "md_pts": 23.67,
+    "md_pts": 23.72,
     "md_sd": 10.98
-   },
-   {
-    "platform_id": "3834",
-    "name": "Nadir Hifi",
-    "pos": "Guard",
-    "role": "starter",
-    "captain": false,
-    "md_pts": 20.76,
-    "md_sd": 9.86
    },
    {
     "platform_id": "3791",
@@ -150,7 +141,7 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 20.74,
+    "md_pts": 20.62,
     "md_sd": 11.03
    },
    {
@@ -159,7 +150,7 @@
     "pos": "Center",
     "role": "starter",
     "captain": false,
-    "md_pts": 19.04,
+    "md_pts": 18.83,
     "md_sd": 7.8
    },
    {
@@ -168,17 +159,26 @@
     "pos": "Forward",
     "role": "starter",
     "captain": false,
-    "md_pts": 16.13,
+    "md_pts": 16.18,
     "md_sd": 7.83
    },
    {
     "platform_id": "3851",
     "name": "Andres Feliz",
     "pos": "Guard",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 15.92,
+    "md_sd": 9.72
+   },
+   {
+    "platform_id": "3834",
+    "name": "Nadir Hifi",
+    "pos": "Guard",
     "role": "sixth",
     "captain": false,
-    "md_pts": 15.94,
-    "md_sd": 9.72
+    "md_pts": 20.78,
+    "md_sd": 9.86
    },
    {
     "platform_id": "3918",
@@ -186,7 +186,7 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 11.34,
+    "md_pts": 11.37,
     "md_sd": 7.5
    },
    {
@@ -195,7 +195,7 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 10.28,
+    "md_pts": 10.25,
     "md_sd": 7.84
    },
    {
@@ -204,7 +204,7 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 7.18,
+    "md_pts": 7.22,
     "md_sd": 6.99
    },
    {
@@ -213,7 +213,7 @@
     "pos": "Guard",
     "role": "bench",
     "captain": false,
-    "md_pts": 4.89,
+    "md_pts": 4.86,
     "md_sd": 5.41
    },
    {
@@ -222,13 +222,13 @@
     "pos": "Head Coach",
     "role": "coach",
     "captain": false,
-    "md_pts": 9.68,
+    "md_pts": 6.57,
     "md_sd": 13.15
    }
   ],
   "trades_out": [
-   "Sasha Vezenkov",
    "Kenan Kamenjas",
+   "Sasha Vezenkov",
    "Tyson Carter"
   ],
   "trades_in": [
@@ -236,7 +236,7 @@
    "Aliou Diarra",
    "Justin Minaya"
   ],
-  "price_gain": 0.5
+  "price_gain": 0.48
  },
  "params": {
   "w_minutes": [
@@ -277,7 +277,7 @@
  },
  "variant": {
   "mu_price": 8.0,
-  "expected": 167.8,
+  "expected": 164.6,
   "captain": "Moses Wright",
   "squad": [
    {
@@ -286,7 +286,7 @@
     "pos": "Center",
     "role": "starter",
     "captain": true,
-    "md_pts": 23.67,
+    "md_pts": 23.72,
     "md_sd": 10.98
    },
    {
@@ -295,7 +295,7 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 20.76,
+    "md_pts": 20.78,
     "md_sd": 9.86
    },
    {
@@ -304,7 +304,7 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 20.74,
+    "md_pts": 20.62,
     "md_sd": 11.03
    },
    {
@@ -313,7 +313,7 @@
     "pos": "Center",
     "role": "starter",
     "captain": false,
-    "md_pts": 19.04,
+    "md_pts": 18.83,
     "md_sd": 7.8
    },
    {
@@ -322,7 +322,7 @@
     "pos": "Forward",
     "role": "starter",
     "captain": false,
-    "md_pts": 16.13,
+    "md_pts": 16.18,
     "md_sd": 7.83
    },
    {
@@ -331,7 +331,7 @@
     "pos": "Guard",
     "role": "sixth",
     "captain": false,
-    "md_pts": 15.94,
+    "md_pts": 15.92,
     "md_sd": 9.72
    },
    {
@@ -340,7 +340,7 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 11.34,
+    "md_pts": 11.37,
     "md_sd": 7.5
    },
    {
@@ -349,7 +349,7 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 10.11,
+    "md_pts": 10.17,
     "md_sd": 8.92
    },
    {
@@ -367,7 +367,7 @@
     "pos": "Guard",
     "role": "bench",
     "captain": false,
-    "md_pts": 4.89,
+    "md_pts": 4.86,
     "md_sd": 5.41
    },
    {
@@ -376,14 +376,14 @@
     "pos": "Head Coach",
     "role": "coach",
     "captain": false,
-    "md_pts": 9.68,
+    "md_pts": 6.57,
     "md_sd": 13.15
    }
   ],
   "trades_out": [
+   "Kenan Kamenjas",
    "Sasha Vezenkov",
    "Oscar Da Silva",
-   "Kenan Kamenjas",
    "Tyson Carter"
   ],
   "trades_in": [
@@ -392,6 +392,6 @@
    "Joel Parra",
    "Ish Wainright"
   ],
-  "price_gain": 0.7
+  "price_gain": 0.69
  }
 }

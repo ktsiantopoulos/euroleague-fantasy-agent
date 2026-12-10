@@ -77,8 +77,8 @@ platform_id,first_name,last_name,official_team,person_code,method
 8762,Jared,Rhoden,PRS,014178,surname+team
 11511,Chris,Duarte,BAS,014735,surname+team
 3820,Alec,Peters,MIL,008829,surname+team
-7197,Oshae,Brissett,TEL,014127,surname+team
 3864,Timothé,Luwawu-Cabarrot,MAD,012080,surname+team
+7197,Oshae,Brissett,TEL,014127,surname+team
 8815,Cameron,Payne,IST,014213,surname+team
 8846,Tonye,Jekiri,PAR,009733,surname+team
 7362,Umoja,Gibson,BAR,013855,surname+team
@@ -170,7 +170,6 @@ platform_id,first_name,last_name,official_team,person_code,method
 3856,Isaia,Cordinier,IST,,UNMATCHED
 4164,Johnathan,Motley,RED,011157,surname+team
 7203,Miles,Norris,MUN,014134,surname+team
-7258,Daron,Russell,IST,013943,surname+team
 11512,Aj,Lawson,BAS,014734,surname+team
 3788,Keenan,Evans,ZAL,011218,surname+team
 3963,Alessandro,Pajola,PAR,006739,surname+team
@@ -191,6 +190,7 @@ platform_id,first_name,last_name,official_team,person_code,method
 11488,Santi,Yusta,IST,005368,surname+team
 3905,Iffe,Lundberg,TEL,010781,surname+team
 11500,Stanley,Umude,BAR,015139,surname+team
+3906,Rodrigue,Beaubois,PRS,,UNMATCHED
 4073,Tai,Odiase,HTA,011823,surname+team
 8368,Mamadi,Diakite,DUB,014027,surname+team
 11513,Damion,Baugh,BAS,014736,surname+team
@@ -260,8 +260,8 @@ platform_id,first_name,last_name,official_team,person_code,method
 7223,Clement,Frisch,BAS,014026,surname+team
 8644,Stefan,Joksimovic,BAS,014107,surname+team
 8834,Chris,Silva,PAR,014220,surname+team
-3904,Justin,Anderson,DUB,,UNMATCHED
 3922,Juhann,Begarin,ASV,,UNMATCHED
+3978,Eli,Ndiaye,MAD,009213,surname+team
 7234,Yankuba,Sima,PAM,,UNMATCHED
 11521,Marc-owen,Fodzo Dada,ASV,015161,surname+team
 11525,Antonis,Karagiannidis,OLY,015126,surname+team

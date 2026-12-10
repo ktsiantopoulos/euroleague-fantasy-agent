@@ -3,10 +3,10 @@
 No drift flags.
 
 learn: train R4-R13, hold-out R14, R15
-- new core: hold-out MAE R14 6.21, R15 5.89 vs current 6.21, 5.89 (gain +0.00)
+- new core: hold-out MAE R14 6.22, R15 5.87 vs current 6.22, 5.87 (gain +0.00)
 → kept current core
 - kept bias layer (9 segment(s)): hold-out mean |bias| 0.36 → 0.31, RMSE +0.019
-→ ADOPTED tier layer (3 segment(s)): hold-out segment |bias| R14 0.66 → 0.47, R15 1.14 → 1.09, RMSE -0.023
+- tier layer unchanged (3 segment(s))
 - sd scale kept at 1.096 (hold-out 80% band 85%; candidate ×1.081 → 84%)
 
 ## Calibration (walk-forward)
@@ -22,19 +22,19 @@ learn: train R4-R13, hold-out R14, R15
 - Forward|10-15: n=250, err -0.10, ratio 1.016
 - Guard|10-15: n=233, err +0.42, ratio 0.915
 - Center|15-20: n=204, err -0.82, ratio 1.08
-- Forward|<10: n=167, err -0.56, ratio 1.19
+- Forward|<10: n=167, err -0.56, ratio 1.192
 - Center|10-15: n=163, err -0.76, ratio 1.117
-- Guard|<10: n=156, err -0.37, ratio 1.107
+- Guard|<10: n=156, err -0.37, ratio 1.108
 - Center|<10: n=109, err -1.15, ratio 1.35
 - Center|20-30: n=66, err -0.35, ratio 1.025
 ## Bias by position x season-start price tier (after all corrections)
-- Guard|9-13: n=459, err -0.19, ratio 1.02
+- Guard|9-13: n=453, err -0.24, ratio 1.025
 - Guard|6-9: n=442, err +0.73, ratio 0.9
 - Forward|6-9: n=371, err +0.39, ratio 0.95
 - Forward|9-13: n=327, err -0.13, ratio 1.015
 - Center|6-9: n=211, err -0.97, ratio 1.131
 - Center|9-13: n=210, err -0.50, ratio 1.067
-- Forward|<=6: n=202, err +0.18, ratio 0.953
+- Forward|<=6: n=203, err +0.20, ratio 0.949
 - Guard|<=6: n=160, err +0.02, ratio 0.995
 - Guard|13+: n=120, err -0.66, ratio 1.048
 - Center|13+: n=93, err -1.27, ratio 1.097
