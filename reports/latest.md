@@ -1,4 +1,4 @@
-## run reason: daily  (deadline 2026-12-10T17:44:00+00:00, 8.27 h away)
+## run reason: manual  (deadline 2026-12-10T17:44:00+00:00, 3.05 h away)
 ## pull-official
 E2026: 150 games played, 0 box scores fetched now
 
@@ -161,12 +161,12 @@ top-100: 0 roster previews fetched now
 
 | player | pos | club | price | top own% | global% | captain # |
 |---|---|---|---|---|---|---|
-| Sasha Vezenkov | F | OLY | 20.1 | 32 | 50 | 45 |
-| Georgios Bartzokas | H | OLY | 10.6 | 27 | 7 | 0 |
-| Kenan Kamenjas | C | KBA | 6.2 | 26 | 23 | 0 |
+| Sasha Vezenkov | F | OLY | 20.1 | 32 | 49 | 45 |
+| Georgios Bartzokas | H | OLY | 10.6 | 27 | 6 | 0 |
+| Kenan Kamenjas | C | KBA | 6.2 | 26 | 22 | 0 |
 | Andres Feliz | G | RMB | 10.1 | 25 | 25 | 0 |
 | Nadir Hifi | G | PBB | 16.6 | 22 | 20 | 20 |
-| Moses Wright | C | MIL | 15.1 | 20 | 19 | 14 |
+| Moses Wright | C | MIL | 15.1 | 20 | 20 | 14 |
 
 ## backtest
              subset    n  mae_model  corr_model  mae_base_mean  corr_base_mean  

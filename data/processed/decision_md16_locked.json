@@ -1,6 +1,6 @@
 {
  "matchday": 16,
- "frozen_utc": "2026-12-10T09:34:17Z",
+ "frozen_utc": "2026-12-10T14:48:22Z",
  "lock_utc": "2026-12-10T17:44:00Z",
  "budget": 115.1,
  "trades_left": 4,
@@ -36,7 +36,7 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 20.78,
+    "md_pts": 20.72,
     "md_sd": 9.86
    },
    {
@@ -54,7 +54,7 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 15.92,
+    "md_pts": 15.96,
     "md_sd": 9.72
    },
    {
@@ -63,7 +63,7 @@
     "pos": "Forward",
     "role": "starter",
     "captain": false,
-    "md_pts": 11.37,
+    "md_pts": 11.38,
     "md_sd": 7.5
    },
    {
@@ -72,7 +72,7 @@
     "pos": "Guard",
     "role": "sixth",
     "captain": false,
-    "md_pts": 10.99,
+    "md_pts": 11.0,
     "md_sd": 9.49
    },
    {
@@ -81,7 +81,7 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 20.54,
+    "md_pts": 20.55,
     "md_sd": 9.23
    },
    {
@@ -108,7 +108,7 @@
     "pos": "Guard",
     "role": "bench",
     "captain": false,
-    "md_pts": 4.86,
+    "md_pts": 4.9,
     "md_sd": 5.41
    },
    {
@@ -123,7 +123,7 @@
   ]
  },
  "best": {
-  "expected": 163.2,
+  "expected": 163.3,
   "captain": "Moses Wright",
   "squad": [
    {
@@ -136,13 +136,13 @@
     "md_sd": 10.98
    },
    {
-    "platform_id": "3791",
-    "name": "Carlik Jones",
+    "platform_id": "3834",
+    "name": "Nadir Hifi",
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 20.62,
-    "md_sd": 11.03
+    "md_pts": 20.72,
+    "md_sd": 9.86
    },
    {
     "platform_id": "7424",
@@ -168,17 +168,17 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 15.92,
+    "md_pts": 15.96,
     "md_sd": 9.72
    },
    {
-    "platform_id": "3834",
-    "name": "Nadir Hifi",
+    "platform_id": "3791",
+    "name": "Carlik Jones",
     "pos": "Guard",
     "role": "sixth",
     "captain": false,
     "md_pts": 20.78,
-    "md_sd": 9.86
+    "md_sd": 11.03
    },
    {
     "platform_id": "3918",
@@ -186,7 +186,7 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 11.37,
+    "md_pts": 11.38,
     "md_sd": 7.5
    },
    {
@@ -204,7 +204,7 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 7.22,
+    "md_pts": 7.17,
     "md_sd": 6.99
    },
    {
@@ -213,7 +213,7 @@
     "pos": "Guard",
     "role": "bench",
     "captain": false,
-    "md_pts": 4.86,
+    "md_pts": 4.9,
     "md_sd": 5.41
    },
    {
@@ -227,8 +227,8 @@
    }
   ],
   "trades_out": [
-   "Kenan Kamenjas",
    "Sasha Vezenkov",
+   "Kenan Kamenjas",
    "Tyson Carter"
   ],
   "trades_in": [
@@ -236,7 +236,7 @@
    "Aliou Diarra",
    "Justin Minaya"
   ],
-  "price_gain": 0.48
+  "price_gain": 0.49
  },
  "params": {
   "w_minutes": [
@@ -277,7 +277,7 @@
  },
  "variant": {
   "mu_price": 8.0,
-  "expected": 164.6,
+  "expected": 164.7,
   "captain": "Moses Wright",
   "squad": [
    {
@@ -290,22 +290,22 @@
     "md_sd": 10.98
    },
    {
-    "platform_id": "3834",
-    "name": "Nadir Hifi",
-    "pos": "Guard",
-    "role": "starter",
-    "captain": false,
-    "md_pts": 20.78,
-    "md_sd": 9.86
-   },
-   {
     "platform_id": "3791",
     "name": "Carlik Jones",
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 20.62,
+    "md_pts": 20.78,
     "md_sd": 11.03
+   },
+   {
+    "platform_id": "3834",
+    "name": "Nadir Hifi",
+    "pos": "Guard",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 20.72,
+    "md_sd": 9.86
    },
    {
     "platform_id": "7424",
@@ -331,7 +331,7 @@
     "pos": "Guard",
     "role": "sixth",
     "captain": false,
-    "md_pts": 15.92,
+    "md_pts": 15.96,
     "md_sd": 9.72
    },
    {
@@ -340,7 +340,7 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 11.37,
+    "md_pts": 11.38,
     "md_sd": 7.5
    },
    {
@@ -349,7 +349,7 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 10.17,
+    "md_pts": 10.1,
     "md_sd": 8.92
    },
    {
@@ -367,7 +367,7 @@
     "pos": "Guard",
     "role": "bench",
     "captain": false,
-    "md_pts": 4.86,
+    "md_pts": 4.9,
     "md_sd": 5.41
    },
    {
@@ -381,9 +381,9 @@
    }
   ],
   "trades_out": [
-   "Kenan Kamenjas",
    "Sasha Vezenkov",
    "Oscar Da Silva",
+   "Kenan Kamenjas",
    "Tyson Carter"
   ],
   "trades_in": [
@@ -392,6 +392,6 @@
    "Joel Parra",
    "Ish Wainright"
   ],
-  "price_gain": 0.69
+  "price_gain": 0.7
  }
 }
