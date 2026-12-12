@@ -1,0 +1,38 @@
+{
+ "matchday": {
+  "id": 1543,
+  "number": 16
+ },
+ "round": {
+  "id": 2559,
+  "number": 2
+ },
+ "match": {
+  "id": 12080,
+  "status": "played",
+  "ot": false,
+  "started_at": "2026-12-11T16:00:00.000000Z",
+  "home_team": {
+   "id": 311,
+   "name": "Dubai Basketball",
+   "abbreviation": "DUB",
+   "score": 103
+  },
+  "away_team": {
+   "id": 158,
+   "name": "Besiktas Fuzul Istanbul",
+   "abbreviation": "BJK",
+   "score": 82
+  }
+ },
+ "fantasy_pts": 25,
+ "stats_items": [
+  {
+   "id": 204,
+   "name": "win_20",
+   "value": 1,
+   "fantasy_pts": 25
+  }
+ ],
+ "label": "opponent"
+}

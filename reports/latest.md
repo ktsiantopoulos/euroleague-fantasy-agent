@@ -1,12 +1,12 @@
-## run reason: manual  (deadline 2026-12-10T17:44:00+00:00, 3.05 h away)
+## run reason: manual  (deadline 2026-12-15T16:59:00+00:00, 73.93 h away)
 ## pull-official
-E2026: 150 games played, 0 box scores fetched now
+E2026: 160 games played, 10 box scores fetched now
 
 ## pull-platform
 pulled -> 
 /home/runner/work/euroleague-fantasy-agent/euroleague-fantasy-agent/data/raw/fan
-taking/md_16
-team: UnderTakers86  credits: 115.1  trades used: 3/4
+taking/md_17
+team: UnderTakers86  credits: 117  trades used: 0/4
 
 ## pull-external
   fantasyedge: 365 players, 15 columns kept
@@ -15,7 +15,7 @@ price base: fantasyedge 240, top100_md1 122, first_seen 12
 ## build
         games  rows  mismatches
 season                         
-E2026     150  3590           0
+E2026     160  3829           0
 teams mapped: 20; needs attention: 0
 method
 surname+team    317
@@ -23,15 +23,15 @@ UNMATCHED        28
 coach            20
 team context: 20 clubs · usage: 309 players · FDR: 20 clubs x next 5
 price base: fantasyedge 240, top100_md1 122, first_seen 12
-matchdays: 38 (one per round) · current MD 16 = R16, nights T1=2026-12-10, 
-T2=2026-12-11
+matchdays: 38 (one per round) · current MD 17 = R17, nights T1=2026-12-15, 
+T2=2026-12-16
 
 ## reconcile
-player-games compared: 5378
-exact matches: 3499 (65.1%)
-  no_boxscore_row: 1056
-  no_player: 773
-  MISMATCH: 50
+player-games compared: 5742
+exact matches: 3719 (64.8%)
+  no_boxscore_row: 1132
+  no_player: 836
+  MISMATCH: 55
 
 first mismatches:
 platform_id  matchday person_code  game_code  platform_pts  official_pir  
@@ -86,21 +86,23 @@ corr 0.519 · above p90 10% / below p10 7% (target 10% each)
 corr 0.533 · above p90 8% / below p10 5% (target 10% each)
 - MD15: 315 players · MAE 4.77 (platform avg_pts baseline 5.52) · bias +0.88 · 
 corr 0.575 · above p90 7% / below p10 8% (target 10% each)
+- MD16: 316 players · MAE 4.74 (platform avg_pts baseline 5.51) · bias +0.41 · 
+corr 0.615 · above p90 8% / below p10 6% (target 10% each)
 
 ## Bias by segment (mean projected − actual; positive = we over-project)
-- position: Center -0.5 (n=468), Forward +0.8 (n=855), Guard +0.4 (n=1112)
-- projected minutes: <10 +0.6 (n=496), 10-20 +0.3 (n=1191), 20-30 +0.4 (n=638), 
+- position: Center -0.5 (n=532), Forward +0.7 (n=966), Guard +0.4 (n=1253)
+- projected minutes: <10 +0.6 (n=562), 10-20 +0.3 (n=1342), 20-30 +0.4 (n=720), 
 30+ +10.6 (n=1)
-- price: ≤6 +0.9 (n=659), 6-9 +0.1 (n=954), 9-13 +0.4 (n=615), 13+ -0.3 (n=207)
-- availability: doubtful +0.2 (n=234), fit +0.4 (n=2201)
+- price: ≤6 +0.9 (n=759), 6-9 +0.1 (n=1073), 9-13 +0.5 (n=687), 13+ -0.6 (n=232)
+- availability: doubtful +0.2 (n=273), fit +0.4 (n=2478)
 
 ## Biggest misses
 - under-projected: Lonnie Walker IV (0→40), Antonio Blakeney (9→38), Moses 
 Wright (11→40), Austin Wiley (7→35), Cory Joseph (7→34)
-- over-projected: Elijah Bryant (19→-6), Johannes Thiemann (16→-5), Duane 
-Washington (15→-2), Devon Dotson (12→-5), Luca Vildoza (10→-7)
+- over-projected: Elijah Bryant (19→-6), Johannes Thiemann (16→-5), Sasha 
+Vezenkov (21→0), Justinian Jessup (10→-9), Duane Washington (15→-2)
 
-## Coaches: MAE 10.5, bias +0.1 (n=159)
+## Coaches: MAE 10.6, bias +0.0 (n=179)
 
 ## scorecard
 # Decision scorecard
@@ -124,16 +126,18 @@ trades (actual) | trades: agent / you | hindsight | regret | captain regret |
 -37.0 | 308.25 | 187.6 | 20.9 (Nadir Hifi) |
 | 15 | 160.6 ± 31.6 | 109.1 | -1.63 | 113.0 | 122.7 (+9.7) | 125.7 | -12.7 / 
 -16.6 | 245.85 | 136.8 | 11.0 (Sasha Vezenkov) |
+| 16 | 158.9 ± 33.2 | 208.5 | +1.49 | 201.5 | 204.6 (+3.1) | 176.05 | +25.4 / 
++32.4 | 269.05 | 60.6 | 0.0 (Moses Wright) |
 
-Mean z -0.02 (0 = unbiased; |z| > 2 on a matchday is a miss worth reading) · 
-mean regret 109.7 · cumulative trade value agent +68.5 / you +48.1
-Market variant vs recommendation (matchdays where they differed): 2/5 wins, 
-cumulative -0.9 pts · raise MU_PRICE only once this is consistently positive.
+Mean z +0.15 (0 = unbiased; |z| > 2 on a matchday is a miss worth reading) · 
+mean regret 104.2 · cumulative trade value agent +93.9 / you +80.5
+Market variant vs recommendation (matchdays where they differed): 3/6 wins, 
+cumulative +2.2 pts · raise MU_PRICE only once this is consistently positive.
 
 ## trade backtest
 # Trade-discipline replay
 
-Matchdays: 8, 9, 10, 11, 12, 13, 14, 15 · realised gain = recommended squad 
+Matchdays: 8, 9, 10, 11, 12, 13, 14, 15, 16 · realised gain = recommended squad 
 minus no-trade squad, both on actual points
 
 | setting | MD | trades | predicted gain | realised gain |
@@ -145,38 +149,39 @@ minus no-trade squad, both on actual points
 | current defaults | 12 | 4 | +13.8 | -8.8 |
 
 ## learn
-learn: train R4-R13, hold-out R14, R15
-- new core: hold-out MAE R14 6.22, R15 5.87 vs current 6.22, 5.87 (gain +0.00)
+learn: train R4-R14, hold-out R15, R16
+- new core: hold-out MAE R15 5.87, R16 6.04 vs current 5.87, 6.04 (gain +0.00)
 → kept current core
-- kept bias layer (9 segment(s)): hold-out mean |bias| 0.36 → 0.31, RMSE +0.019
-- tier layer unchanged (3 segment(s))
-- sd scale kept at 1.096 (hold-out 80% band 85%; candidate ×1.081 → 84%)
+- kept bias layer (9 segment(s)): hold-out mean |bias| 0.28 → 0.29, RMSE -0.028
+- kept tier layer (3 segment(s)): hold-out segment |bias| R15 1.08 → 1.09, R16 
+1.15 → 1.14, RMSE +0.005
+→ sd scale 1.096 → 1.072 (hold-out 80% band 85% → 84%)
 health: no drift flags
 
 ## top-100
-top-100: 0 roster previews fetched now
-# Top-314 managers — matchdays 1–15
+top-100: 430 roster previews fetched now
+# Top-332 managers — matchdays 1–16
 
-## Ownership in the top 314, matchday 15
+## Ownership in the top 332, matchday 16
 
 | player | pos | club | price | top own% | global% | captain # |
 |---|---|---|---|---|---|---|
-| Sasha Vezenkov | F | OLY | 20.1 | 32 | 49 | 45 |
-| Georgios Bartzokas | H | OLY | 10.6 | 27 | 6 | 0 |
-| Kenan Kamenjas | C | KBA | 6.2 | 26 | 22 | 0 |
-| Andres Feliz | G | RMB | 10.1 | 25 | 25 | 0 |
-| Nadir Hifi | G | PBB | 16.6 | 22 | 20 | 20 |
-| Moses Wright | C | MIL | 15.1 | 20 | 20 | 14 |
+| Moses Wright | C | MIL | 15.5 | 28 | 23 | 70 |
+| Sasha Vezenkov | F | OLY | 19.9 | 25 | 43 | 0 |
+| Carlik Jones | G | PAR | 15.9 | 22 | 32 | 20 |
+| Andres Feliz | G | RMB | 10.0 | 21 | 23 | 0 |
+| Nadir Hifi | G | PBB | 16.8 | 20 | 20 | 6 |
+| Aliou Diarra | C | VIR | 12.9 | 16 | 33 | 3 |
 
 ## backtest
              subset    n  mae_model  corr_model  mae_base_mean  corr_base_mean  
 mae_base_last3  corr_base_last3
-all dressed players 2809       5.51       0.450           5.67           0.426  
-5.97            0.383
-projected >= 15 min 1651       6.19       0.332           6.38           0.317  
-6.82            0.257
-   >= 3 prior games 2651       5.55       0.451           5.67           0.431  
-5.99            0.384
+all dressed players 3048       5.50       0.459           5.64           0.434  
+5.95            0.390
+projected >= 15 min 1802       6.18       0.340           6.35           0.325  
+6.79            0.263
+   >= 3 prior games 2882       5.53       0.460           5.64           0.438  
+5.97            0.390
 
 ## recommend
 - Trade discipline: each incoming player must clear 2.0 pts + 0.00×sd; no 

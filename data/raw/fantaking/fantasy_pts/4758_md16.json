@@ -1,0 +1,56 @@
+{
+ "matchday": {
+  "id": 1543,
+  "number": 16
+ },
+ "round": {
+  "id": 2558,
+  "number": 1
+ },
+ "match": {
+  "id": 12079,
+  "status": "played",
+  "ot": false,
+  "started_at": "2026-12-10T17:45:00.000000Z",
+  "home_team": {
+   "id": 147,
+   "name": "Fenerbahce Tarfin Istanbul",
+   "abbreviation": "FBT",
+   "score": 86
+  },
+  "away_team": {
+   "id": 146,
+   "name": "Anadolu Efes Istanbul",
+   "abbreviation": "EFS",
+   "score": 79
+  }
+ },
+ "fantasy_pts": -6,
+ "stats_items": [
+  {
+   "id": 192,
+   "name": "reb",
+   "value": 2,
+   "fantasy_pts": 2
+  },
+  {
+   "id": 195,
+   "name": "tov",
+   "value": 2,
+   "fantasy_pts": -2
+  },
+  {
+   "id": 199,
+   "name": "pf",
+   "value": 4,
+   "fantasy_pts": -4
+  },
+  {
+   "id": 200,
+   "name": "fg_missed",
+   "value": 2,
+   "fantasy_pts": -2
+  }
+ ],
+ "label": "opponent"
+}

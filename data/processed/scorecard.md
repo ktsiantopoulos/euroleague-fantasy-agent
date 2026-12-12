@@ -10,6 +10,7 @@
 | 13 | 170.1 ± 33.2 | 154.2 | -0.48 | 146.0 | 144.9 (-1.1) | 88.6 | +57.4 / +65.7 | 238.6 | 84.3 | 0.0 (Nadir Hifi) |
 | 14 | 166.6 ± 32.8 | 120.7 | -1.40 | 171.85 | 163.15 (-8.7) | 157.65 | +14.2 / -37.0 | 308.25 | 187.6 | 20.9 (Nadir Hifi) |
 | 15 | 160.6 ± 31.6 | 109.1 | -1.63 | 113.0 | 122.7 (+9.7) | 125.7 | -12.7 / -16.6 | 245.85 | 136.8 | 11.0 (Sasha Vezenkov) |
+| 16 | 158.9 ± 33.2 | 208.5 | +1.49 | 201.5 | 204.6 (+3.1) | 176.05 | +25.4 / +32.4 | 269.05 | 60.6 | 0.0 (Moses Wright) |
 
-Mean z -0.02 (0 = unbiased; |z| > 2 on a matchday is a miss worth reading) · mean regret 109.7 · cumulative trade value agent +68.5 / you +48.1
-Market variant vs recommendation (matchdays where they differed): 2/5 wins, cumulative -0.9 pts · raise MU_PRICE only once this is consistently positive.
+Mean z +0.15 (0 = unbiased; |z| > 2 on a matchday is a miss worth reading) · mean regret 104.2 · cumulative trade value agent +93.9 / you +80.5
+Market variant vs recommendation (matchdays where they differed): 3/6 wins, cumulative +2.2 pts · raise MU_PRICE only once this is consistently positive.

@@ -8,15 +8,16 @@
 - MD13: 312 players · MAE 5.16 (platform avg_pts baseline 5.99) · bias +0.43 · corr 0.519 · above p90 10% / below p10 7% (target 10% each)
 - MD14: 310 players · MAE 4.91 (platform avg_pts baseline 5.79) · bias +0.62 · corr 0.533 · above p90 8% / below p10 5% (target 10% each)
 - MD15: 315 players · MAE 4.77 (platform avg_pts baseline 5.52) · bias +0.88 · corr 0.575 · above p90 7% / below p10 8% (target 10% each)
+- MD16: 316 players · MAE 4.74 (platform avg_pts baseline 5.51) · bias +0.41 · corr 0.615 · above p90 8% / below p10 6% (target 10% each)
 
 ## Bias by segment (mean projected − actual; positive = we over-project)
-- position: Center -0.5 (n=468), Forward +0.8 (n=855), Guard +0.4 (n=1112)
-- projected minutes: <10 +0.6 (n=496), 10-20 +0.3 (n=1191), 20-30 +0.4 (n=638), 30+ +10.6 (n=1)
-- price: ≤6 +0.9 (n=659), 6-9 +0.1 (n=954), 9-13 +0.4 (n=615), 13+ -0.3 (n=207)
-- availability: doubtful +0.2 (n=234), fit +0.4 (n=2201)
+- position: Center -0.5 (n=532), Forward +0.7 (n=966), Guard +0.4 (n=1253)
+- projected minutes: <10 +0.6 (n=562), 10-20 +0.3 (n=1342), 20-30 +0.4 (n=720), 30+ +10.6 (n=1)
+- price: ≤6 +0.9 (n=759), 6-9 +0.1 (n=1073), 9-13 +0.5 (n=687), 13+ -0.6 (n=232)
+- availability: doubtful +0.2 (n=273), fit +0.4 (n=2478)
 
 ## Biggest misses
 - under-projected: Lonnie Walker IV (0→40), Antonio Blakeney (9→38), Moses Wright (11→40), Austin Wiley (7→35), Cory Joseph (7→34)
-- over-projected: Elijah Bryant (19→-6), Johannes Thiemann (16→-5), Duane Washington (15→-2), Devon Dotson (12→-5), Luca Vildoza (10→-7)
+- over-projected: Elijah Bryant (19→-6), Johannes Thiemann (16→-5), Sasha Vezenkov (21→0), Justinian Jessup (10→-9), Duane Washington (15→-2)
 
-## Coaches: MAE 10.5, bias +0.1 (n=159)
+## Coaches: MAE 10.6, bias +0.0 (n=179)

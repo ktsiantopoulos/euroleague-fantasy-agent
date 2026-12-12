@@ -1,0 +1,38 @@
+{
+ "matchday": {
+  "id": 1543,
+  "number": 16
+ },
+ "round": {
+  "id": 2558,
+  "number": 1
+ },
+ "match": {
+  "id": 12078,
+  "status": "played",
+  "ot": false,
+  "started_at": "2026-12-10T19:45:00.000000Z",
+  "home_team": {
+   "id": 150,
+   "name": "Paris Basketball",
+   "abbreviation": "PBB",
+   "score": 80
+  },
+  "away_team": {
+   "id": 153,
+   "name": "Real Madrid",
+   "abbreviation": "RMB",
+   "score": 75
+  }
+ },
+ "fantasy_pts": -2,
+ "stats_items": [
+  {
+   "id": 199,
+   "name": "pf",
+   "value": 2,
+   "fantasy_pts": -2
+  }
+ ],
+ "label": "opponent"
+}

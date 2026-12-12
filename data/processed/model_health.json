@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-10T14:48:06Z",
+ "generated_utc": "2026-12-12T15:13:22Z",
  "drift": false,
  "reasons": [],
  "per_round": [
@@ -74,23 +74,29 @@
    "mae_model": 5.87,
    "mae_best_baseline": 5.98,
    "model_wins": true
+  },
+  {
+   "round": 16,
+   "mae_model": 6.04,
+   "mae_best_baseline": 6.07,
+   "model_wins": true
   }
  ],
  "calibration": {
-  "n": 2729,
-  "above_p90": 0.115,
-  "below_p10": 0.073,
-  "inside_80": 0.813,
-  "z_sd": 1.026,
-  "sd_scale": 0.973
+  "n": 2962,
+  "above_p90": 0.116,
+  "below_p10": 0.078,
+  "inside_80": 0.806,
+  "z_sd": 1.042,
+  "sd_scale": 0.992
  },
  "attribution": {
-  "n": 2716,
-  "minutes_mae": 5.0,
-  "minutes_share": 0.34,
-  "rate_share": 0.66,
-  "dnp_misses": 31,
-  "dnp_cost": 185.8
+  "n": 2949,
+  "minutes_mae": 4.95,
+  "minutes_share": 0.338,
+  "rate_share": 0.662,
+  "dnp_misses": 34,
+  "dnp_cost": 200.2
  },
  "params": {
   "w_minutes": [
@@ -110,7 +116,7 @@
   ],
   "dnp_recent_penalty": 0.8,
   "minutes_sample_prior": 0.5,
-  "sd_scale": 1.096,
+  "sd_scale": 1.072,
   "bias": {
    "Center|10-15": 1.078,
    "Center|15-20": 1.048,

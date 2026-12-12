@@ -1,0 +1,38 @@
+{
+ "matchday": {
+  "id": 1543,
+  "number": 16
+ },
+ "round": {
+  "id": 2559,
+  "number": 2
+ },
+ "match": {
+  "id": 12083,
+  "status": "played",
+  "ot": false,
+  "started_at": "2026-12-11T19:45:00.000000Z",
+  "home_team": {
+   "id": 152,
+   "name": "Partizan Mozzart Bet Belgrade",
+   "abbreviation": "PAR",
+   "score": 83
+  },
+  "away_team": {
+   "id": 140,
+   "name": "FC Barcelona",
+   "abbreviation": "BAR",
+   "score": 76
+  }
+ },
+ "fantasy_pts": -5,
+ "stats_items": [
+  {
+   "id": 206,
+   "name": "loss_1-10",
+   "value": 1,
+   "fantasy_pts": -5
+  }
+ ],
+ "label": "opponent"
+}

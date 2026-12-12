@@ -16,7 +16,7 @@
  ],
  "dnp_recent_penalty": 0.8,
  "minutes_sample_prior": 0.5,
- "sd_scale": 1.096,
+ "sd_scale": 1.072,
  "bias": {
   "Center|10-15": 1.078,
   "Center|15-20": 1.048,
@@ -34,5 +34,5 @@
   "premium": 1.065
  },
  "flags": {},
- "note": "2026-12-05: ADOPTED tier layer (3 segment(s)): hold-out segment |bias| R14 0.66 \u2192 0.47, R15 1.14 \u2192 1.09, RMSE -0.023"
+ "note": "2026-12-12: sd scale 1.096 \u2192 1.072 (hold-out 80% band 85% \u2192 84%)"
 }
