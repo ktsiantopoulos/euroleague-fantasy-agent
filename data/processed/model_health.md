@@ -7,7 +7,7 @@ learn: train R4-R14, hold-out R15, R16
 → kept current core
 - kept bias layer (9 segment(s)): hold-out mean |bias| 0.28 → 0.29, RMSE -0.028
 - kept tier layer (3 segment(s)): hold-out segment |bias| R15 1.08 → 1.09, R16 1.15 → 1.14, RMSE +0.005
-→ sd scale 1.096 → 1.072 (hold-out 80% band 85% → 84%)
+- sd scale kept at 1.072 (hold-out 80% band 84%; candidate ×1.072 → 84%)
 
 ## Calibration (walk-forward)
 - 80% band holds 81% of outcomes (above p90 12%, below p10 8%; n=2962) → sd scale that would make it 80%: ×0.992

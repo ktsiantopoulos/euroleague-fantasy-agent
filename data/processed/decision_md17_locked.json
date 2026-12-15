@@ -1,6 +1,6 @@
 {
  "matchday": 17,
- "frozen_utc": "2026-12-12T15:16:55Z",
+ "frozen_utc": "2026-12-15T13:47:32Z",
  "lock_utc": "2026-12-15T16:59:00Z",
  "budget": 117.0,
  "trades_left": 4,
@@ -18,7 +18,7 @@
   "7424"
  ],
  "hold": {
-  "expected": 164.0,
+  "expected": 169.2,
   "captain": "Aliou Diarra",
   "squad": [
    {
@@ -27,7 +27,7 @@
     "pos": "Center",
     "role": "starter",
     "captain": true,
-    "md_pts": 23.65,
+    "md_pts": 23.96,
     "md_sd": 7.44
    },
    {
@@ -36,7 +36,7 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 21.43,
+    "md_pts": 21.55,
     "md_sd": 10.87
    },
    {
@@ -45,7 +45,7 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 19.66,
+    "md_pts": 19.81,
     "md_sd": 9.37
    },
    {
@@ -54,7 +54,7 @@
     "pos": "Forward",
     "role": "starter",
     "captain": false,
-    "md_pts": 17.45,
+    "md_pts": 17.34,
     "md_sd": 7.49
    },
    {
@@ -63,7 +63,7 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 15.47,
+    "md_pts": 15.57,
     "md_sd": 10.06
    },
    {
@@ -72,7 +72,7 @@
     "pos": "Forward",
     "role": "sixth",
     "captain": false,
-    "md_pts": 11.44,
+    "md_pts": 11.36,
     "md_sd": 7.23
    },
    {
@@ -81,7 +81,7 @@
     "pos": "Center",
     "role": "bench",
     "captain": false,
-    "md_pts": 21.96,
+    "md_pts": 21.99,
     "md_sd": 11.23
    },
    {
@@ -90,7 +90,7 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 10.19,
+    "md_pts": 10.12,
     "md_sd": 7.78
    },
    {
@@ -99,7 +99,7 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 8.24,
+    "md_pts": 8.21,
     "md_sd": 6.98
    },
    {
@@ -108,7 +108,7 @@
     "pos": "Guard",
     "role": "bench",
     "captain": false,
-    "md_pts": 5.26,
+    "md_pts": 5.29,
     "md_sd": 4.9
    },
    {
@@ -117,13 +117,13 @@
     "pos": "Head Coach",
     "role": "coach",
     "captain": false,
-    "md_pts": 8.47,
+    "md_pts": 12.85,
     "md_sd": 12.86
    }
   ]
  },
  "best": {
-  "expected": 174.3,
+  "expected": 179.5,
   "captain": "Aliou Diarra",
   "squad": [
    {
@@ -132,7 +132,7 @@
     "pos": "Center",
     "role": "starter",
     "captain": true,
-    "md_pts": 23.65,
+    "md_pts": 23.96,
     "md_sd": 7.44
    },
    {
@@ -141,7 +141,7 @@
     "pos": "Center",
     "role": "starter",
     "captain": false,
-    "md_pts": 21.96,
+    "md_pts": 21.99,
     "md_sd": 11.23
    },
    {
@@ -150,7 +150,7 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 21.43,
+    "md_pts": 21.55,
     "md_sd": 10.87
    },
    {
@@ -159,7 +159,7 @@
     "pos": "Forward",
     "role": "starter",
     "captain": false,
-    "md_pts": 17.45,
+    "md_pts": 17.34,
     "md_sd": 7.49
    },
    {
@@ -168,7 +168,7 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 15.47,
+    "md_pts": 15.57,
     "md_sd": 10.06
    },
    {
@@ -177,7 +177,7 @@
     "pos": "Guard",
     "role": "sixth",
     "captain": false,
-    "md_pts": 21.44,
+    "md_pts": 21.58,
     "md_sd": 9.66
    },
    {
@@ -186,7 +186,7 @@
     "pos": "Guard",
     "role": "bench",
     "captain": false,
-    "md_pts": 12.04,
+    "md_pts": 11.95,
     "md_sd": 8.79
    },
    {
@@ -195,7 +195,7 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 11.44,
+    "md_pts": 11.36,
     "md_sd": 7.23
    },
    {
@@ -204,7 +204,7 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 9.86,
+    "md_pts": 9.82,
     "md_sd": 8.52
    },
    {
@@ -213,7 +213,7 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 8.24,
+    "md_pts": 8.21,
     "md_sd": 6.98
    },
    {
@@ -222,21 +222,21 @@
     "pos": "Head Coach",
     "role": "coach",
     "captain": false,
-    "md_pts": 8.47,
+    "md_pts": 12.85,
     "md_sd": 12.86
    }
   ],
   "trades_out": [
-   "Oscar Da Silva",
+   "Vanja Marinkovic",
    "Nadir Hifi",
-   "Vanja Marinkovic"
+   "Oscar Da Silva"
   ],
   "trades_in": [
    "Theo Maledon",
    "Joel Parra",
    "Cory Joseph"
   ],
-  "price_gain": 1.28
+  "price_gain": 1.31
  },
  "params": {
   "w_minutes": [
@@ -277,7 +277,7 @@
  },
  "variant": {
   "mu_price": 8.0,
-  "expected": 172.8,
+  "expected": 179.5,
   "captain": "Aliou Diarra",
   "squad": [
    {
@@ -286,7 +286,7 @@
     "pos": "Center",
     "role": "starter",
     "captain": true,
-    "md_pts": 23.65,
+    "md_pts": 23.96,
     "md_sd": 7.44
    },
    {
@@ -295,7 +295,7 @@
     "pos": "Center",
     "role": "starter",
     "captain": false,
-    "md_pts": 21.96,
+    "md_pts": 21.99,
     "md_sd": 11.23
    },
    {
@@ -304,8 +304,17 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 21.44,
+    "md_pts": 21.58,
     "md_sd": 9.66
+   },
+   {
+    "platform_id": "3791",
+    "name": "Carlik Jones",
+    "pos": "Guard",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 21.55,
+    "md_sd": 10.87
    },
    {
     "platform_id": "7221",
@@ -313,26 +322,17 @@
     "pos": "Forward",
     "role": "starter",
     "captain": false,
-    "md_pts": 17.45,
+    "md_pts": 17.34,
     "md_sd": 7.49
    },
    {
     "platform_id": "3851",
     "name": "Andres Feliz",
     "pos": "Guard",
-    "role": "starter",
-    "captain": false,
-    "md_pts": 15.47,
-    "md_sd": 10.06
-   },
-   {
-    "platform_id": "3791",
-    "name": "Carlik Jones",
-    "pos": "Guard",
     "role": "sixth",
     "captain": false,
-    "md_pts": 21.43,
-    "md_sd": 10.87
+    "md_pts": 15.57,
+    "md_sd": 10.06
    },
    {
     "platform_id": "8993",
@@ -340,7 +340,7 @@
     "pos": "Guard",
     "role": "bench",
     "captain": false,
-    "md_pts": 12.04,
+    "md_pts": 11.95,
     "md_sd": 8.79
    },
    {
@@ -349,17 +349,17 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 11.44,
+    "md_pts": 11.36,
     "md_sd": 7.23
    },
    {
-    "platform_id": "11502",
-    "name": "Olivier Nkamhoua",
+    "platform_id": "3973",
+    "name": "Joel Parra",
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 8.7,
-    "md_sd": 5.73
+    "md_pts": 9.82,
+    "md_sd": 8.52
    },
    {
     "platform_id": "11558",
@@ -367,31 +367,29 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 8.24,
+    "md_pts": 8.21,
     "md_sd": 6.98
    },
    {
-    "platform_id": "3921",
-    "name": "Pablo Laso",
+    "platform_id": "3964",
+    "name": "Alex Mumbru",
     "pos": "Head Coach",
     "role": "coach",
     "captain": false,
-    "md_pts": 7.52,
+    "md_pts": 12.85,
     "md_sd": 12.86
    }
   ],
   "trades_out": [
-   "Oscar Da Silva",
-   "Alex Mumbru",
+   "Vanja Marinkovic",
    "Nadir Hifi",
-   "Vanja Marinkovic"
+   "Oscar Da Silva"
   ],
   "trades_in": [
    "Theo Maledon",
-   "Cory Joseph",
-   "Olivier Nkamhoua",
-   "Pablo Laso"
+   "Joel Parra",
+   "Cory Joseph"
   ],
-  "price_gain": 1.39
+  "price_gain": 1.31
  }
 }

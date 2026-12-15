@@ -4,28 +4,28 @@
 
 | player | pos | club | price | top own% | global% | captain # |
 |---|---|---|---|---|---|---|
-| Moses Wright | C | MIL | 15.5 | 28 | 23 | 70 |
-| Sasha Vezenkov | F | OLY | 19.9 | 25 | 43 | 0 |
-| Carlik Jones | G | PAR | 15.9 | 22 | 32 | 20 |
-| Andres Feliz | G | RMB | 10.0 | 21 | 23 | 0 |
-| Nadir Hifi | G | PBB | 16.8 | 20 | 20 | 6 |
-| Aliou Diarra | C | VIR | 12.9 | 16 | 33 | 3 |
-| Evan Fournier | G | OLY | 11.2 | 14 | 20 | 1 |
-| Azuolas Tubelis | F | ZAL | 13.1 | 14 | 23 | 0 |
-| Luca Banchi | H | MIL | 4.8 | 12 | 11 | 0 |
-| Giampaolo Ricci | F | MIL | 4.2 | 12 | 7 | 0 |
-| Collin Malcolm | F | EFS | 10.8 | 10 | 14 | 0 |
-| Stefan Joksimovic | F | KBA | 5.1 | 9 | 18 | 0 |
-| Gabriele Procida | F | RMB | 5.2 | 9 | 14 | 0 |
-| Elijah Bryant | G | HTA | 17.4 | 8 | 9 | 0 |
-| Nikos Rogkavopoulos | F | PAO | 4.7 | 8 | 12 | 0 |
-| Tomas Masiulis | H | ZAL | 6.3 | 7 | 13 | 0 |
-| Dimitris Itoudis | H | HTA | 6.4 | 7 | 8 | 0 |
+| Moses Wright | C | MIL | 15.5 | 28 | 24 | 70 |
+| Sasha Vezenkov | F | OLY | 19.9 | 25 | 34 | 0 |
+| Carlik Jones | G | PAR | 15.9 | 22 | 34 | 20 |
+| Andres Feliz | G | RMB | 10.0 | 21 | 20 | 0 |
+| Nadir Hifi | G | PBB | 16.8 | 20 | 19 | 6 |
+| Aliou Diarra | C | VIR | 12.9 | 16 | 36 | 3 |
+| Evan Fournier | G | OLY | 11.2 | 14 | 23 | 1 |
+| Azuolas Tubelis | F | ZAL | 13.1 | 14 | 25 | 0 |
+| Luca Banchi | H | MIL | 4.8 | 12 | 8 | 0 |
+| Giampaolo Ricci | F | MIL | 4.2 | 12 | 8 | 0 |
+| Collin Malcolm | F | EFS | 10.8 | 10 | 7 | 0 |
+| Stefan Joksimovic | F | KBA | 5.1 | 9 | 20 | 0 |
+| Gabriele Procida | F | RMB | 5.2 | 9 | 17 | 0 |
+| Elijah Bryant | G | HTA | 17.4 | 8 | 8 | 0 |
+| Nikos Rogkavopoulos | F | PAO | 4.7 | 8 | 13 | 0 |
+| Tomas Masiulis | H | ZAL | 6.3 | 7 | 8 | 0 |
+| Dimitris Itoudis | H | HTA | 6.4 | 7 | 4 | 0 |
 | Joel Parra | F | BAR | 8.0 | 5 | 8 | 0 |
-| Zacharie Perrin | C | KBA | 8.9 | 4 | 7 | 0 |
-| TJ Shorts | G | VBC | 17.2 | 4 | 18 | 0 |
+| Zacharie Perrin | C | KBA | 8.9 | 4 | 12 | 0 |
+| TJ Shorts | G | VBC | 17.2 | 4 | 17 | 0 |
 
-**Most over-owned by the elite vs the crowd** (where their edge is): Moses Wright (+5 pp), Giampaolo Ricci (+5 pp), Luca Banchi (+1 pp), Metecan Birsen (+1 pp), Dan Oturu (+0 pp), DaQuan Jeffries (+0 pp), Mouhamet Diouf (+0 pp), Nadir Hifi (+0 pp)
+**Most over-owned by the elite vs the crowd** (where their edge is): Moses Wright (+4 pp), Luca Banchi (+4 pp), Giampaolo Ricci (+4 pp), Collin Malcolm (+3 pp), Dimitris Itoudis (+3 pp), Nadir Hifi (+1 pp), Andres Feliz (+1 pp), Mouhamet Diouf (+1 pp)
 
 ## Captain choices (top 3 per matchday)
 - MD1: Sasha Vezenkov (211), Jonas Valanciunas (35), Mathias Lessort (26)
@@ -61,7 +61,7 @@
 - MD11: IN Joan Penarroya (135), Nikola Tanaskovic (48), Carlik Jones (43), Collin Malcolm (38) · OUT Saras Jasikevicius (165), Mouhamed Faye (48), Kostas Papanikolaou (35), Yam Madar (34)
 - MD12: IN Theo Maledon (152), Kenan Kamenjas (110), Saras Jasikevicius (103), Tomas Masiulis (79) · OUT Joan Penarroya (160), Aliou Diarra (53), TJ Shorts (50), Nikola Tanaskovic (41)
 - MD13: IN Pablo Laso (77), Kenan Kamenjas (47), TJ Shorts (43), Anton Gavel (39) · OUT Saras Jasikevicius (91), Andres Feliz (78), Tomas Masiulis (70), Alberto Abalde (50)
-- MD14: IN Moses Wright (101), Ibon Navarro (84), Nadir Hifi (73), Giampaolo Ricci (52) · OUT Pablo Laso (60), Carlik Jones (55), Aliou Diarra (55), Elijah Bryant (52)
+- MD14: IN Moses Wright (101), Ibon Navarro (84), Nadir Hifi (73), Giampaolo Ricci (52) · OUT Pablo Laso (60), Aliou Diarra (55), Carlik Jones (55), Elijah Bryant (52)
 - MD15: IN Georgios Bartzokas (101), Andres Feliz (85), Evan Fournier (51), Azuolas Tubelis (32) · OUT Theo Maledon (121), Ibon Navarro (77), Tyson Carter (27), Alberto Abalde (19)
 - MD16: IN Luca Banchi (41), Carlik Jones (38), Moses Wright (29), Aliou Diarra (26) · OUT Georgios Bartzokas (81), Kenan Kamenjas (69), Aliou Diarra (21), Duane Washington (19)
 
@@ -81,7 +81,7 @@
 - MD4: Georgios Bartzokas (90), Pedro Martinez (84), Maxime Lefevre (53)
 - MD5: Dimitris Itoudis (120), Xavi Pascual (57), Pedro Martinez (51)
 - MD6: Pedro Martinez (217), Ibon Navarro (45), Alex Mumbru (34)
-- MD7: Tomas Masiulis (216), Zeljko Obradovic (89), Dimitris Itoudis (10)
+- MD7: Tomas Masiulis (216), Zeljko Obradovic (89), Pedro Martinez (10)
 - MD8: Xavi Pascual (131), Ibon Navarro (66), Zeljko Obradovic (54)
 - MD9: Ibon Navarro (196), Georgios Bartzokas (26), Tomas Masiulis (24)
 - MD10: Saras Jasikevicius (193), Joan Penarroya (49), Tony Parker (3)
