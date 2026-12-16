@@ -2,41 +2,41 @@
 
 No drift flags.
 
-learn: train R4-R14, hold-out R15, R16
-- new core: hold-out MAE R15 5.87, R16 6.04 vs current 5.87, 6.04 (gain +0.00)
+learn: train R4-R15, hold-out R16, R17
+- new core: hold-out MAE R16 6.04, R17 6.02 vs current 6.04, 6.02 (gain +0.00)
 → kept current core
-- kept bias layer (9 segment(s)): hold-out mean |bias| 0.28 → 0.29, RMSE -0.028
-- kept tier layer (3 segment(s)): hold-out segment |bias| R15 1.08 → 1.09, R16 1.15 → 1.14, RMSE +0.005
-- sd scale kept at 1.072 (hold-out 80% band 84%; candidate ×1.072 → 84%)
+- kept bias layer (9 segment(s)): hold-out mean |bias| 0.41 → 0.36, RMSE -0.018
+→ ADOPTED tier layer (3 segment(s)): hold-out segment |bias| R16 1.15 → 1.02, R17 1.51 → 1.31, RMSE -0.023
+- sd scale kept at 1.072 (hold-out 80% band 84%; candidate ×1.063 → 84%)
 
 ## Calibration (walk-forward)
-- 80% band holds 81% of outcomes (above p90 12%, below p10 8%; n=2962) → sd scale that would make it 80%: ×0.992
+- 80% band holds 81% of outcomes (above p90 12%, below p10 7%; n=3125) → sd scale that would make it 80%: ×0.986
 ## Error attribution
-- minutes MAE 4.95 min · share of absolute error from minutes 34%, from rate 66%
-- surprise DNPs (projected ≥10 min, played 0): 34 costing 200.2 projected PIR
+- minutes MAE 4.94 min · share of absolute error from minutes 33%, from rate 67%
+- surprise DNPs (projected ≥10 min, played 0): 36 costing 202.5 projected PIR
 ## Bias by segment (projected − actual PIR per game; ratio = actual/projected)
-- Guard|20-30: n=433, err +0.10, ratio 0.991
-- Guard|15-20: n=426, err +0.18, ratio 0.98
-- Forward|15-20: n=348, err -0.03, ratio 1.003
-- Forward|20-30: n=294, err +0.74, ratio 0.933
-- Forward|10-15: n=264, err -0.03, ratio 1.005
-- Guard|10-15: n=255, err +0.69, ratio 0.861
-- Center|15-20: n=228, err -0.64, ratio 1.062
-- Forward|<10: n=177, err -0.56, ratio 1.192
-- Center|10-15: n=175, err -0.78, ratio 1.12
-- Guard|<10: n=169, err -0.21, ratio 1.063
-- Center|<10: n=120, err -1.26, ratio 1.391
-- Center|20-30: n=72, err -0.48, ratio 1.035
+- Guard|20-30: n=462, err -0.06, ratio 1.006
+- Guard|15-20: n=442, err -0.18, ratio 1.021
+- Forward|15-20: n=367, err -0.16, ratio 1.02
+- Forward|20-30: n=308, err +0.45, ratio 0.959
+- Forward|10-15: n=276, err -0.10, ratio 1.017
+- Guard|10-15: n=268, err +0.52, ratio 0.892
+- Center|15-20: n=243, err -0.90, ratio 1.089
+- Forward|<10: n=189, err -0.44, ratio 1.155
+- Center|10-15: n=186, err -0.88, ratio 1.138
+- Guard|<10: n=182, err -0.26, ratio 1.079
+- Center|<10: n=124, err -1.31, ratio 1.421
+- Center|20-30: n=77, err -0.67, ratio 1.049
 ## Bias by position x season-start price tier (after all corrections)
-- Guard|9-13: n=492, err -0.20, ratio 1.021
-- Guard|6-9: n=478, err +0.78, ratio 0.893
-- Forward|6-9: n=400, err +0.38, ratio 0.951
-- Forward|9-13: n=353, err -0.21, ratio 1.024
-- Center|9-13: n=230, err -0.31, ratio 1.042
-- Center|6-9: n=222, err -0.74, ratio 1.101
-- Forward|<=6: n=218, err +0.18, ratio 0.953
-- Guard|<=6: n=176, err +0.16, ratio 0.958
-- Guard|13+: n=131, err -0.50, ratio 1.036
-- Center|13+: n=101, err -1.41, ratio 1.107
-- Forward|13+: n=100, err -0.22, ratio 1.017
-- Center|<=6: n=32, err -1.51, ratio 1.431
+- Guard|9-13: n=518, err -0.48, ratio 1.052
+- Guard|6-9: n=500, err +0.57, ratio 0.92
+- Forward|6-9: n=419, err +0.17, ratio 0.977
+- Forward|9-13: n=372, err -0.37, ratio 1.044
+- Center|9-13: n=242, err -0.49, ratio 1.067
+- Center|6-9: n=237, err -0.87, ratio 1.121
+- Forward|<=6: n=232, err +0.24, ratio 0.935
+- Guard|<=6: n=191, err +0.03, ratio 0.992
+- Guard|13+: n=139, err -0.57, ratio 1.041
+- Center|13+: n=107, err -1.62, ratio 1.124
+- Forward|13+: n=104, err -0.29, ratio 1.023
+- Center|<=6: n=33, err -1.53, ratio 1.44

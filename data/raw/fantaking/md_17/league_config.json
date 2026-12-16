@@ -1,7 +1,7 @@
 {
- "status_id": 1,
+ "status_id": 3,
  "standings_calculations": {
-  "updated_at": "2026-12-12T00:14:26.000000Z",
+  "updated_at": "2026-12-16T00:19:22.000000Z",
   "is_outdated": false
  },
  "maintenance": false,
@@ -17,9 +17,9 @@
   "num_rounds": 2
  },
  "current_round": {
-  "id": 2560,
-  "number": 1,
-  "started_at": "2026-12-15T16:59:00.000000Z"
+  "id": 2561,
+  "number": 2,
+  "started_at": "2026-12-16T16:59:00.000000Z"
  },
  "previous_matchday": {
   "id": 1543,

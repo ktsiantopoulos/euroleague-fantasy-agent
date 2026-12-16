@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-15T13:47:20Z",
+ "generated_utc": "2026-12-16T12:25:49Z",
  "drift": false,
  "reasons": [],
  "per_round": [
@@ -11,92 +11,98 @@
   },
   {
    "round": 5,
-   "mae_model": 5.97,
+   "mae_model": 5.96,
    "mae_best_baseline": 6.47,
    "model_wins": true
   },
   {
    "round": 6,
-   "mae_model": 6.14,
+   "mae_model": 6.11,
    "mae_best_baseline": 6.4,
    "model_wins": true
   },
   {
    "round": 7,
-   "mae_model": 6.45,
+   "mae_model": 6.42,
    "mae_best_baseline": 6.65,
    "model_wins": true
   },
   {
    "round": 8,
-   "mae_model": 6.08,
+   "mae_model": 6.09,
    "mae_best_baseline": 6.2,
    "model_wins": true
   },
   {
    "round": 9,
-   "mae_model": 6.02,
+   "mae_model": 5.99,
    "mae_best_baseline": 6.12,
    "model_wins": true
   },
   {
    "round": 10,
-   "mae_model": 6.89,
+   "mae_model": 6.85,
    "mae_best_baseline": 6.89,
-   "model_wins": false
+   "model_wins": true
   },
   {
    "round": 11,
-   "mae_model": 6.21,
+   "mae_model": 6.19,
    "mae_best_baseline": 6.23,
    "model_wins": true
   },
   {
    "round": 12,
-   "mae_model": 5.74,
+   "mae_model": 5.7,
    "mae_best_baseline": 5.66,
    "model_wins": false
   },
   {
    "round": 13,
-   "mae_model": 6.65,
+   "mae_model": 6.6,
    "mae_best_baseline": 6.59,
    "model_wins": false
   },
   {
    "round": 14,
-   "mae_model": 6.22,
+   "mae_model": 6.18,
    "mae_best_baseline": 6.63,
    "model_wins": true
   },
   {
    "round": 15,
-   "mae_model": 5.87,
+   "mae_model": 5.84,
    "mae_best_baseline": 5.98,
    "model_wins": true
   },
   {
    "round": 16,
-   "mae_model": 6.04,
+   "mae_model": 6.05,
    "mae_best_baseline": 6.07,
    "model_wins": true
+  },
+  {
+   "round": 17,
+   "mae_model": 5.97,
+   "mae_best_baseline": 5.76,
+   "model_wins": false
   }
  ],
  "calibration": {
-  "n": 2962,
-  "above_p90": 0.116,
-  "below_p10": 0.078,
-  "inside_80": 0.806,
-  "z_sd": 1.042,
-  "sd_scale": 0.992
+  "n": 3125,
+  "above_p90": 0.121,
+  "below_p10": 0.07,
+  "inside_80": 0.809,
+  "z_sd": 1.037,
+  "sd_scale": 0.986
  },
  "attribution": {
-  "n": 2949,
-  "minutes_mae": 4.95,
-  "minutes_share": 0.338,
-  "rate_share": 0.662,
-  "dnp_misses": 34,
-  "dnp_cost": 200.2
+  "n": 3111,
+  "minutes_mae": 4.94,
+  "minutes_share": 0.333,
+  "rate_share": 0.667,
+  "dnp_misses": 36,
+  "dnp_cost": 202.5
  },
  "params": {
   "w_minutes": [
@@ -129,9 +135,9 @@
    "Guard|<10": 1.6
   },
   "tier_bias": {
-   "cheap": 0.764,
-   "mid": 1.02,
-   "premium": 1.065
+   "cheap": 0.762,
+   "mid": 0.985,
+   "premium": 1.061
   }
  },
  "challenger": null

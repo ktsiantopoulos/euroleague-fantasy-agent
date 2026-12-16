@@ -29,10 +29,10 @@
   "Guard|<10": 1.6
  },
  "tier_bias": {
-  "cheap": 0.764,
-  "mid": 1.02,
-  "premium": 1.065
+  "cheap": 0.762,
+  "mid": 0.985,
+  "premium": 1.061
  },
  "flags": {},
- "note": "2026-12-12: sd scale 1.096 \u2192 1.072 (hold-out 80% band 85% \u2192 84%)"
+ "note": "2026-12-16: ADOPTED tier layer (3 segment(s)): hold-out segment |bias| R16 1.15 \u2192 1.02, R17 1.51 \u2192 1.31, RMSE -0.023"
 }

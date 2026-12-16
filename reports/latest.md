@@ -1,12 +1,12 @@
-## run reason: manual  (deadline 2026-12-15T16:59:00+00:00, 3.29 h away)
+## run reason: pre-deadline (4.7h)  (deadline 2026-12-16T16:59:00+00:00, 4.66 h away)
 ## pull-official
-E2026: 160 games played, 0 box scores fetched now
+E2026: 167 games played, 7 box scores fetched now
 
 ## pull-platform
 pulled -> 
 /home/runner/work/euroleague-fantasy-agent/euroleague-fantasy-agent/data/raw/fan
 taking/md_17
-team: UnderTakers86  credits: 117  trades used: 3/4
+team: UnderTakers86  credits: 117  trades used: 4/4
 
 ## pull-external
   fantasyedge: 365 players, 15 columns kept
@@ -15,13 +15,13 @@ price base: fantasyedge 240, top100_md1 122, first_seen 12
 ## build
         games  rows  mismatches
 season                         
-E2026     160  3829           0
+E2026     167  3997           0
 teams mapped: 20; needs attention: 0
 method
-surname+team    317
-UNMATCHED        28
+surname+team    318
+UNMATCHED        27
 coach            20
-team context: 20 clubs · usage: 309 players · FDR: 20 clubs x next 5
+team context: 20 clubs · usage: 310 players · FDR: 20 clubs x next 5
 price base: fantasyedge 240, top100_md1 122, first_seen 12
 matchdays: 38 (one per round) · current MD 17 = R17, nights T1=2026-12-15, 
 T2=2026-12-16
@@ -29,8 +29,8 @@ T2=2026-12-16
 ## reconcile
 player-games compared: 5742
 exact matches: 3719 (64.8%)
-  no_boxscore_row: 1132
-  no_player: 836
+  no_boxscore_row: 1148
+  no_player: 820
   MISMATCH: 55
 
 first mismatches:
@@ -149,43 +149,28 @@ minus no-trade squad, both on actual points
 | current defaults | 12 | 4 | +13.8 | -8.8 |
 
 ## learn
-learn: train R4-R14, hold-out R15, R16
-- new core: hold-out MAE R15 5.87, R16 6.04 vs current 5.87, 6.04 (gain +0.00)
+learn: train R4-R15, hold-out R16, R17
+- new core: hold-out MAE R16 6.04, R17 6.02 vs current 6.04, 6.02 (gain +0.00)
 → kept current core
-- kept bias layer (9 segment(s)): hold-out mean |bias| 0.28 → 0.29, RMSE -0.028
-- kept tier layer (3 segment(s)): hold-out segment |bias| R15 1.08 → 1.09, R16 
-1.15 → 1.14, RMSE +0.005
-- sd scale kept at 1.072 (hold-out 80% band 84%; candidate ×1.072 → 84%)
+- kept bias layer (9 segment(s)): hold-out mean |bias| 0.41 → 0.36, RMSE -0.018
+→ ADOPTED tier layer (3 segment(s)): hold-out segment |bias| R16 1.15 → 1.02, 
+R17 1.51 → 1.31, RMSE -0.023
+- sd scale kept at 1.072 (hold-out 80% band 84%; candidate ×1.063 → 84%)
 health: no drift flags
-
-## top-100
-top-100: 0 roster previews fetched now
-# Top-332 managers — matchdays 1–16
-
-## Ownership in the top 332, matchday 16
-
-| player | pos | club | price | top own% | global% | captain # |
-|---|---|---|---|---|---|---|
-| Moses Wright | C | MIL | 15.5 | 28 | 24 | 70 |
-| Sasha Vezenkov | F | OLY | 19.9 | 25 | 34 | 0 |
-| Carlik Jones | G | PAR | 15.9 | 22 | 34 | 20 |
-| Andres Feliz | G | RMB | 10.0 | 21 | 20 | 0 |
-| Nadir Hifi | G | PBB | 16.8 | 20 | 19 | 6 |
-| Aliou Diarra | C | VIR | 12.9 | 16 | 36 | 3 |
 
 ## backtest
              subset    n  mae_model  corr_model  mae_base_mean  corr_base_mean  
 mae_base_last3  corr_base_last3
-all dressed players 3048       5.50       0.459           5.64           0.434  
-5.95            0.390
-projected >= 15 min 1802       6.18       0.340           6.35           0.325  
-6.79            0.263
-   >= 3 prior games 2882       5.53       0.460           5.64           0.438  
-5.97            0.390
+all dressed players 3215       5.47       0.464           5.62           0.441  
+5.94            0.395
+projected >= 15 min 1900       6.15       0.345           6.32           0.329  
+6.79            0.264
+   >= 3 prior games 3047       5.49       0.465           5.62           0.444  
+5.96            0.394
 
 ## recommend
 - Trade discipline: each incoming player must clear 2.0 pts + 0.00×sd; no 
 trade-ins with < 3 season games (unless ≥ 2 games and ≥ 20 projected minutes) or
-< 70% to play (objective discount on this squad: 6.0; not deducted from the 
+< 70% to play (objective discount on this squad: 8.0; not deducted from the 
 expected points).
 - Optimiser status: Optimal / Optimal.

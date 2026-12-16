@@ -233,7 +233,7 @@ platform_id,first_name,last_name,official_team,person_code,method
 3797,Moustapha,Fall,PAN,008811,surname+team
 3916,Gabriele,Procida,MAD,008384,surname+team
 3975,Sebastian,Herrera,PRS,012611,surname+team
-4006,Tomas,Masiulis,ZAL,,coach
+4006,Mantas,Sernius,ZAL,,coach
 7215,Dylan,Osetkowski,PAM,010581,surname+team
 3845,Joffrey,Lauvergne,PAR,004194,surname+team
 3991,Alberto,Abalde,MAD,003733,surname+team
@@ -343,7 +343,7 @@ platform_id,first_name,last_name,official_team,person_code,method
 8677,Pedro,Souza,BAS,014103,surname+team
 8681,Aleksej,Nedeljkovic,RED,,UNMATCHED
 8769,Uros,Danilovic,PAR,,UNMATCHED
-8770,Ruzgar,Fenemen,IST,,UNMATCHED
+8770,Ruzgar,Fenemen,IST,013422,surname+team
 8830,Francesco,Ferrari,VIR,014219,surname+team
 9006,Caspar,Vossenberg,MUN,,UNMATCHED
 9061,Matteo,Baiocchi,VIR,013028,surname+team

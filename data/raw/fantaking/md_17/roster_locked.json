@@ -1,29 +1,35 @@
 {
  "formation_id": 28,
  "latest_snapshot": {
-  "formation_id": 28,
+  "formation_id": 31,
   "players": [
    {
     "id": 3791,
-    "court_position": 5,
-    "is_captain": false,
+    "court_position": 3,
+    "is_captain": true,
     "active": true
    },
    {
-    "id": 3834,
+    "id": 3843,
+    "court_position": 7,
+    "is_captain": false,
+    "active": false
+   },
+   {
+    "id": 3850,
     "court_position": 4,
     "is_captain": false,
     "active": true
    },
    {
-    "id": 3843,
-    "court_position": 1,
-    "is_captain": true,
+    "id": 3851,
+    "court_position": 5,
+    "is_captain": false,
     "active": true
    },
    {
-    "id": 3851,
-    "court_position": 7,
+    "id": 3916,
+    "court_position": 9,
     "is_captain": false,
     "active": true
    },
@@ -34,38 +40,32 @@
     "active": true
    },
    {
-    "id": 3957,
-    "court_position": 9,
-    "is_captain": false,
-    "active": true
-   },
-   {
     "id": 3964,
     "court_position": 11,
     "is_captain": false,
     "active": true
    },
    {
-    "id": 3971,
+    "id": 3973,
     "court_position": 10,
     "is_captain": false,
-    "active": true
+    "active": false
    },
    {
     "id": 7221,
-    "court_position": 6,
-    "is_captain": false,
-    "active": true
-   },
-   {
-    "id": 7424,
     "court_position": 2,
     "is_captain": false,
     "active": true
    },
    {
-    "id": 11558,
-    "court_position": 3,
+    "id": 7424,
+    "court_position": 1,
+    "is_captain": false,
+    "active": true
+   },
+   {
+    "id": 8993,
+    "court_position": 6,
     "is_captain": false,
     "active": true
    }
@@ -77,11 +77,11 @@
    "active": true
   },
   {
-   "id": 3834,
+   "id": 3843,
    "active": true
   },
   {
-   "id": 3843,
+   "id": 3850,
    "active": true
   },
   {
@@ -89,11 +89,11 @@
    "active": true
   },
   {
-   "id": 3918,
+   "id": 3916,
    "active": true
   },
   {
-   "id": 3957,
+   "id": 3918,
    "active": true
   },
   {
@@ -101,7 +101,7 @@
    "active": true
   },
   {
-   "id": 3971,
+   "id": 3973,
    "active": true
   },
   {
@@ -113,7 +113,7 @@
    "active": true
   },
   {
-   "id": 11558,
+   "id": 8993,
    "active": true
   }
  ],
@@ -149,7 +149,7 @@
    "is_captain": true,
    "captain_multiplier": 2,
    "captain_config": null,
-   "match_played": false,
+   "match_played": true,
    "round": {
     "id": 2558,
     "number": 1
@@ -192,7 +192,7 @@
    "is_captain": false,
    "captain_multiplier": 2,
    "captain_config": null,
-   "match_played": false,
+   "match_played": true,
    "round": {
     "id": 2559,
     "number": 2
@@ -226,8 +226,8 @@
    "quotation": 6.2,
    "is_on_fire": false,
    "pts": 13,
-   "is_injured": false,
-   "probability_of_playing": 1,
+   "is_injured": true,
+   "probability_of_playing": 0,
    "jersey": "15",
    "face_path": null,
    "active": true,
@@ -235,13 +235,13 @@
    "is_captain": false,
    "captain_multiplier": 2,
    "captain_config": null,
-   "match_played": false,
+   "match_played": true,
    "round": {
     "id": 2559,
     "number": 2
    },
    "is_on_trade": false,
-   "started_from_bench": true,
+   "started_from_bench": false,
    "label": "opponent",
    "match_live": false,
    "has_scored": null,
@@ -278,7 +278,7 @@
    "is_captain": false,
    "captain_multiplier": 2,
    "captain_config": null,
-   "match_played": false,
+   "match_played": true,
    "round": {
     "id": 2558,
     "number": 1
@@ -321,7 +321,7 @@
    "is_captain": false,
    "captain_multiplier": 2,
    "captain_config": null,
-   "match_played": false,
+   "match_played": true,
    "round": {
     "id": 2559,
     "number": 2
@@ -364,7 +364,7 @@
    "is_captain": false,
    "captain_multiplier": 2,
    "captain_config": null,
-   "match_played": false,
+   "match_played": true,
    "round": {
     "id": 2558,
     "number": 1
@@ -407,7 +407,7 @@
    "is_captain": false,
    "captain_multiplier": 2,
    "captain_config": null,
-   "match_played": false,
+   "match_played": true,
    "round": {
     "id": 2558,
     "number": 1
@@ -450,13 +450,13 @@
    "is_captain": false,
    "captain_multiplier": 2,
    "captain_config": null,
-   "match_played": false,
+   "match_played": true,
    "round": {
     "id": 2558,
     "number": 1
    },
    "is_on_trade": false,
-   "started_from_bench": true,
+   "started_from_bench": false,
    "label": "opponent",
    "match_live": false,
    "has_scored": null,
@@ -493,7 +493,7 @@
    "is_captain": false,
    "captain_multiplier": 2,
    "captain_config": null,
-   "match_played": false,
+   "match_played": true,
    "round": {
     "id": 2558,
     "number": 1
@@ -536,7 +536,7 @@
    "is_captain": false,
    "captain_multiplier": 2,
    "captain_config": null,
-   "match_played": false,
+   "match_played": true,
    "round": {
     "id": 2559,
     "number": 2
@@ -579,7 +579,7 @@
    "is_captain": false,
    "captain_multiplier": 2,
    "captain_config": null,
-   "match_played": false,
+   "match_played": true,
    "round": {
     "id": 2559,
     "number": 2
