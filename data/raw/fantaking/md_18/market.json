@@ -43,7 +43,7 @@
   "face_path": null,
   "avg_pts": 20.94,
   "is_on_fire": false,
-  "popularity": 0.162,
+  "popularity": 0.161,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -113,7 +113,7 @@
   "face_path": null,
   "avg_pts": 20.28,
   "is_on_fire": true,
-  "popularity": 0.265,
+  "popularity": 0.266,
   "position": {
    "id": 30,
    "name": "Center"
@@ -183,7 +183,7 @@
   "face_path": null,
   "avg_pts": 19.92,
   "is_on_fire": false,
-  "popularity": 0.105,
+  "popularity": 0.104,
   "position": {
    "id": 30,
    "name": "Center"
@@ -218,7 +218,7 @@
   "face_path": null,
   "avg_pts": 19.94,
   "is_on_fire": true,
-  "popularity": 0.284,
+  "popularity": 0.272,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -253,7 +253,7 @@
   "face_path": null,
   "avg_pts": 18.92,
   "is_on_fire": false,
-  "popularity": 0.067,
+  "popularity": 0.07,
   "position": {
    "id": 30,
    "name": "Center"
@@ -288,7 +288,7 @@
   "face_path": null,
   "avg_pts": 18.21,
   "is_on_fire": false,
-  "popularity": 0.08,
+  "popularity": 0.081,
   "position": {
    "id": 30,
    "name": "Center"
@@ -323,7 +323,7 @@
   "face_path": null,
   "avg_pts": 23.09,
   "is_on_fire": false,
-  "popularity": 0.264,
+  "popularity": 0.276,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -358,7 +358,7 @@
   "face_path": null,
   "avg_pts": 15.88,
   "is_on_fire": false,
-  "popularity": 0.067,
+  "popularity": 0.069,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -568,7 +568,7 @@
   "face_path": null,
   "avg_pts": 15.84,
   "is_on_fire": false,
-  "popularity": 0.103,
+  "popularity": 0.104,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -603,42 +603,7 @@
   "face_path": null,
   "avg_pts": 16.05,
   "is_on_fire": false,
-  "popularity": 0.102,
-  "position": {
-   "id": 28,
-   "name": "Guard"
-  },
-  "team": {
-   "id": 151,
-   "name": "Panathinaikos AKTOR Athens",
-   "abbreviation": "PAO",
-   "position": "away"
-  },
-  "opponent": {
-   "id": 141,
-   "name": "FC Bayern Munich",
-   "abbreviation": "BAY"
-  },
-  "round": {
-   "id": 2563,
-   "number": 2
-  },
-  "is_injured": false,
-  "probability_of_playing": 1,
-  "fantasy_team": null,
-  "started_from_bench": true,
-  "label": "opponent"
- },
- {
-  "id": 3887,
-  "first_name": "Sylvain",
-  "last_name": "Francisco",
-  "quotation": 13.8,
-  "jersey": "3",
-  "face_path": null,
-  "avg_pts": 14.4,
-  "is_on_fire": true,
-  "popularity": 0.087,
+  "popularity": 0.106,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -665,6 +630,41 @@
   "label": "opponent"
  },
  {
+  "id": 3887,
+  "first_name": "Sylvain",
+  "last_name": "Francisco",
+  "quotation": 13.8,
+  "jersey": "3",
+  "face_path": null,
+  "avg_pts": 14.4,
+  "is_on_fire": true,
+  "popularity": 0.081,
+  "position": {
+   "id": 28,
+   "name": "Guard"
+  },
+  "team": {
+   "id": 151,
+   "name": "Panathinaikos AKTOR Athens",
+   "abbreviation": "PAO",
+   "position": "away"
+  },
+  "opponent": {
+   "id": 141,
+   "name": "FC Bayern Munich",
+   "abbreviation": "BAY"
+  },
+  "round": {
+   "id": 2563,
+   "number": 2
+  },
+  "is_injured": false,
+  "probability_of_playing": 0.5,
+  "fantasy_team": null,
+  "started_from_bench": true,
+  "label": "opponent"
+ },
+ {
   "id": 4252,
   "first_name": "Jean",
   "last_name": "Montero",
@@ -673,7 +673,7 @@
   "face_path": null,
   "avg_pts": 22.23,
   "is_on_fire": false,
-  "popularity": 0.029,
+  "popularity": 0.028,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -778,7 +778,7 @@
   "face_path": null,
   "avg_pts": 14,
   "is_on_fire": false,
-  "popularity": 0.023,
+  "popularity": 0.024,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -813,7 +813,7 @@
   "face_path": null,
   "avg_pts": 14.85,
   "is_on_fire": false,
-  "popularity": 0.08,
+  "popularity": 0.079,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -848,7 +848,7 @@
   "face_path": null,
   "avg_pts": 13.98,
   "is_on_fire": false,
-  "popularity": 0.019,
+  "popularity": 0.02,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -953,7 +953,7 @@
   "face_path": null,
   "avg_pts": 14.58,
   "is_on_fire": false,
-  "popularity": 0.06,
+  "popularity": 0.066,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -988,7 +988,7 @@
   "face_path": null,
   "avg_pts": 13.91,
   "is_on_fire": false,
-  "popularity": 0.072,
+  "popularity": 0.071,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -1023,7 +1023,7 @@
   "face_path": null,
   "avg_pts": 13.94,
   "is_on_fire": false,
-  "popularity": 0.047,
+  "popularity": 0.046,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -1058,7 +1058,7 @@
   "face_path": null,
   "avg_pts": 9.72,
   "is_on_fire": false,
-  "popularity": 0.017,
+  "popularity": 0.018,
   "position": {
    "id": 30,
    "name": "Center"
@@ -1163,7 +1163,7 @@
   "face_path": null,
   "avg_pts": 12.06,
   "is_on_fire": false,
-  "popularity": 0.054,
+  "popularity": 0.045,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -1183,8 +1183,8 @@
    "id": 2563,
    "number": 2
   },
-  "is_injured": false,
-  "probability_of_playing": 1,
+  "is_injured": true,
+  "probability_of_playing": 0,
   "fantasy_team": null,
   "started_from_bench": false,
   "label": "opponent"
@@ -1198,7 +1198,7 @@
   "face_path": null,
   "avg_pts": 12.28,
   "is_on_fire": true,
-  "popularity": 0.09,
+  "popularity": 0.097,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -1288,10 +1288,10 @@
    "id": 2562,
    "number": 1
   },
-  "is_injured": false,
-  "probability_of_playing": 0.5,
+  "is_injured": true,
+  "probability_of_playing": 0,
   "fantasy_team": null,
-  "started_from_bench": true,
+  "started_from_bench": false,
   "label": "opponent"
  },
  {
@@ -1478,7 +1478,7 @@
   "face_path": null,
   "avg_pts": 14.66,
   "is_on_fire": true,
-  "popularity": 0.248,
+  "popularity": 0.249,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -1513,7 +1513,7 @@
   "face_path": null,
   "avg_pts": 13.9,
   "is_on_fire": false,
-  "popularity": 0.043,
+  "popularity": 0.042,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -1548,7 +1548,7 @@
   "face_path": null,
   "avg_pts": 10.29,
   "is_on_fire": false,
-  "popularity": 0.032,
+  "popularity": 0.034,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -1723,7 +1723,7 @@
   "face_path": null,
   "avg_pts": 13.74,
   "is_on_fire": false,
-  "popularity": 0.022,
+  "popularity": 0.021,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -1933,7 +1933,7 @@
   "face_path": null,
   "avg_pts": 14.36,
   "is_on_fire": false,
-  "popularity": 0.042,
+  "popularity": 0.041,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -1968,7 +1968,7 @@
   "face_path": null,
   "avg_pts": 12.7,
   "is_on_fire": false,
-  "popularity": 0.032,
+  "popularity": 0.031,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -2003,7 +2003,7 @@
   "face_path": null,
   "avg_pts": 8.04,
   "is_on_fire": false,
-  "popularity": 0.028,
+  "popularity": 0.029,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -2038,7 +2038,7 @@
   "face_path": null,
   "avg_pts": 11.51,
   "is_on_fire": false,
-  "popularity": 0.034,
+  "popularity": 0.033,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -2073,7 +2073,7 @@
   "face_path": null,
   "avg_pts": 13.77,
   "is_on_fire": false,
-  "popularity": 0.058,
+  "popularity": 0.055,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -2423,7 +2423,7 @@
   "face_path": null,
   "avg_pts": 13.2,
   "is_on_fire": false,
-  "popularity": 0.061,
+  "popularity": 0.06,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -2633,7 +2633,7 @@
   "face_path": null,
   "avg_pts": 10.36,
   "is_on_fire": false,
-  "popularity": 0.006,
+  "popularity": 0.007,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -2668,7 +2668,7 @@
   "face_path": null,
   "avg_pts": 22.55,
   "is_on_fire": true,
-  "popularity": 0.086,
+  "popularity": 0.078,
   "position": {
    "id": 30,
    "name": "Center"
@@ -2808,7 +2808,7 @@
   "face_path": null,
   "avg_pts": 9.21,
   "is_on_fire": true,
-  "popularity": 0.056,
+  "popularity": 0.061,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -2843,7 +2843,7 @@
   "face_path": null,
   "avg_pts": 10.76,
   "is_on_fire": false,
-  "popularity": 0.011,
+  "popularity": 0.01,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -2983,7 +2983,7 @@
   "face_path": null,
   "avg_pts": 13.74,
   "is_on_fire": false,
-  "popularity": 0.161,
+  "popularity": 0.156,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -3053,7 +3053,7 @@
   "face_path": null,
   "avg_pts": 6.42,
   "is_on_fire": false,
-  "popularity": 0.039,
+  "popularity": 0.035,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -3073,10 +3073,10 @@
    "id": 2562,
    "number": 1
   },
-  "is_injured": false,
-  "probability_of_playing": 1,
+  "is_injured": true,
+  "probability_of_playing": 0,
   "fantasy_team": null,
-  "started_from_bench": true,
+  "started_from_bench": false,
   "label": "opponent"
  },
  {
@@ -3193,7 +3193,7 @@
   "face_path": null,
   "avg_pts": 12.78,
   "is_on_fire": false,
-  "popularity": 0.034,
+  "popularity": 0.033,
   "position": {
    "id": 30,
    "name": "Center"
@@ -3228,7 +3228,7 @@
   "face_path": null,
   "avg_pts": 10.38,
   "is_on_fire": false,
-  "popularity": 0.009,
+  "popularity": 0.01,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -3298,7 +3298,7 @@
   "face_path": null,
   "avg_pts": 7.57,
   "is_on_fire": false,
-  "popularity": 0.053,
+  "popularity": 0.051,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -3321,7 +3321,7 @@
   "is_injured": false,
   "probability_of_playing": 1,
   "fantasy_team": null,
-  "started_from_bench": true,
+  "started_from_bench": false,
   "label": "opponent"
  },
  {
@@ -3403,7 +3403,7 @@
   "face_path": null,
   "avg_pts": 11.62,
   "is_on_fire": false,
-  "popularity": 0.098,
+  "popularity": 0.099,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -3438,7 +3438,7 @@
   "face_path": null,
   "avg_pts": 11.39,
   "is_on_fire": false,
-  "popularity": 0.015,
+  "popularity": 0.016,
   "position": {
    "id": 30,
    "name": "Center"
@@ -3648,7 +3648,7 @@
   "face_path": null,
   "avg_pts": 8.94,
   "is_on_fire": false,
-  "popularity": 0.031,
+  "popularity": 0.029,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -3753,7 +3753,7 @@
   "face_path": null,
   "avg_pts": 10.66,
   "is_on_fire": false,
-  "popularity": 0.078,
+  "popularity": 0.077,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -3788,7 +3788,7 @@
   "face_path": null,
   "avg_pts": 8.75,
   "is_on_fire": false,
-  "popularity": 0.008,
+  "popularity": 0.007,
   "position": {
    "id": 30,
    "name": "Center"
@@ -4138,7 +4138,7 @@
   "face_path": null,
   "avg_pts": 10.55,
   "is_on_fire": false,
-  "popularity": 0.06,
+  "popularity": 0.057,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -4278,7 +4278,7 @@
   "face_path": null,
   "avg_pts": 7.06,
   "is_on_fire": null,
-  "popularity": 0.057,
+  "popularity": 0.047,
   "position": {
    "id": 31,
    "name": "Head Coach"
@@ -4313,7 +4313,7 @@
   "face_path": null,
   "avg_pts": 9.34,
   "is_on_fire": false,
-  "popularity": 0.02,
+  "popularity": 0.018,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -4418,7 +4418,7 @@
   "face_path": null,
   "avg_pts": 7.94,
   "is_on_fire": null,
-  "popularity": 0.102,
+  "popularity": 0.112,
   "position": {
    "id": 31,
    "name": "Head Coach"
@@ -4453,7 +4453,7 @@
   "face_path": null,
   "avg_pts": 10.03,
   "is_on_fire": false,
-  "popularity": 0.082,
+  "popularity": 0.083,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -4628,7 +4628,7 @@
   "face_path": null,
   "avg_pts": 7.59,
   "is_on_fire": false,
-  "popularity": 0.016,
+  "popularity": 0.015,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -4663,7 +4663,7 @@
   "face_path": null,
   "avg_pts": 10.65,
   "is_on_fire": false,
-  "popularity": 0.063,
+  "popularity": 0.064,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -4768,7 +4768,7 @@
   "face_path": null,
   "avg_pts": 8.24,
   "is_on_fire": false,
-  "popularity": 0.009,
+  "popularity": 0.008,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -5398,7 +5398,7 @@
   "face_path": null,
   "avg_pts": 8.07,
   "is_on_fire": false,
-  "popularity": 0.005,
+  "popularity": 0.004,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -5433,7 +5433,7 @@
   "face_path": null,
   "avg_pts": 6.76,
   "is_on_fire": null,
-  "popularity": 0.048,
+  "popularity": 0.054,
   "position": {
    "id": 31,
    "name": "Head Coach"
@@ -5783,7 +5783,7 @@
   "face_path": null,
   "avg_pts": 3.8,
   "is_on_fire": false,
-  "popularity": 0.008,
+  "popularity": 0.009,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -5853,7 +5853,7 @@
   "face_path": null,
   "avg_pts": 8.85,
   "is_on_fire": false,
-  "popularity": 0.019,
+  "popularity": 0.018,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -6273,7 +6273,7 @@
   "face_path": null,
   "avg_pts": 15.58,
   "is_on_fire": false,
-  "popularity": 0.145,
+  "popularity": 0.15,
   "position": {
    "id": 30,
    "name": "Center"
@@ -6518,7 +6518,7 @@
   "face_path": null,
   "avg_pts": 7.08,
   "is_on_fire": false,
-  "popularity": 0.011,
+  "popularity": 0.01,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -6658,7 +6658,7 @@
   "face_path": null,
   "avg_pts": 7.64,
   "is_on_fire": false,
-  "popularity": 0.029,
+  "popularity": 0.03,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -6798,7 +6798,7 @@
   "face_path": null,
   "avg_pts": 6.76,
   "is_on_fire": false,
-  "popularity": 0.053,
+  "popularity": 0.052,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -6868,7 +6868,7 @@
   "face_path": null,
   "avg_pts": 7.4,
   "is_on_fire": false,
-  "popularity": 0.016,
+  "popularity": 0.017,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -7008,7 +7008,7 @@
   "face_path": null,
   "avg_pts": 5.29,
   "is_on_fire": null,
-  "popularity": 0.136,
+  "popularity": 0.154,
   "position": {
    "id": 31,
    "name": "Head Coach"
@@ -7323,7 +7323,7 @@
   "face_path": null,
   "avg_pts": 6.18,
   "is_on_fire": null,
-  "popularity": 0.068,
+  "popularity": 0.067,
   "position": {
    "id": 31,
    "name": "Head Coach"
@@ -7393,7 +7393,7 @@
   "face_path": null,
   "avg_pts": 3.53,
   "is_on_fire": null,
-  "popularity": 0.055,
+  "popularity": 0.053,
   "position": {
    "id": 31,
    "name": "Head Coach"
@@ -7428,7 +7428,7 @@
   "face_path": null,
   "avg_pts": 6.11,
   "is_on_fire": false,
-  "popularity": 0.022,
+  "popularity": 0.023,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -7463,7 +7463,7 @@
   "face_path": null,
   "avg_pts": 2.35,
   "is_on_fire": null,
-  "popularity": 0.019,
+  "popularity": 0.02,
   "position": {
    "id": 31,
    "name": "Head Coach"
@@ -7743,7 +7743,7 @@
   "face_path": null,
   "avg_pts": 2.65,
   "is_on_fire": null,
-  "popularity": 0.029,
+  "popularity": 0.03,
   "position": {
    "id": 31,
    "name": "Head Coach"
@@ -7973,10 +7973,10 @@
    "id": 2562,
    "number": 1
   },
-  "is_injured": false,
-  "probability_of_playing": 0.5,
+  "is_injured": true,
+  "probability_of_playing": 0,
   "fantasy_team": null,
-  "started_from_bench": true,
+  "started_from_bench": false,
   "label": "opponent"
  },
  {
@@ -8198,7 +8198,7 @@
   "face_path": null,
   "avg_pts": 8.25,
   "is_on_fire": false,
-  "popularity": 0.152,
+  "popularity": 0.15,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -8233,7 +8233,7 @@
   "face_path": null,
   "avg_pts": 8.94,
   "is_on_fire": false,
-  "popularity": 0.135,
+  "popularity": 0.134,
   "position": {
    "id": 30,
    "name": "Center"
@@ -8513,7 +8513,7 @@
   "face_path": null,
   "avg_pts": 7.62,
   "is_on_fire": false,
-  "popularity": 0.018,
+  "popularity": 0.019,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -8548,7 +8548,7 @@
   "face_path": null,
   "avg_pts": 7.66,
   "is_on_fire": false,
-  "popularity": 0.04,
+  "popularity": 0.039,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -8583,7 +8583,7 @@
   "face_path": null,
   "avg_pts": 6.97,
   "is_on_fire": false,
-  "popularity": 0.034,
+  "popularity": 0.037,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -8688,7 +8688,7 @@
   "face_path": null,
   "avg_pts": 1.47,
   "is_on_fire": null,
-  "popularity": 0.054,
+  "popularity": 0.052,
   "position": {
    "id": 31,
    "name": "Head Coach"
@@ -8828,7 +8828,7 @@
   "face_path": null,
   "avg_pts": -2.06,
   "is_on_fire": null,
-  "popularity": 0.014,
+  "popularity": 0.015,
   "position": {
    "id": 31,
    "name": "Head Coach"
@@ -8898,7 +8898,7 @@
   "face_path": null,
   "avg_pts": 3.42,
   "is_on_fire": false,
-  "popularity": 0.008,
+  "popularity": 0.009,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -8933,7 +8933,7 @@
   "face_path": null,
   "avg_pts": 5.47,
   "is_on_fire": false,
-  "popularity": 0.203,
+  "popularity": 0.204,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -9038,7 +9038,7 @@
   "face_path": null,
   "avg_pts": 3.24,
   "is_on_fire": null,
-  "popularity": 0.107,
+  "popularity": 0.085,
   "position": {
    "id": 31,
    "name": "Head Coach"
@@ -9073,7 +9073,7 @@
   "face_path": null,
   "avg_pts": 3.53,
   "is_on_fire": null,
-  "popularity": 0.047,
+  "popularity": 0.052,
   "position": {
    "id": 31,
    "name": "Head Coach"
@@ -9178,7 +9178,7 @@
   "face_path": null,
   "avg_pts": 9.1,
   "is_on_fire": false,
-  "popularity": 0.054,
+  "popularity": 0.057,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -9283,7 +9283,7 @@
   "face_path": null,
   "avg_pts": 6.46,
   "is_on_fire": false,
-  "popularity": 0.109,
+  "popularity": 0.11,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -9318,7 +9318,7 @@
   "face_path": null,
   "avg_pts": 6.09,
   "is_on_fire": false,
-  "popularity": 0.018,
+  "popularity": 0.017,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -9773,7 +9773,7 @@
   "face_path": null,
   "avg_pts": 7.4,
   "is_on_fire": false,
-  "popularity": 0.126,
+  "popularity": 0.128,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -9843,7 +9843,7 @@
   "face_path": null,
   "avg_pts": 3.57,
   "is_on_fire": false,
-  "popularity": 0.073,
+  "popularity": 0.074,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -9948,7 +9948,7 @@
   "face_path": null,
   "avg_pts": 1.96,
   "is_on_fire": false,
-  "popularity": 0.12,
+  "popularity": 0.121,
   "position": {
    "id": 30,
    "name": "Center"
@@ -10018,7 +10018,7 @@
   "face_path": null,
   "avg_pts": 4.04,
   "is_on_fire": false,
-  "popularity": 0.083,
+  "popularity": 0.085,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -10088,7 +10088,7 @@
   "face_path": null,
   "avg_pts": 2.68,
   "is_on_fire": false,
-  "popularity": 0.023,
+  "popularity": 0.022,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -10123,7 +10123,7 @@
   "face_path": null,
   "avg_pts": 2.86,
   "is_on_fire": false,
-  "popularity": 0.075,
+  "popularity": 0.074,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -10403,7 +10403,7 @@
   "face_path": null,
   "avg_pts": 2.95,
   "is_on_fire": false,
-  "popularity": 0.124,
+  "popularity": 0.123,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -10543,7 +10543,7 @@
   "face_path": null,
   "avg_pts": 1.87,
   "is_on_fire": false,
-  "popularity": 0.157,
+  "popularity": 0.156,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -10578,7 +10578,7 @@
   "face_path": null,
   "avg_pts": 4.99,
   "is_on_fire": false,
-  "popularity": 0.076,
+  "popularity": 0.077,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -10788,7 +10788,7 @@
   "face_path": null,
   "avg_pts": 5.33,
   "is_on_fire": false,
-  "popularity": 0.072,
+  "popularity": 0.071,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -10858,7 +10858,7 @@
   "face_path": null,
   "avg_pts": 3.36,
   "is_on_fire": false,
-  "popularity": 0.01,
+  "popularity": 0.009,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -11138,7 +11138,7 @@
   "face_path": null,
   "avg_pts": -1.47,
   "is_on_fire": null,
-  "popularity": 0.03,
+  "popularity": 0.029,
   "position": {
    "id": 31,
    "name": "Head Coach"
@@ -11473,10 +11473,10 @@
    "id": 2562,
    "number": 1
   },
-  "is_injured": false,
-  "probability_of_playing": 0.5,
+  "is_injured": true,
+  "probability_of_playing": 0,
   "fantasy_team": null,
-  "started_from_bench": true,
+  "started_from_bench": false,
   "label": "opponent"
  },
  {
@@ -11523,7 +11523,7 @@
   "face_path": null,
   "avg_pts": 2.81,
   "is_on_fire": false,
-  "popularity": 0.019,
+  "popularity": 0.02,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -12418,10 +12418,10 @@
    "id": 2562,
    "number": 1
   },
-  "is_injured": false,
-  "probability_of_playing": 0.5,
+  "is_injured": true,
+  "probability_of_playing": 0,
   "fantasy_team": null,
-  "started_from_bench": true,
+  "started_from_bench": false,
   "label": "opponent"
  },
  {
@@ -12433,7 +12433,7 @@
   "face_path": null,
   "avg_pts": 2.26,
   "is_on_fire": false,
-  "popularity": 0.013,
+  "popularity": 0.012,
   "position": {
    "id": 28,
    "name": "Guard"

@@ -1,4 +1,4 @@
-## run reason: manual  (deadline 2026-12-17T17:59:00+00:00, 3.29 h away)
+## run reason: pre-deadline (1.5h)  (deadline 2026-12-17T17:59:00+00:00, 1.49 h away)
 ## pull-official
 E2026: 170 games played, 0 box scores fetched now
 
@@ -161,21 +161,6 @@ learn: train R4-R15, hold-out R16, R17
 1.15 → 1.15, RMSE +0.000
 - sd scale kept at 1.072 (hold-out 80% band 83%; candidate ×1.063 → 83%)
 health: no drift flags
-
-## top-100
-top-100: 0 roster previews fetched now
-# Top-348 managers — matchdays 1–17
-
-## Ownership in the top 348, matchday 17
-
-| player | pos | club | price | top own% | global% | captain # |
-|---|---|---|---|---|---|---|
-| Moses Wright | C | MIL | 16.4 | 28 | 26 | 47 |
-| Theo Maledon | G | RMB | 14.0 | 25 | 26 | 48 |
-| Aliou Diarra | C | VIR | 13.2 | 23 | 37 | 4 |
-| Azuolas Tubelis | F | ZAL | 13.3 | 21 | 28 | 0 |
-| Carlik Jones | G | PAR | 16.5 | 20 | 28 | 0 |
-| Alex Mumbru | H | VIR | 4.7 | 18 | 11 | 0 |
 
 ## backtest
              subset    n  mae_model  corr_model  mae_base_mean  corr_base_mean  
