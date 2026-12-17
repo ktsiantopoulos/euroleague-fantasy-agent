@@ -4,28 +4,28 @@
 
 | player | pos | club | price | top own% | global% | captain # |
 |---|---|---|---|---|---|---|
-| Moses Wright | C | MIL | 16.4 | 28 | 25 | 47 |
-| Theo Maledon | G | RMB | 14.0 | 25 | 20 | 48 |
+| Moses Wright | C | MIL | 16.4 | 28 | 26 | 47 |
+| Theo Maledon | G | RMB | 14.0 | 25 | 23 | 48 |
 | Aliou Diarra | C | VIR | 13.2 | 23 | 36 | 4 |
-| Azuolas Tubelis | F | ZAL | 13.3 | 21 | 27 | 0 |
-| Carlik Jones | G | PAR | 16.5 | 20 | 35 | 0 |
-| Alex Mumbru | H | VIR | 4.7 | 18 | 21 | 0 |
+| Azuolas Tubelis | F | ZAL | 13.3 | 21 | 28 | 0 |
+| Carlik Jones | G | PAR | 16.5 | 20 | 32 | 0 |
+| Alex Mumbru | H | VIR | 4.7 | 18 | 17 | 0 |
 | Nadir Hifi | G | PBB | 16.9 | 16 | 19 | 0 |
 | Evan Fournier | G | OLY | 11.4 | 16 | 24 | 0 |
 | Giampaolo Ricci | F | MIL | 4.2 | 12 | 8 | 0 |
-| Gabriele Procida | F | RMB | 5.9 | 10 | 17 | 0 |
-| Pedro Martinez | H | RMB | 8.8 | 10 | 10 | 0 |
+| Gabriele Procida | F | RMB | 5.9 | 10 | 16 | 0 |
+| Pedro Martinez | H | RMB | 8.8 | 10 | 8 | 0 |
 | Stefan Joksimovic | F | KBA | 5.2 | 9 | 20 | 0 |
-| Andres Feliz | G | RMB | 9.5 | 7 | 18 | 0 |
+| Andres Feliz | G | RMB | 9.5 | 7 | 17 | 0 |
 | Mbaye Ndiaye | F | OLY | 8.5 | 7 | 7 | 0 |
 | Nikos Rogkavopoulos | F | PAO | 4.6 | 6 | 13 | 0 |
 | Elijah Bryant | G | HTA | 17.3 | 5 | 7 | 0 |
 | TJ Shorts | G | VBC | 17.0 | 5 | 17 | 1 |
 | Joel Parra | F | BAR | 7.9 | 5 | 8 | 0 |
 | Dwayne Bacon | F | DUB | 14.7 | 5 | 16 | 0 |
-| Dario Saric | F | EFS | 14.3 | 4 | 5 | 0 |
+| Dario Saric | F | EFS | 14.3 | 4 | 6 | 0 |
 
-**Most over-owned by the elite vs the crowd** (where their edge is): Theo Maledon (+5 pp), Giampaolo Ricci (+4 pp), Moses Wright (+3 pp), Pedro Martinez (+0 pp), Mbaye Ndiaye (+0 pp), Metecan Birsen (+0 pp), Darius Thompson (+0 pp), Leandro Bolmaro (+0 pp)
+**Most over-owned by the elite vs the crowd** (where their edge is): Giampaolo Ricci (+4 pp), Moses Wright (+2 pp), Pedro Martinez (+2 pp), Theo Maledon (+2 pp), Alex Mumbru (+1 pp), Mbaye Ndiaye (+0 pp), Metecan Birsen (+0 pp), Darius Thompson (+0 pp)
 
 ## Captain choices (top 3 per matchday)
 - MD1: Sasha Vezenkov (221), Jonas Valanciunas (36), Mathias Lessort (28)

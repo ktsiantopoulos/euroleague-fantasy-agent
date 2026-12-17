@@ -1,6 +1,6 @@
 {
  "matchday": 18,
- "frozen_utc": "2026-12-17T06:25:38Z",
+ "frozen_utc": "2026-12-17T09:46:09Z",
  "lock_utc": "2026-12-17T17:59:00Z",
  "budget": 120.1,
  "trades_left": 4,
@@ -18,7 +18,7 @@
   "8993"
  ],
  "hold": {
-  "expected": 141.8,
+  "expected": 141.9,
   "captain": "Moses Wright",
   "squad": [
    {
@@ -27,7 +27,7 @@
     "pos": "Center",
     "role": "starter",
     "captain": true,
-    "md_pts": 21.7,
+    "md_pts": 21.69,
     "md_sd": 11.46
    },
    {
@@ -45,7 +45,7 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 17.97,
+    "md_pts": 17.96,
     "md_sd": 10.66
    },
    {
@@ -54,7 +54,7 @@
     "pos": "Center",
     "role": "starter",
     "captain": false,
-    "md_pts": 16.72,
+    "md_pts": 16.71,
     "md_sd": 7.25
    },
    {
@@ -63,7 +63,7 @@
     "pos": "Forward",
     "role": "starter",
     "captain": false,
-    "md_pts": 13.63,
+    "md_pts": 13.65,
     "md_sd": 7.36
    },
    {
@@ -81,7 +81,7 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 12.71,
+    "md_pts": 12.72,
     "md_sd": 8.78
    },
    {
@@ -90,7 +90,7 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 9.85,
+    "md_pts": 9.87,
     "md_sd": 7.47
    },
    {
@@ -117,13 +117,13 @@
     "pos": "Head Coach",
     "role": "coach",
     "captain": false,
-    "md_pts": -3.07,
+    "md_pts": -3.05,
     "md_sd": 12.86
    }
   ]
  },
  "best": {
-  "expected": 161.1,
+  "expected": 159.2,
   "captain": "Moses Wright",
   "squad": [
    {
@@ -132,7 +132,7 @@
     "pos": "Center",
     "role": "starter",
     "captain": true,
-    "md_pts": 21.7,
+    "md_pts": 21.69,
     "md_sd": 11.46
    },
    {
@@ -150,7 +150,7 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 17.97,
+    "md_pts": 17.96,
     "md_sd": 10.66
    },
    {
@@ -159,7 +159,7 @@
     "pos": "Center",
     "role": "starter",
     "captain": false,
-    "md_pts": 16.72,
+    "md_pts": 16.71,
     "md_sd": 7.25
    },
    {
@@ -186,17 +186,17 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 12.71,
+    "md_pts": 12.72,
     "md_sd": 8.78
    },
    {
-    "platform_id": "11502",
-    "name": "Olivier Nkamhoua",
+    "platform_id": "3846",
+    "name": "Tyson Ward",
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 10.75,
-    "md_sd": 5.68
+    "md_pts": 12.34,
+    "md_sd": 6.53
    },
    {
     "platform_id": "3916",
@@ -217,26 +217,26 @@
     "md_sd": 8.67
    },
    {
-    "platform_id": "3897",
-    "name": "Saras Jasikevicius",
+    "platform_id": "3938",
+    "name": "Ibon Navarro",
     "pos": "Head Coach",
     "role": "coach",
     "captain": false,
-    "md_pts": 13.67,
+    "md_pts": 10.98,
     "md_sd": 12.86
    }
   ],
   "trades_out": [
+   "Marius Grigonis",
    "Alex Mumbru",
-   "Azuolas Tubelis",
-   "Marius Grigonis"
+   "Azuolas Tubelis"
   ],
   "trades_in": [
    "Will Clyburn",
-   "Saras Jasikevicius",
-   "Olivier Nkamhoua"
+   "Tyson Ward",
+   "Ibon Navarro"
   ],
-  "price_gain": 0.15
+  "price_gain": -0.01
  },
  "params": {
   "w_minutes": [
@@ -277,7 +277,7 @@
  },
  "variant": {
   "mu_price": 8.0,
-  "expected": 161.1,
+  "expected": 158.2,
   "captain": "Moses Wright",
   "squad": [
    {
@@ -286,8 +286,17 @@
     "pos": "Center",
     "role": "starter",
     "captain": true,
-    "md_pts": 21.7,
+    "md_pts": 21.69,
     "md_sd": 11.46
+   },
+   {
+    "platform_id": "3850",
+    "name": "Theo Maledon",
+    "pos": "Guard",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 20.97,
+    "md_sd": 10.35
    },
    {
     "platform_id": "3791",
@@ -295,7 +304,7 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 17.97,
+    "md_pts": 17.96,
     "md_sd": 10.66
    },
    {
@@ -304,7 +313,7 @@
     "pos": "Center",
     "role": "starter",
     "captain": false,
-    "md_pts": 16.72,
+    "md_pts": 16.71,
     "md_sd": 7.25
    },
    {
@@ -317,22 +326,22 @@
     "md_sd": 7.43
    },
    {
-    "platform_id": "3851",
-    "name": "Andres Feliz",
-    "pos": "Guard",
-    "role": "starter",
-    "captain": false,
-    "md_pts": 12.96,
-    "md_sd": 9.85
-   },
-   {
-    "platform_id": "3850",
-    "name": "Theo Maledon",
-    "pos": "Guard",
+    "platform_id": "3918",
+    "name": "Marius Grigonis",
+    "pos": "Forward",
     "role": "sixth",
     "captain": false,
-    "md_pts": 20.97,
-    "md_sd": 10.35
+    "md_pts": 9.87,
+    "md_sd": 7.47
+   },
+   {
+    "platform_id": "7217",
+    "name": "Tyson Carter",
+    "pos": "Guard",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 13.88,
+    "md_sd": 9.46
    },
    {
     "platform_id": "3973",
@@ -340,7 +349,7 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 12.71,
+    "md_pts": 12.72,
     "md_sd": 8.78
    },
    {
@@ -349,17 +358,8 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 10.75,
+    "md_pts": 10.76,
     "md_sd": 5.68
-   },
-   {
-    "platform_id": "3916",
-    "name": "Gabriele Procida",
-    "pos": "Forward",
-    "role": "bench",
-    "captain": false,
-    "md_pts": 8.11,
-    "md_sd": 8.15
    },
    {
     "platform_id": "8993",
@@ -371,25 +371,27 @@
     "md_sd": 8.67
    },
    {
-    "platform_id": "3897",
-    "name": "Saras Jasikevicius",
+    "platform_id": "3938",
+    "name": "Ibon Navarro",
     "pos": "Head Coach",
     "role": "coach",
     "captain": false,
-    "md_pts": 13.67,
+    "md_pts": 10.98,
     "md_sd": 12.86
    }
   ],
   "trades_out": [
+   "Gabriele Procida",
    "Alex Mumbru",
-   "Azuolas Tubelis",
-   "Marius Grigonis"
+   "Andres Feliz",
+   "Azuolas Tubelis"
   ],
   "trades_in": [
    "Will Clyburn",
-   "Saras Jasikevicius",
-   "Olivier Nkamhoua"
+   "Tyson Carter",
+   "Olivier Nkamhoua",
+   "Ibon Navarro"
   ],
-  "price_gain": 0.15
+  "price_gain": 0.33
  }
 }

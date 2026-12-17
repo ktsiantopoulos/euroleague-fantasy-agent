@@ -1,9 +1,8 @@
-## run reason: manual  (deadline 2026-12-16T16:59:00+00:00, -13.24 h away)
+## run reason: daily  (deadline 2026-12-17T17:59:00+00:00, 8.33 h away)
 ## pull-official
-E2026: 170 games played, 3 box scores fetched now
+E2026: 170 games played, 0 box scores fetched now
 
 ## pull-platform
-  ! platform still reports MD 17 (all games played) - rolled over to MD 18, deadline 2026-12-17 17:59 UTC from the schedule
 pulled -> 
 /home/runner/work/euroleague-fantasy-agent/euroleague-fantasy-agent/data/raw/fan
 taking/md_18
@@ -164,19 +163,19 @@ learn: train R4-R15, hold-out R16, R17
 health: no drift flags
 
 ## top-100
-top-100: 373 roster previews fetched now
+top-100: 0 roster previews fetched now
 # Top-348 managers — matchdays 1–17
 
 ## Ownership in the top 348, matchday 17
 
 | player | pos | club | price | top own% | global% | captain # |
 |---|---|---|---|---|---|---|
-| Moses Wright | C | MIL | 16.4 | 28 | 25 | 47 |
-| Theo Maledon | G | RMB | 14.0 | 25 | 20 | 48 |
+| Moses Wright | C | MIL | 16.4 | 28 | 26 | 47 |
+| Theo Maledon | G | RMB | 14.0 | 25 | 23 | 48 |
 | Aliou Diarra | C | VIR | 13.2 | 23 | 36 | 4 |
-| Azuolas Tubelis | F | ZAL | 13.3 | 21 | 27 | 0 |
-| Carlik Jones | G | PAR | 16.5 | 20 | 35 | 0 |
-| Alex Mumbru | H | VIR | 4.7 | 18 | 21 | 0 |
+| Azuolas Tubelis | F | ZAL | 13.3 | 21 | 28 | 0 |
+| Carlik Jones | G | PAR | 16.5 | 20 | 32 | 0 |
+| Alex Mumbru | H | VIR | 4.7 | 18 | 17 | 0 |
 
 ## backtest
              subset    n  mae_model  corr_model  mae_base_mean  corr_base_mean  
