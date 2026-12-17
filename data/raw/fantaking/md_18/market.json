@@ -8,7 +8,7 @@
   "face_path": null,
   "avg_pts": 25.12,
   "is_on_fire": false,
-  "popularity": 0.254,
+  "popularity": 0.255,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -43,7 +43,7 @@
   "face_path": null,
   "avg_pts": 20.94,
   "is_on_fire": false,
-  "popularity": 0.166,
+  "popularity": 0.162,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -78,7 +78,7 @@
   "face_path": null,
   "avg_pts": 20.57,
   "is_on_fire": false,
-  "popularity": 0.073,
+  "popularity": 0.071,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -113,7 +113,7 @@
   "face_path": null,
   "avg_pts": 20.28,
   "is_on_fire": true,
-  "popularity": 0.259,
+  "popularity": 0.265,
   "position": {
    "id": 30,
    "name": "Center"
@@ -148,7 +148,7 @@
   "face_path": null,
   "avg_pts": 20.95,
   "is_on_fire": false,
-  "popularity": 0.193,
+  "popularity": 0.19,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -183,7 +183,7 @@
   "face_path": null,
   "avg_pts": 19.92,
   "is_on_fire": false,
-  "popularity": 0.106,
+  "popularity": 0.105,
   "position": {
    "id": 30,
    "name": "Center"
@@ -218,7 +218,7 @@
   "face_path": null,
   "avg_pts": 19.94,
   "is_on_fire": true,
-  "popularity": 0.321,
+  "popularity": 0.284,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -253,7 +253,7 @@
   "face_path": null,
   "avg_pts": 18.92,
   "is_on_fire": false,
-  "popularity": 0.059,
+  "popularity": 0.067,
   "position": {
    "id": 30,
    "name": "Center"
@@ -288,7 +288,7 @@
   "face_path": null,
   "avg_pts": 18.21,
   "is_on_fire": false,
-  "popularity": 0.078,
+  "popularity": 0.08,
   "position": {
    "id": 30,
    "name": "Center"
@@ -323,7 +323,7 @@
   "face_path": null,
   "avg_pts": 23.09,
   "is_on_fire": false,
-  "popularity": 0.226,
+  "popularity": 0.264,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -358,7 +358,7 @@
   "face_path": null,
   "avg_pts": 15.88,
   "is_on_fire": false,
-  "popularity": 0.059,
+  "popularity": 0.067,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -393,7 +393,7 @@
   "face_path": null,
   "avg_pts": 15.67,
   "is_on_fire": false,
-  "popularity": 0.028,
+  "popularity": 0.027,
   "position": {
    "id": 30,
    "name": "Center"
@@ -428,7 +428,7 @@
   "face_path": null,
   "avg_pts": 14.66,
   "is_on_fire": false,
-  "popularity": 0.057,
+  "popularity": 0.055,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -498,7 +498,7 @@
   "face_path": null,
   "avg_pts": 17.64,
   "is_on_fire": false,
-  "popularity": 0.161,
+  "popularity": 0.159,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -533,7 +533,7 @@
   "face_path": null,
   "avg_pts": 15.37,
   "is_on_fire": true,
-  "popularity": 0.039,
+  "popularity": 0.04,
   "position": {
    "id": 30,
    "name": "Center"
@@ -568,7 +568,7 @@
   "face_path": null,
   "avg_pts": 15.84,
   "is_on_fire": false,
-  "popularity": 0.1,
+  "popularity": 0.103,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -603,7 +603,7 @@
   "face_path": null,
   "avg_pts": 16.05,
   "is_on_fire": false,
-  "popularity": 0.112,
+  "popularity": 0.102,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -638,7 +638,7 @@
   "face_path": null,
   "avg_pts": 14.4,
   "is_on_fire": true,
-  "popularity": 0.083,
+  "popularity": 0.087,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -743,7 +743,7 @@
   "face_path": null,
   "avg_pts": 21,
   "is_on_fire": true,
-  "popularity": 0.365,
+  "popularity": 0.366,
   "position": {
    "id": 30,
    "name": "Center"
@@ -778,7 +778,7 @@
   "face_path": null,
   "avg_pts": 14,
   "is_on_fire": false,
-  "popularity": 0.022,
+  "popularity": 0.023,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -813,7 +813,7 @@
   "face_path": null,
   "avg_pts": 14.85,
   "is_on_fire": false,
-  "popularity": 0.081,
+  "popularity": 0.08,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -848,7 +848,7 @@
   "face_path": null,
   "avg_pts": 13.98,
   "is_on_fire": false,
-  "popularity": 0.018,
+  "popularity": 0.019,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -918,7 +918,7 @@
   "face_path": null,
   "avg_pts": 13.85,
   "is_on_fire": false,
-  "popularity": 0.038,
+  "popularity": 0.037,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -953,7 +953,7 @@
   "face_path": null,
   "avg_pts": 14.58,
   "is_on_fire": false,
-  "popularity": 0.045,
+  "popularity": 0.06,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -988,7 +988,7 @@
   "face_path": null,
   "avg_pts": 13.91,
   "is_on_fire": false,
-  "popularity": 0.074,
+  "popularity": 0.072,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -1023,7 +1023,7 @@
   "face_path": null,
   "avg_pts": 13.94,
   "is_on_fire": false,
-  "popularity": 0.049,
+  "popularity": 0.047,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -1058,7 +1058,7 @@
   "face_path": null,
   "avg_pts": 9.72,
   "is_on_fire": false,
-  "popularity": 0.014,
+  "popularity": 0.017,
   "position": {
    "id": 30,
    "name": "Center"
@@ -1093,7 +1093,7 @@
   "face_path": null,
   "avg_pts": 13.19,
   "is_on_fire": false,
-  "popularity": 0.037,
+  "popularity": 0.038,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -1128,7 +1128,7 @@
   "face_path": null,
   "avg_pts": 10.62,
   "is_on_fire": false,
-  "popularity": 0.008,
+  "popularity": 0.007,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -1163,7 +1163,7 @@
   "face_path": null,
   "avg_pts": 12.06,
   "is_on_fire": false,
-  "popularity": 0.059,
+  "popularity": 0.054,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -1198,7 +1198,7 @@
   "face_path": null,
   "avg_pts": 12.28,
   "is_on_fire": true,
-  "popularity": 0.077,
+  "popularity": 0.09,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -1408,7 +1408,7 @@
   "face_path": null,
   "avg_pts": 12.68,
   "is_on_fire": false,
-  "popularity": 0.015,
+  "popularity": 0.016,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -1443,7 +1443,7 @@
   "face_path": null,
   "avg_pts": 12.83,
   "is_on_fire": false,
-  "popularity": 0.007,
+  "popularity": 0.006,
   "position": {
    "id": 30,
    "name": "Center"
@@ -1478,7 +1478,7 @@
   "face_path": null,
   "avg_pts": 14.66,
   "is_on_fire": true,
-  "popularity": 0.244,
+  "popularity": 0.248,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -1513,7 +1513,7 @@
   "face_path": null,
   "avg_pts": 13.9,
   "is_on_fire": false,
-  "popularity": 0.046,
+  "popularity": 0.043,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -1548,7 +1548,7 @@
   "face_path": null,
   "avg_pts": 10.29,
   "is_on_fire": false,
-  "popularity": 0.031,
+  "popularity": 0.032,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -1618,7 +1618,7 @@
   "face_path": null,
   "avg_pts": 12.8,
   "is_on_fire": false,
-  "popularity": 0.015,
+  "popularity": 0.016,
   "position": {
    "id": 30,
    "name": "Center"
@@ -1688,7 +1688,7 @@
   "face_path": null,
   "avg_pts": 11.98,
   "is_on_fire": false,
-  "popularity": 0.018,
+  "popularity": 0.017,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -1723,7 +1723,7 @@
   "face_path": null,
   "avg_pts": 13.74,
   "is_on_fire": false,
-  "popularity": 0.026,
+  "popularity": 0.022,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -1758,7 +1758,7 @@
   "face_path": null,
   "avg_pts": 12.44,
   "is_on_fire": false,
-  "popularity": 0.012,
+  "popularity": 0.013,
   "position": {
    "id": 30,
    "name": "Center"
@@ -1793,7 +1793,7 @@
   "face_path": null,
   "avg_pts": 11.44,
   "is_on_fire": false,
-  "popularity": 0.013,
+  "popularity": 0.014,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -1898,7 +1898,7 @@
   "face_path": null,
   "avg_pts": 9.48,
   "is_on_fire": false,
-  "popularity": 0.007,
+  "popularity": 0.008,
   "position": {
    "id": 30,
    "name": "Center"
@@ -1933,7 +1933,7 @@
   "face_path": null,
   "avg_pts": 14.36,
   "is_on_fire": false,
-  "popularity": 0.044,
+  "popularity": 0.042,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -2003,7 +2003,7 @@
   "face_path": null,
   "avg_pts": 8.04,
   "is_on_fire": false,
-  "popularity": 0.026,
+  "popularity": 0.028,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -2038,7 +2038,7 @@
   "face_path": null,
   "avg_pts": 11.51,
   "is_on_fire": false,
-  "popularity": 0.035,
+  "popularity": 0.034,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -2073,7 +2073,7 @@
   "face_path": null,
   "avg_pts": 13.77,
   "is_on_fire": false,
-  "popularity": 0.065,
+  "popularity": 0.058,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -2108,7 +2108,7 @@
   "face_path": null,
   "avg_pts": 12.68,
   "is_on_fire": false,
-  "popularity": 0.009,
+  "popularity": 0.011,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -2248,7 +2248,7 @@
   "face_path": null,
   "avg_pts": 10.88,
   "is_on_fire": null,
-  "popularity": 0.039,
+  "popularity": 0.041,
   "position": {
    "id": 31,
    "name": "Head Coach"
@@ -2314,11 +2314,11 @@
   "first_name": "Chris",
   "last_name": "Duarte",
   "quotation": 10.3,
-  "jersey": "27",
+  "jersey": "5",
   "face_path": null,
   "avg_pts": 12,
   "is_on_fire": false,
-  "popularity": 0.013,
+  "popularity": 0.015,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -2353,7 +2353,7 @@
   "face_path": null,
   "avg_pts": 11.71,
   "is_on_fire": false,
-  "popularity": 0.031,
+  "popularity": 0.03,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -2493,7 +2493,7 @@
   "face_path": null,
   "avg_pts": 12.11,
   "is_on_fire": false,
-  "popularity": 0.029,
+  "popularity": 0.028,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -2563,7 +2563,7 @@
   "face_path": null,
   "avg_pts": 11.62,
   "is_on_fire": false,
-  "popularity": 0.005,
+  "popularity": 0.007,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -2668,7 +2668,7 @@
   "face_path": null,
   "avg_pts": 22.55,
   "is_on_fire": true,
-  "popularity": 0.111,
+  "popularity": 0.086,
   "position": {
    "id": 30,
    "name": "Center"
@@ -2773,7 +2773,7 @@
   "face_path": null,
   "avg_pts": 11.78,
   "is_on_fire": false,
-  "popularity": 0.008,
+  "popularity": 0.007,
   "position": {
    "id": 30,
    "name": "Center"
@@ -2808,7 +2808,7 @@
   "face_path": null,
   "avg_pts": 9.21,
   "is_on_fire": true,
-  "popularity": 0.038,
+  "popularity": 0.056,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -2913,7 +2913,7 @@
   "face_path": null,
   "avg_pts": 9.65,
   "is_on_fire": false,
-  "popularity": 0.015,
+  "popularity": 0.014,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -2983,7 +2983,7 @@
   "face_path": null,
   "avg_pts": 13.74,
   "is_on_fire": false,
-  "popularity": 0.174,
+  "popularity": 0.161,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -3053,7 +3053,7 @@
   "face_path": null,
   "avg_pts": 6.42,
   "is_on_fire": false,
-  "popularity": 0.043,
+  "popularity": 0.039,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -3123,7 +3123,7 @@
   "face_path": null,
   "avg_pts": 11.1,
   "is_on_fire": false,
-  "popularity": 0.008,
+  "popularity": 0.007,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -3193,7 +3193,7 @@
   "face_path": null,
   "avg_pts": 12.78,
   "is_on_fire": false,
-  "popularity": 0.035,
+  "popularity": 0.034,
   "position": {
    "id": 30,
    "name": "Center"
@@ -3228,7 +3228,7 @@
   "face_path": null,
   "avg_pts": 10.38,
   "is_on_fire": false,
-  "popularity": 0.008,
+  "popularity": 0.009,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -3263,7 +3263,7 @@
   "face_path": null,
   "avg_pts": 8.66,
   "is_on_fire": false,
-  "popularity": 0.029,
+  "popularity": 0.028,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -3298,7 +3298,7 @@
   "face_path": null,
   "avg_pts": 7.57,
   "is_on_fire": false,
-  "popularity": 0.063,
+  "popularity": 0.053,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -3403,7 +3403,7 @@
   "face_path": null,
   "avg_pts": 11.62,
   "is_on_fire": false,
-  "popularity": 0.095,
+  "popularity": 0.098,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -3543,7 +3543,7 @@
   "face_path": null,
   "avg_pts": 8.54,
   "is_on_fire": false,
-  "popularity": 0.004,
+  "popularity": 0.003,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -3648,7 +3648,7 @@
   "face_path": null,
   "avg_pts": 8.94,
   "is_on_fire": false,
-  "popularity": 0.036,
+  "popularity": 0.031,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -3753,7 +3753,7 @@
   "face_path": null,
   "avg_pts": 10.66,
   "is_on_fire": false,
-  "popularity": 0.08,
+  "popularity": 0.078,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -3788,7 +3788,7 @@
   "face_path": null,
   "avg_pts": 8.75,
   "is_on_fire": false,
-  "popularity": 0.01,
+  "popularity": 0.008,
   "position": {
    "id": 30,
    "name": "Center"
@@ -3819,7 +3819,7 @@
   "first_name": "Dj",
   "last_name": "Stewart",
   "quotation": 8.9,
-  "jersey": "1",
+  "jersey": "3",
   "face_path": null,
   "avg_pts": 9.51,
   "is_on_fire": false,
@@ -3858,7 +3858,7 @@
   "face_path": null,
   "avg_pts": 12.31,
   "is_on_fire": false,
-  "popularity": 0.026,
+  "popularity": 0.025,
   "position": {
    "id": 30,
    "name": "Center"
@@ -3928,7 +3928,7 @@
   "face_path": null,
   "avg_pts": 8.15,
   "is_on_fire": false,
-  "popularity": 0.007,
+  "popularity": 0.008,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -4068,7 +4068,7 @@
   "face_path": null,
   "avg_pts": 8.08,
   "is_on_fire": false,
-  "popularity": 0.03,
+  "popularity": 0.029,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -4138,7 +4138,7 @@
   "face_path": null,
   "avg_pts": 10.55,
   "is_on_fire": false,
-  "popularity": 0.066,
+  "popularity": 0.06,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -4278,7 +4278,7 @@
   "face_path": null,
   "avg_pts": 7.06,
   "is_on_fire": null,
-  "popularity": 0.083,
+  "popularity": 0.057,
   "position": {
    "id": 31,
    "name": "Head Coach"
@@ -4313,7 +4313,7 @@
   "face_path": null,
   "avg_pts": 9.34,
   "is_on_fire": false,
-  "popularity": 0.023,
+  "popularity": 0.02,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -4383,7 +4383,7 @@
   "face_path": null,
   "avg_pts": 7.42,
   "is_on_fire": false,
-  "popularity": 0.009,
+  "popularity": 0.008,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -4418,7 +4418,7 @@
   "face_path": null,
   "avg_pts": 7.94,
   "is_on_fire": null,
-  "popularity": 0.075,
+  "popularity": 0.102,
   "position": {
    "id": 31,
    "name": "Head Coach"
@@ -4453,7 +4453,7 @@
   "face_path": null,
   "avg_pts": 10.03,
   "is_on_fire": false,
-  "popularity": 0.08,
+  "popularity": 0.082,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -4593,7 +4593,7 @@
   "face_path": null,
   "avg_pts": 6.33,
   "is_on_fire": false,
-  "popularity": 0.006,
+  "popularity": 0.007,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -4663,7 +4663,7 @@
   "face_path": null,
   "avg_pts": 10.65,
   "is_on_fire": false,
-  "popularity": 0.059,
+  "popularity": 0.063,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -4698,7 +4698,7 @@
   "face_path": null,
   "avg_pts": 7.76,
   "is_on_fire": false,
-  "popularity": 0.014,
+  "popularity": 0.013,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -4873,7 +4873,7 @@
   "face_path": null,
   "avg_pts": 10.29,
   "is_on_fire": null,
-  "popularity": 0.032,
+  "popularity": 0.03,
   "position": {
    "id": 31,
    "name": "Head Coach"
@@ -4908,7 +4908,7 @@
   "face_path": null,
   "avg_pts": 6.46,
   "is_on_fire": false,
-  "popularity": 0.005,
+  "popularity": 0.006,
   "position": {
    "id": 30,
    "name": "Center"
@@ -4978,7 +4978,7 @@
   "face_path": null,
   "avg_pts": 7.45,
   "is_on_fire": false,
-  "popularity": 0.012,
+  "popularity": 0.013,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -5118,7 +5118,7 @@
   "face_path": null,
   "avg_pts": 7.23,
   "is_on_fire": false,
-  "popularity": 0.006,
+  "popularity": 0.007,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -5328,7 +5328,7 @@
   "face_path": null,
   "avg_pts": 8.76,
   "is_on_fire": false,
-  "popularity": 0.018,
+  "popularity": 0.017,
   "position": {
    "id": 30,
    "name": "Center"
@@ -5363,7 +5363,7 @@
   "face_path": null,
   "avg_pts": 7.81,
   "is_on_fire": false,
-  "popularity": 0.006,
+  "popularity": 0.007,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -5433,7 +5433,7 @@
   "face_path": null,
   "avg_pts": 6.76,
   "is_on_fire": null,
-  "popularity": 0.032,
+  "popularity": 0.048,
   "position": {
    "id": 31,
    "name": "Head Coach"
@@ -5534,7 +5534,7 @@
   "first_name": "Aj",
   "last_name": "Lawson",
   "quotation": 7.8,
-  "jersey": "00",
+  "jersey": "1",
   "face_path": null,
   "avg_pts": 8.11,
   "is_on_fire": false,
@@ -5643,7 +5643,7 @@
   "face_path": null,
   "avg_pts": 8.51,
   "is_on_fire": false,
-  "popularity": 0.007,
+  "popularity": 0.008,
   "position": {
    "id": 30,
    "name": "Center"
@@ -5783,7 +5783,7 @@
   "face_path": null,
   "avg_pts": 3.8,
   "is_on_fire": false,
-  "popularity": 0.007,
+  "popularity": 0.008,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -5818,7 +5818,7 @@
   "face_path": null,
   "avg_pts": 5.22,
   "is_on_fire": false,
-  "popularity": 0.01,
+  "popularity": 0.011,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -5853,7 +5853,7 @@
   "face_path": null,
   "avg_pts": 8.85,
   "is_on_fire": false,
-  "popularity": 0.021,
+  "popularity": 0.019,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -5888,7 +5888,7 @@
   "face_path": null,
   "avg_pts": 8.23,
   "is_on_fire": false,
-  "popularity": 0.03,
+  "popularity": 0.028,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -6028,7 +6028,7 @@
   "face_path": null,
   "avg_pts": 7.81,
   "is_on_fire": false,
-  "popularity": 0.016,
+  "popularity": 0.015,
   "position": {
    "id": 30,
    "name": "Center"
@@ -6098,7 +6098,7 @@
   "face_path": null,
   "avg_pts": 4.61,
   "is_on_fire": false,
-  "popularity": 0.002,
+  "popularity": 0.001,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -6133,7 +6133,7 @@
   "face_path": null,
   "avg_pts": 8.56,
   "is_on_fire": false,
-  "popularity": 0.027,
+  "popularity": 0.026,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -6273,7 +6273,7 @@
   "face_path": null,
   "avg_pts": 15.58,
   "is_on_fire": false,
-  "popularity": 0.135,
+  "popularity": 0.145,
   "position": {
    "id": 30,
    "name": "Center"
@@ -6343,7 +6343,7 @@
   "face_path": null,
   "avg_pts": 8.09,
   "is_on_fire": false,
-  "popularity": 0.01,
+  "popularity": 0.009,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -6413,7 +6413,7 @@
   "face_path": null,
   "avg_pts": 5.83,
   "is_on_fire": false,
-  "popularity": 0.005,
+  "popularity": 0.004,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -6623,7 +6623,7 @@
   "face_path": null,
   "avg_pts": 7.73,
   "is_on_fire": false,
-  "popularity": 0.006,
+  "popularity": 0.005,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -6658,7 +6658,7 @@
   "face_path": null,
   "avg_pts": 7.64,
   "is_on_fire": false,
-  "popularity": 0.026,
+  "popularity": 0.029,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -6693,7 +6693,7 @@
   "face_path": null,
   "avg_pts": 4.45,
   "is_on_fire": false,
-  "popularity": 0.007,
+  "popularity": 0.008,
   "position": {
    "id": 30,
    "name": "Center"
@@ -6728,7 +6728,7 @@
   "face_path": null,
   "avg_pts": 5.07,
   "is_on_fire": false,
-  "popularity": 0.002,
+  "popularity": 0.003,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -6798,7 +6798,7 @@
   "face_path": null,
   "avg_pts": 6.76,
   "is_on_fire": false,
-  "popularity": 0.058,
+  "popularity": 0.053,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -6833,7 +6833,7 @@
   "face_path": null,
   "avg_pts": 6.01,
   "is_on_fire": false,
-  "popularity": 0.013,
+  "popularity": 0.012,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -6868,7 +6868,7 @@
   "face_path": null,
   "avg_pts": 7.4,
   "is_on_fire": false,
-  "popularity": 0.014,
+  "popularity": 0.016,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -6934,7 +6934,7 @@
   "first_name": "Damion",
   "last_name": "Baugh",
   "quotation": 6.7,
-  "jersey": "29",
+  "jersey": "12",
   "face_path": null,
   "avg_pts": 6.32,
   "is_on_fire": false,
@@ -7008,7 +7008,7 @@
   "face_path": null,
   "avg_pts": 5.29,
   "is_on_fire": null,
-  "popularity": 0.09,
+  "popularity": 0.136,
   "position": {
    "id": 31,
    "name": "Head Coach"
@@ -7043,7 +7043,7 @@
   "face_path": null,
   "avg_pts": 2.94,
   "is_on_fire": null,
-  "popularity": 0.03,
+  "popularity": 0.029,
   "position": {
    "id": 31,
    "name": "Head Coach"
@@ -7078,7 +7078,7 @@
   "face_path": null,
   "avg_pts": 5.75,
   "is_on_fire": false,
-  "popularity": 0.005,
+  "popularity": 0.006,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -7113,7 +7113,7 @@
   "face_path": null,
   "avg_pts": 7.12,
   "is_on_fire": false,
-  "popularity": 0.027,
+  "popularity": 0.028,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -7253,7 +7253,7 @@
   "face_path": null,
   "avg_pts": 5.24,
   "is_on_fire": false,
-  "popularity": 0.013,
+  "popularity": 0.012,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -7323,7 +7323,7 @@
   "face_path": null,
   "avg_pts": 6.18,
   "is_on_fire": null,
-  "popularity": 0.072,
+  "popularity": 0.068,
   "position": {
    "id": 31,
    "name": "Head Coach"
@@ -7358,7 +7358,7 @@
   "face_path": null,
   "avg_pts": 5.33,
   "is_on_fire": false,
-  "popularity": 0.005,
+  "popularity": 0.004,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -7393,7 +7393,7 @@
   "face_path": null,
   "avg_pts": 3.53,
   "is_on_fire": null,
-  "popularity": 0.061,
+  "popularity": 0.055,
   "position": {
    "id": 31,
    "name": "Head Coach"
@@ -7428,7 +7428,7 @@
   "face_path": null,
   "avg_pts": 6.11,
   "is_on_fire": false,
-  "popularity": 0.021,
+  "popularity": 0.022,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -7463,7 +7463,7 @@
   "face_path": null,
   "avg_pts": 2.35,
   "is_on_fire": null,
-  "popularity": 0.018,
+  "popularity": 0.019,
   "position": {
    "id": 31,
    "name": "Head Coach"
@@ -7533,7 +7533,7 @@
   "face_path": null,
   "avg_pts": 4.85,
   "is_on_fire": false,
-  "popularity": 0.004,
+  "popularity": 0.005,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -7708,7 +7708,7 @@
   "face_path": null,
   "avg_pts": 6.24,
   "is_on_fire": false,
-  "popularity": 0.015,
+  "popularity": 0.016,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -7743,7 +7743,7 @@
   "face_path": null,
   "avg_pts": 2.65,
   "is_on_fire": null,
-  "popularity": 0.028,
+  "popularity": 0.029,
   "position": {
    "id": 31,
    "name": "Head Coach"
@@ -7848,7 +7848,7 @@
   "face_path": null,
   "avg_pts": 5.71,
   "is_on_fire": false,
-  "popularity": 0.01,
+  "popularity": 0.009,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -7988,7 +7988,7 @@
   "face_path": null,
   "avg_pts": 7.25,
   "is_on_fire": false,
-  "popularity": 0.062,
+  "popularity": 0.061,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -8198,7 +8198,7 @@
   "face_path": null,
   "avg_pts": 8.25,
   "is_on_fire": false,
-  "popularity": 0.162,
+  "popularity": 0.152,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -8233,7 +8233,7 @@
   "face_path": null,
   "avg_pts": 8.94,
   "is_on_fire": false,
-  "popularity": 0.138,
+  "popularity": 0.135,
   "position": {
    "id": 30,
    "name": "Center"
@@ -8478,7 +8478,7 @@
   "face_path": null,
   "avg_pts": 7.66,
   "is_on_fire": false,
-  "popularity": 0.044,
+  "popularity": 0.043,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -8513,7 +8513,7 @@
   "face_path": null,
   "avg_pts": 7.62,
   "is_on_fire": false,
-  "popularity": 0.015,
+  "popularity": 0.018,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -8583,7 +8583,7 @@
   "face_path": null,
   "avg_pts": 6.97,
   "is_on_fire": false,
-  "popularity": 0.023,
+  "popularity": 0.034,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -8618,7 +8618,7 @@
   "face_path": null,
   "avg_pts": 4.82,
   "is_on_fire": false,
-  "popularity": 0.008,
+  "popularity": 0.007,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -8688,7 +8688,7 @@
   "face_path": null,
   "avg_pts": 1.47,
   "is_on_fire": null,
-  "popularity": 0.062,
+  "popularity": 0.054,
   "position": {
    "id": 31,
    "name": "Head Coach"
@@ -8758,7 +8758,7 @@
   "face_path": null,
   "avg_pts": 4.39,
   "is_on_fire": false,
-  "popularity": 0.004,
+  "popularity": 0.005,
   "position": {
    "id": 30,
    "name": "Center"
@@ -8793,7 +8793,7 @@
   "face_path": null,
   "avg_pts": 4.29,
   "is_on_fire": false,
-  "popularity": 0.025,
+  "popularity": 0.024,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -8828,7 +8828,7 @@
   "face_path": null,
   "avg_pts": -2.06,
   "is_on_fire": null,
-  "popularity": 0.012,
+  "popularity": 0.014,
   "position": {
    "id": 31,
    "name": "Head Coach"
@@ -8929,11 +8929,11 @@
   "first_name": "Stefan",
   "last_name": "Joksimovic",
   "quotation": 5.2,
-  "jersey": "77",
+  "jersey": "6",
   "face_path": null,
   "avg_pts": 5.47,
   "is_on_fire": false,
-  "popularity": 0.2,
+  "popularity": 0.203,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -9038,7 +9038,7 @@
   "face_path": null,
   "avg_pts": 3.24,
   "is_on_fire": null,
-  "popularity": 0.167,
+  "popularity": 0.107,
   "position": {
    "id": 31,
    "name": "Head Coach"
@@ -9073,7 +9073,7 @@
   "face_path": null,
   "avg_pts": 3.53,
   "is_on_fire": null,
-  "popularity": 0.034,
+  "popularity": 0.047,
   "position": {
    "id": 31,
    "name": "Head Coach"
@@ -9108,7 +9108,7 @@
   "face_path": null,
   "avg_pts": 1.4,
   "is_on_fire": false,
-  "popularity": 0.01,
+  "popularity": 0.011,
   "position": {
    "id": 30,
    "name": "Center"
@@ -9143,7 +9143,7 @@
   "face_path": null,
   "avg_pts": 5.17,
   "is_on_fire": false,
-  "popularity": 0.029,
+  "popularity": 0.028,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -9178,7 +9178,7 @@
   "face_path": null,
   "avg_pts": 9.1,
   "is_on_fire": false,
-  "popularity": 0.043,
+  "popularity": 0.054,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -9283,7 +9283,7 @@
   "face_path": null,
   "avg_pts": 6.46,
   "is_on_fire": false,
-  "popularity": 0.108,
+  "popularity": 0.109,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -9318,7 +9318,7 @@
   "face_path": null,
   "avg_pts": 6.09,
   "is_on_fire": false,
-  "popularity": 0.019,
+  "popularity": 0.018,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -9353,7 +9353,7 @@
   "face_path": null,
   "avg_pts": 4.73,
   "is_on_fire": false,
-  "popularity": 0.033,
+  "popularity": 0.034,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -9528,7 +9528,7 @@
   "face_path": null,
   "avg_pts": 5.25,
   "is_on_fire": false,
-  "popularity": 0.05,
+  "popularity": 0.052,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -9668,7 +9668,7 @@
   "face_path": null,
   "avg_pts": 3.13,
   "is_on_fire": false,
-  "popularity": 0.019,
+  "popularity": 0.02,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -9843,7 +9843,7 @@
   "face_path": null,
   "avg_pts": 3.57,
   "is_on_fire": false,
-  "popularity": 0.071,
+  "popularity": 0.073,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -9948,7 +9948,7 @@
   "face_path": null,
   "avg_pts": 1.96,
   "is_on_fire": false,
-  "popularity": 0.119,
+  "popularity": 0.12,
   "position": {
    "id": 30,
    "name": "Center"
@@ -10018,7 +10018,7 @@
   "face_path": null,
   "avg_pts": 4.04,
   "is_on_fire": false,
-  "popularity": 0.078,
+  "popularity": 0.083,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -10053,7 +10053,7 @@
   "face_path": null,
   "avg_pts": -2.65,
   "is_on_fire": null,
-  "popularity": 0.017,
+  "popularity": 0.016,
   "position": {
    "id": 31,
    "name": "Head Coach"
@@ -10228,7 +10228,7 @@
   "face_path": null,
   "avg_pts": 3.96,
   "is_on_fire": false,
-  "popularity": 0.052,
+  "popularity": 0.053,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -10333,7 +10333,7 @@
   "face_path": null,
   "avg_pts": 4.02,
   "is_on_fire": false,
-  "popularity": 0.018,
+  "popularity": 0.019,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -10403,7 +10403,7 @@
   "face_path": null,
   "avg_pts": 2.95,
   "is_on_fire": false,
-  "popularity": 0.127,
+  "popularity": 0.124,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -10438,7 +10438,7 @@
   "face_path": null,
   "avg_pts": -5.59,
   "is_on_fire": null,
-  "popularity": 0.027,
+  "popularity": 0.026,
   "position": {
    "id": 31,
    "name": "Head Coach"
@@ -10543,7 +10543,7 @@
   "face_path": null,
   "avg_pts": 1.87,
   "is_on_fire": false,
-  "popularity": 0.158,
+  "popularity": 0.157,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -10578,7 +10578,7 @@
   "face_path": null,
   "avg_pts": 4.99,
   "is_on_fire": false,
-  "popularity": 0.075,
+  "popularity": 0.076,
   "position": {
    "id": 28,
    "name": "Guard"
@@ -10613,7 +10613,7 @@
   "face_path": null,
   "avg_pts": 3.72,
   "is_on_fire": false,
-  "popularity": 0.027,
+  "popularity": 0.028,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -10788,7 +10788,7 @@
   "face_path": null,
   "avg_pts": 5.33,
   "is_on_fire": false,
-  "popularity": 0.073,
+  "popularity": 0.072,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -11138,7 +11138,7 @@
   "face_path": null,
   "avg_pts": -1.47,
   "is_on_fire": null,
-  "popularity": 0.031,
+  "popularity": 0.03,
   "position": {
    "id": 31,
    "name": "Head Coach"
@@ -11523,7 +11523,7 @@
   "face_path": null,
   "avg_pts": 2.81,
   "is_on_fire": false,
-  "popularity": 0.018,
+  "popularity": 0.019,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -11593,7 +11593,7 @@
   "face_path": null,
   "avg_pts": 0,
   "is_on_fire": false,
-  "popularity": 0.01,
+  "popularity": 0.011,
   "position": {
    "id": 30,
    "name": "Center"
@@ -11733,7 +11733,7 @@
   "face_path": null,
   "avg_pts": 2.72,
   "is_on_fire": false,
-  "popularity": 0.044,
+  "popularity": 0.043,
   "position": {
    "id": 29,
    "name": "Forward"
@@ -11939,7 +11939,7 @@
   "first_name": "Pedro",
   "last_name": "Souza",
   "quotation": 4,
-  "jersey": "11",
+  "jersey": "13",
   "face_path": null,
   "avg_pts": 0,
   "is_on_fire": false,
@@ -12468,7 +12468,7 @@
   "face_path": null,
   "avg_pts": -2.7,
   "is_on_fire": false,
-  "popularity": 0.02,
+  "popularity": 0.019,
   "position": {
    "id": 29,
    "name": "Forward"

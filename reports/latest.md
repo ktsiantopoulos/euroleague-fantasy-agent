@@ -1,4 +1,4 @@
-## run reason: daily  (deadline 2026-12-17T17:59:00+00:00, 8.33 h away)
+## run reason: manual  (deadline 2026-12-17T17:59:00+00:00, 3.29 h away)
 ## pull-official
 E2026: 170 games played, 0 box scores fetched now
 
@@ -6,7 +6,7 @@ E2026: 170 games played, 0 box scores fetched now
 pulled -> 
 /home/runner/work/euroleague-fantasy-agent/euroleague-fantasy-agent/data/raw/fan
 taking/md_18
-team: UnderTakers86  credits: 120.1  trades used: 0/4
+team: UnderTakers86  credits: 120.1  trades used: 3/4
 
 ## pull-external
   fantasyedge: 365 players, 15 columns kept
@@ -171,11 +171,11 @@ top-100: 0 roster previews fetched now
 | player | pos | club | price | top own% | global% | captain # |
 |---|---|---|---|---|---|---|
 | Moses Wright | C | MIL | 16.4 | 28 | 26 | 47 |
-| Theo Maledon | G | RMB | 14.0 | 25 | 23 | 48 |
-| Aliou Diarra | C | VIR | 13.2 | 23 | 36 | 4 |
+| Theo Maledon | G | RMB | 14.0 | 25 | 26 | 48 |
+| Aliou Diarra | C | VIR | 13.2 | 23 | 37 | 4 |
 | Azuolas Tubelis | F | ZAL | 13.3 | 21 | 28 | 0 |
-| Carlik Jones | G | PAR | 16.5 | 20 | 32 | 0 |
-| Alex Mumbru | H | VIR | 4.7 | 18 | 17 | 0 |
+| Carlik Jones | G | PAR | 16.5 | 20 | 28 | 0 |
+| Alex Mumbru | H | VIR | 4.7 | 18 | 11 | 0 |
 
 ## backtest
              subset    n  mae_model  corr_model  mae_base_mean  corr_base_mean  

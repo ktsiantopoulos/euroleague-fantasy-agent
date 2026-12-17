@@ -5,27 +5,27 @@
 | player | pos | club | price | top own% | global% | captain # |
 |---|---|---|---|---|---|---|
 | Moses Wright | C | MIL | 16.4 | 28 | 26 | 47 |
-| Theo Maledon | G | RMB | 14.0 | 25 | 23 | 48 |
-| Aliou Diarra | C | VIR | 13.2 | 23 | 36 | 4 |
+| Theo Maledon | G | RMB | 14.0 | 25 | 26 | 48 |
+| Aliou Diarra | C | VIR | 13.2 | 23 | 37 | 4 |
 | Azuolas Tubelis | F | ZAL | 13.3 | 21 | 28 | 0 |
-| Carlik Jones | G | PAR | 16.5 | 20 | 32 | 0 |
-| Alex Mumbru | H | VIR | 4.7 | 18 | 17 | 0 |
+| Carlik Jones | G | PAR | 16.5 | 20 | 28 | 0 |
+| Alex Mumbru | H | VIR | 4.7 | 18 | 11 | 0 |
 | Nadir Hifi | G | PBB | 16.9 | 16 | 19 | 0 |
-| Evan Fournier | G | OLY | 11.4 | 16 | 24 | 0 |
+| Evan Fournier | G | OLY | 11.4 | 16 | 25 | 0 |
 | Giampaolo Ricci | F | MIL | 4.2 | 12 | 8 | 0 |
-| Gabriele Procida | F | RMB | 5.9 | 10 | 16 | 0 |
-| Pedro Martinez | H | RMB | 8.8 | 10 | 8 | 0 |
+| Gabriele Procida | F | RMB | 5.9 | 10 | 15 | 0 |
+| Pedro Martinez | H | RMB | 8.8 | 10 | 6 | 0 |
 | Stefan Joksimovic | F | KBA | 5.2 | 9 | 20 | 0 |
-| Andres Feliz | G | RMB | 9.5 | 7 | 17 | 0 |
-| Mbaye Ndiaye | F | OLY | 8.5 | 7 | 7 | 0 |
+| Andres Feliz | G | RMB | 9.5 | 7 | 16 | 0 |
+| Mbaye Ndiaye | F | OLY | 8.5 | 7 | 6 | 0 |
 | Nikos Rogkavopoulos | F | PAO | 4.6 | 6 | 13 | 0 |
 | Elijah Bryant | G | HTA | 17.3 | 5 | 7 | 0 |
-| TJ Shorts | G | VBC | 17.0 | 5 | 17 | 1 |
+| TJ Shorts | G | VBC | 17.0 | 5 | 16 | 1 |
 | Joel Parra | F | BAR | 7.9 | 5 | 8 | 0 |
 | Dwayne Bacon | F | DUB | 14.7 | 5 | 16 | 0 |
-| Dario Saric | F | EFS | 14.3 | 4 | 6 | 0 |
+| Dario Saric | F | EFS | 14.3 | 4 | 7 | 0 |
 
-**Most over-owned by the elite vs the crowd** (where their edge is): Giampaolo Ricci (+4 pp), Moses Wright (+2 pp), Pedro Martinez (+2 pp), Theo Maledon (+2 pp), Alex Mumbru (+1 pp), Mbaye Ndiaye (+0 pp), Metecan Birsen (+0 pp), Darius Thompson (+0 pp)
+**Most over-owned by the elite vs the crowd** (where their edge is): Alex Mumbru (+7 pp), Giampaolo Ricci (+4 pp), Pedro Martinez (+4 pp), Moses Wright (+2 pp), Mbaye Ndiaye (+1 pp), DaQuan Jeffries (+0 pp), Darius Thompson (+0 pp), Leandro Bolmaro (+0 pp)
 
 ## Captain choices (top 3 per matchday)
 - MD1: Sasha Vezenkov (221), Jonas Valanciunas (36), Mathias Lessort (28)
@@ -79,7 +79,7 @@
 ## Coach choices (top 3 per matchday)
 - MD1: Saras Jasikevicius (179), Oded Kattash (63), Zeljko Obradovic (52)
 - MD2: Zeljko Obradovic (105), Xavier Albert (102), Saras Jasikevicius (98)
-- MD3: Xavier Albert (142), Zeljko Obradovic (142), Saras Jasikevicius (15)
+- MD3: Zeljko Obradovic (142), Xavier Albert (142), Saras Jasikevicius (15)
 - MD4: Georgios Bartzokas (92), Pedro Martinez (86), Maxime Lefevre (60)
 - MD5: Dimitris Itoudis (127), Xavi Pascual (57), Pedro Martinez (52)
 - MD6: Pedro Martinez (226), Ibon Navarro (46), Alex Mumbru (38)
