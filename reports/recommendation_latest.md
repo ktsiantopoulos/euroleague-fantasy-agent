@@ -1,95 +1,78 @@
-# Recommendation — matchday 17 (R17)
+# Recommendation — matchday 18 (R18)
 
-**Deadline: 2026-12-16 16:59 UTC** (first tip-off of the matchday; trades close then).
+**Deadline: 2026-12-17 17:59 UTC** (first tip-off of the matchday; trades close then).
 
-Generated 2026-12-16 12:25 UTC · team **UnderTakers86** · budget 117.0 · trades 4 vs the locked squad (4 pending on the platform) · odds ON (13 games)
-_trade window open - 4 pending change(s) are reversible_
+Generated 2026-12-17 06:25 UTC · team **UnderTakers86** · budget 120.1 · trades 4 vs the locked squad (0 pending on the platform) · odds ON (10 games)
+_trade window open - 0 pending change(s) are reversible_
+> ℹ️ Platform still reported MD 17 (finished); this report uses MD 18 with the deadline taken from the schedule (2026-12-17 17:59 UTC).
 
 ## Decision
-- Game nights: T1=12-15, T2=12-16. Bench players with later nights are swap options; captain can move to a not-yet-played starter.
-- Locked squad, best lineup: **154.6 pts** expected; in-round swaps add +4.4 (simulated).
-- Pending squad (your 4 current trade(s)), best lineup: **165.6 pts** expected (+11.0 vs the locked squad).
-- Recommended with ≤4 trade(s): **172.1 pts** expected (+17.5 vs locked squad, +6.5 vs pending); in-round swaps add +2.9 (simulated); cost 116.9/117.0.
-- Trades vs the locked squad: OUT Nadir Hifi, Oscar Da Silva, Justin Minaya, Vanja Marinkovic → IN Theo Maledon, Devon Hall, Joel Parra, Awudu Abass
-- **To do on the platform** (from what you have selected now): remove Gabriele Procida, Cory Joseph → add Devon Hall, Awudu Abass
-- Captain **Moses Wright**, coach **Alex Mumbru**.
-- Market: recommended squad expected to move **+0.5 credits** over the next 3 matchdays (locked squad -0.6; not in the objective). Market variant (μ = 8): Awudu Abass → Olivier Nkamhoua, Devon Hall → Dario Brizuela for -1.7 pts and +0.0 credits — see below.
+- Game nights: T1=12-17, T2=12-18. Bench players with later nights are swap options; captain can move to a not-yet-played starter.
+- Locked squad, best lineup: **141.8 pts** expected; in-round swaps add +2.3 (simulated).
+- Recommended with ≤4 trade(s): **161.1 pts** expected (+19.3 vs locked squad); in-round swaps add +1.9 (simulated); cost 119.8/120.1.
+- Trades vs the locked squad: OUT Alex Mumbru, Azuolas Tubelis, Marius Grigonis → IN Will Clyburn, Saras Jasikevicius, Olivier Nkamhoua
+- **To do on the platform** (from what you have selected now): remove Marius Grigonis, Alex Mumbru, Azuolas Tubelis → add Olivier Nkamhoua, Will Clyburn, Saras Jasikevicius
+- Captain **Moses Wright**, coach **Saras Jasikevicius**.
+- Market: recommended squad expected to move **+0.1 credits** over the next 3 matchdays (locked squad -0.8; not in the objective). The market variant (μ = 8) picks the same squad.
 
 ## Recommended squad (with trades)
 | slot | name | pos | team | price | Δprice | nights | exp pts | p90 | top100 own% | justification |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Starter | Aliou Diarra | Center | VIR | 13.2 | +0.1 | T1 | 22.12 | 31.47 | 16 | 19 min proj (bench, last 19), 0.89 PIR/min over 17 g · T1 vs ASV (DvP +3.9, win 80%) → 22.0 |
-| Starter | **Moses Wright** (C) | Center | MIL | 16.4 | +0.2 | T2 | 22.1 | 36.67 | 28 | 27 min proj (starter, last 28), 0.76 PIR/min over 16 g · T2 @ BES (DvP -0.2, win 50%) → 21.9 |
-| Starter | Theo Maledon | Guard | RMB | 14.0 | 0.0 | T1 | 21.92 | 35.18 | 0 | 21 min proj (starter, last 23), 0.86 PIR/min over 14 g · T1 vs MUN (DvP +5.1, win 84%) → 21.9 |
-| Starter | Carlik Jones | Guard | PAR | 16.5 | 0.0 | T1 | 19.94 | 33.72 | 22 | 28 min proj (starter, last 27), 0.65 PIR/min over 17 g · T1 @ IST (DvP +0.7, win 43%) → 19.8 |
-| Starter | Azuolas Tubelis | Forward | ZAL | 13.3 | -0.1 | T1 | 15.92 | 25.4 | 14 | 23 min proj (starter, last 21), 0.63 PIR/min over 17 g · T1 @ TEL (DvP +3.7, win 59%) → 15.8 |
-| 6th man | Andres Feliz | Guard | RMB | 9.5 | 0.0 | T1 | 14.28 | 27.0 | 21 | 23 min proj (starter, last 20), 0.50 PIR/min over 17 g · T1 vs MUN (DvP +5.1, win 84%) → 14.2 |
-| Bench (50%) | Devon Hall | Guard | MIL | 9.2 | +0.1 | T2 | 12.76 | 19.95 | 0 | 27 min proj (starter, last 31), 0.43 PIR/min over 16 g · T2 @ BES (DvP +3.1, win 50%) → 12.8 |
-| Bench (50%) | Marius Grigonis | Forward | ZAL | 7.7 | +0.1 | T1 | 11.88 | 21.46 | 2 | 19 min proj (starter, last 21), 0.53 PIR/min over 17 g · T1 @ TEL (DvP +3.7, win 59%) → 11.9 |
-| Bench (50%) | Joel Parra | Forward | BAR | 7.9 | 0.0 | T2 | 9.5 | 20.45 | 5 | 24 min proj (starter, last 23), 0.41 PIR/min over 15 g · T2 @ BAS (DvP -1.4, win 51%) → 9.5 |
-| Bench (50%) | Awudu Abass | Forward | VIR | 4.5 | +0.1 | T1 | 7.93 | 16.45 | 2 | 15 min proj (starter, last 19), 0.49 PIR/min over 4 g · T1 vs ASV (DvP +6.5, win 80%) → 7.9 |
-| Coach | Alex Mumbru | Head Coach | VIR | 4.7 | 0.0 | T1 | 12.67 | 29.16 | 2 | vs ASV: margin +10, win 80% → EV +12.7 |
+| Starter | **Moses Wright** (C) | Center | MIL | 17.1 | +0.1 | T2 | 21.7 | 36.54 | 28 | 28 min proj (starter, last 31), 0.79 PIR/min over 17 g · T2 @ IST (DvP -2.4, win 42%) → 21.5 |
+| Starter | Theo Maledon | Guard | RMB | 14.9 | -0.2 | T1 | 20.97 | 34.37 | 25 | 21 min proj (starter, last 23), 0.86 PIR/min over 14 g · T1 vs PAM (DvP +0.3, win 69%) → 20.8 |
+| Starter | Carlik Jones | Guard | PAR | 16.4 | -0.2 | T2 | 17.97 | 31.74 | 20 | 28 min proj (starter, last 27), 0.65 PIR/min over 17 g · T2 @ OLY (DvP -3.4, win 20%) → 17.8 |
+| Starter | Aliou Diarra | Center | VIR | 13.5 | -0.3 | T2 | 16.72 | 26.11 | 23 | 19 min proj (bench, last 19), 0.89 PIR/min over 17 g · T2 @ BAR (DvP -2.4, win 31%) → 16.6 |
+| Starter | Will Clyburn | Forward | FBT | 11.9 | +0.3 | T1 | 15.68 | 25.22 | 2 | 26 min proj (starter, last 32), 0.52 PIR/min over 17 g · T1 vs TEL (DvP +3.7, win 83%) → 15.7 |
+| 6th man | Andres Feliz | Guard | RMB | 9.5 | -0.1 | T1 | 12.96 | 25.61 | 7 | 23 min proj (starter, last 20), 0.50 PIR/min over 17 g · T1 vs PAM (DvP +0.3, win 69%) → 12.9 |
+| Bench (50%) | Joel Parra | Forward | BAR | 8.4 | +0.2 | T2 | 12.71 | 23.98 | 5 | 25 min proj (starter, last 25), 0.44 PIR/min over 16 g · T2 vs VIR (DvP +2.0, win 69%) → 12.7 |
+| Bench (50%) | Olivier Nkamhoua | Forward | BAR | 7.1 | +0.3 | T2 | 10.75 | 18.05 | 1 | 20 min proj (bench, last 23), 0.44 PIR/min over 17 g · T2 vs VIR (DvP +2.0, win 69%) → 10.8 |
+| Bench (50%) | Gabriele Procida | Forward | RMB | 5.8 | 0.0 | T1 | 8.11 | 18.6 | 10 | 17 min proj (bench, last 25), 0.49 PIR/min over 14 g · T1 vs PAM (DvP +0.5, win 69%) → 8.1 |
+| Bench (50%) | Cory Joseph | Guard | OLY | 6.8 | +0.1 | T2 | 7.85 | 18.98 | 1 | 25 min proj (starter, last 26), 0.35 PIR/min over 16 g · T2 vs PAR (DvP -4.9, win 80%) → 7.9 |
+| Coach | Saras Jasikevicius | Head Coach | FBT | 8.4 | 0.0 | T1 | 13.67 | 30.16 | 0 | vs TEL: margin +11, win 83% → EV +13.7 |
 
 ### In-round plan (from 3,000 simulations)
-- Devon Hall (G, T2) is promoted from the bench in 66% of simulations
-- Joel Parra (F, T2) is promoted from the bench in 19% of simulations
+- Cory Joseph (G, T2) is promoted from the bench in 37% of simulations
+- Joel Parra (F, T2) is promoted from the bench in 33% of simulations
 - Rule of thumb after each night: promote a not-yet-played bench player over a field player of the same position whose realised score is below the bench player's expectation; move the captaincy to the not-yet-played starter with the highest expectation if it beats the captain's realised total.
 
 ## Market variant (μ = 8 pts/credit) vs the recommendation
 | | Recommendation (μ = 0) | Market variant |
 |---|---|---|
-| Expected pts | 172.1 | 170.4 (-1.7) |
-| Expected Δbudget, 3 matchdays | +0.5 | +0.5 (+0.0) |
-| Trades used | 4 | 4 |
-| Captain / coach | Moses Wright / Alex Mumbru | Moses Wright / Alex Mumbru |
-| Changes | — | Awudu Abass → Olivier Nkamhoua (+0.5 pts, +0.0 cr); Devon Hall → Dario Brizuela (-3.8 pts, +0.0 cr) |
-
-_Both squads are frozen before the lock and scored after the round (scorecard: 'market variant' column); once the variant has beaten the recommendation over several matchdays, raise MU_PRICE._
+| Expected pts | 161.1 | 161.1 (+0.0) |
+| Expected Δbudget, 3 matchdays | +0.1 | +0.1 (+0.0) |
+| Trades used | 3 | 3 |
+| Captain / coach | Moses Wright / Saras Jasikevicius | Moses Wright / Saras Jasikevicius |
+| Changes | — | identical squad |
 
 ## Locked squad, best lineup (no trades)
 | slot | name | pos | team | price | Δprice | nights | exp pts | p90 | top100 own% | justification |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Starter | **Aliou Diarra** (C) | Center | VIR | 13.2 | +0.1 | T1 | 22.12 | 31.47 | 16 | 19 min proj (bench, last 19), 0.89 PIR/min over 17 g · T1 vs ASV (DvP +3.9, win 80%) → 22.0 |
-| Starter | Nadir Hifi | Guard | PBB | 16.9 | -0.2 | T1 | 18.59 | 30.38 | 20 | 25 min proj (starter, last 26), 0.68 PIR/min over 14 g · T1 vs OLY (DvP -3.3, win 37%) → 18.4 |
-| Starter | Azuolas Tubelis | Forward | ZAL | 13.3 | -0.1 | T1 | 15.92 | 25.4 | 14 | 23 min proj (starter, last 21), 0.63 PIR/min over 17 g · T1 @ TEL (DvP +3.7, win 59%) → 15.8 |
-| Starter | Andres Feliz | Guard | RMB | 9.5 | 0.0 | T1 | 14.28 | 27.0 | 21 | 23 min proj (starter, last 20), 0.50 PIR/min over 17 g · T1 vs MUN (DvP +5.1, win 84%) → 14.2 |
-| Starter | Marius Grigonis | Forward | ZAL | 7.7 | +0.1 | T1 | 11.88 | 21.46 | 2 | 19 min proj (starter, last 21), 0.53 PIR/min over 17 g · T1 @ TEL (DvP +3.7, win 59%) → 11.9 |
-| 6th man | Carlik Jones | Guard | PAR | 16.5 | 0.0 | T1 | 19.94 | 33.72 | 22 | 28 min proj (starter, last 27), 0.65 PIR/min over 17 g · T1 @ IST (DvP +0.7, win 43%) → 19.8 |
-| Bench (50%) | Moses Wright | Center | MIL | 16.4 | +0.2 | T2 | 22.1 | 36.67 | 28 | 27 min proj (starter, last 28), 0.76 PIR/min over 16 g · T2 @ BES (DvP -0.2, win 50%) → 21.9 |
-| Bench (50%) | Oscar Da Silva | Forward | BAY | 7.9 | -0.2 | T1 | 6.78 | 17.01 | 1 | 12 min proj (bench, last 2), 0.47 PIR/min over 15 g · T1 @ MAD (DvP -0.6, win 16%) → 6.8 |
-| Bench (50%) | Vanja Marinkovic | Guard | PAR | 4.2 | 0.0 | T1 | 5.22 | 11.97 | 2 | 20 min proj (starter, last 26), 0.33 PIR/min over 7 g · T1 @ IST (DvP +0.7, win 43%) → 5.2 |
-| Bench (50%) | Justin Minaya | Forward | BAR | 6.5 | -0.4 | T2 | 0.0 | 0.0 | 0 | 22 min proj (bench, last 23), 0.38 PIR/min over 13 g · T2 @ BAS (DvP -1.4, win 51%) → 0.0 · ⚠ OUT (injured) |
-| Coach | Alex Mumbru | Head Coach | VIR | 4.7 | 0.0 | T1 | 12.67 | 29.16 | 2 | vs ASV: margin +10, win 80% → EV +12.7 |
-
-## Pending squad on the platform (4 trade(s) made, reversible), best lineup
-| slot | name | pos | team | price | Δprice | nights | exp pts | p90 | top100 own% | justification |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Starter | Aliou Diarra | Center | VIR | 13.2 | +0.1 | T1 | 22.12 | 31.47 | 16 | 19 min proj (bench, last 19), 0.89 PIR/min over 17 g · T1 vs ASV (DvP +3.9, win 80%) → 22.0 |
-| Starter | **Theo Maledon** (C) | Guard | RMB | 14.0 | 0.0 | T1 | 21.92 | 35.18 | 0 | 21 min proj (starter, last 23), 0.86 PIR/min over 14 g · T1 vs MUN (DvP +5.1, win 84%) → 21.9 |
-| Starter | Carlik Jones | Guard | PAR | 16.5 | 0.0 | T1 | 19.94 | 33.72 | 22 | 28 min proj (starter, last 27), 0.65 PIR/min over 17 g · T1 @ IST (DvP +0.7, win 43%) → 19.8 |
-| Starter | Azuolas Tubelis | Forward | ZAL | 13.3 | -0.1 | T1 | 15.92 | 25.4 | 14 | 23 min proj (starter, last 21), 0.63 PIR/min over 17 g · T1 @ TEL (DvP +3.7, win 59%) → 15.8 |
-| Starter | Andres Feliz | Guard | RMB | 9.5 | 0.0 | T1 | 14.28 | 27.0 | 21 | 23 min proj (starter, last 20), 0.50 PIR/min over 17 g · T1 vs MUN (DvP +5.1, win 84%) → 14.2 |
-| 6th man | Marius Grigonis | Forward | ZAL | 7.7 | +0.1 | T1 | 11.88 | 21.46 | 2 | 19 min proj (starter, last 21), 0.53 PIR/min over 17 g · T1 @ TEL (DvP +3.7, win 59%) → 11.9 |
-| Bench (50%) | Moses Wright | Center | MIL | 16.4 | +0.2 | T2 | 22.1 | 36.67 | 28 | 27 min proj (starter, last 28), 0.76 PIR/min over 16 g · T2 @ BES (DvP -0.2, win 50%) → 21.9 |
-| Bench (50%) | Cory Joseph | Guard | OLY | 7.1 | +0.2 | T1 | 10.1 | 21.22 | 2 | 25 min proj (starter, last 26), 0.35 PIR/min over 16 g · T1 @ PRS (DvP +3.2, win 63%) → 10.1 |
-| Bench (50%) | Joel Parra | Forward | BAR | 7.9 | 0.0 | T2 | 9.5 | 20.45 | 5 | 24 min proj (starter, last 23), 0.41 PIR/min over 15 g · T2 @ BAS (DvP -1.4, win 51%) → 9.5 |
-| Bench (50%) | Gabriele Procida | Forward | RMB | 5.9 | 0.0 | T1 | 8.13 | 18.61 | 9 | 17 min proj (bench, last 25), 0.49 PIR/min over 14 g · T1 vs MUN (DvP +0.6, win 84%) → 8.1 |
-| Coach | Alex Mumbru | Head Coach | VIR | 4.7 | 0.0 | T1 | 12.67 | 29.16 | 2 | vs ASV: margin +10, win 80% → EV +12.7 |
+| Starter | **Moses Wright** (C) | Center | MIL | 17.1 | +0.1 | T2 | 21.7 | 36.54 | 28 | 28 min proj (starter, last 31), 0.79 PIR/min over 17 g · T2 @ IST (DvP -2.4, win 42%) → 21.5 |
+| Starter | Theo Maledon | Guard | RMB | 14.9 | -0.2 | T1 | 20.97 | 34.37 | 25 | 21 min proj (starter, last 23), 0.86 PIR/min over 14 g · T1 vs PAM (DvP +0.3, win 69%) → 20.8 |
+| Starter | Carlik Jones | Guard | PAR | 16.4 | -0.2 | T2 | 17.97 | 31.74 | 20 | 28 min proj (starter, last 27), 0.65 PIR/min over 17 g · T2 @ OLY (DvP -3.4, win 20%) → 17.8 |
+| Starter | Aliou Diarra | Center | VIR | 13.5 | -0.3 | T2 | 16.72 | 26.11 | 23 | 19 min proj (bench, last 19), 0.89 PIR/min over 17 g · T2 @ BAR (DvP -2.4, win 31%) → 16.6 |
+| Starter | Azuolas Tubelis | Forward | ZAL | 13.6 | -0.3 | T1 | 13.63 | 23.15 | 21 | 23 min proj (starter, last 21), 0.63 PIR/min over 17 g · T1 @ HTA (DvP -3.1, win 45%) → 13.5 |
+| 6th man | Andres Feliz | Guard | RMB | 9.5 | -0.1 | T1 | 12.96 | 25.61 | 7 | 23 min proj (starter, last 20), 0.50 PIR/min over 17 g · T1 vs PAM (DvP +0.3, win 69%) → 12.9 |
+| Bench (50%) | Joel Parra | Forward | BAR | 8.4 | +0.2 | T2 | 12.71 | 23.98 | 5 | 25 min proj (starter, last 25), 0.44 PIR/min over 16 g · T2 vs VIR (DvP +2.0, win 69%) → 12.7 |
+| Bench (50%) | Marius Grigonis | Forward | ZAL | 8.2 | -0.1 | T1 | 9.85 | 19.43 | 2 | 19 min proj (starter, last 21), 0.53 PIR/min over 17 g · T1 @ HTA (DvP -3.1, win 45%) → 9.8 |
+| Bench (50%) | Gabriele Procida | Forward | RMB | 5.8 | 0.0 | T1 | 8.11 | 18.6 | 10 | 17 min proj (bench, last 25), 0.49 PIR/min over 14 g · T1 vs PAM (DvP +0.5, win 69%) → 8.1 |
+| Bench (50%) | Cory Joseph | Guard | OLY | 6.8 | +0.1 | T2 | 7.85 | 18.98 | 1 | 25 min proj (starter, last 26), 0.35 PIR/min over 16 g · T2 vs PAR (DvP -4.9, win 80%) → 7.9 |
+| Coach | Alex Mumbru | Head Coach | VIR | 5.1 | 0.0 | T2 | -3.07 | 13.53 | 18 | @ BAR: margin -7, win 31% → EV -3.1 |
 
 ## Defence vs position (this season, shrunk to league mean; +PIR = concedes more)
 ```
-Guard    leak PIR to: MUN (+5.1, n=17), ASV (+4.0, n=17), PRS (+3.2, n=17), BES (+3.1, n=16)
-         stifle:      OLY (-3.3, n=17), ULK (-4.6, n=17), PAR (-5.0, n=17), PAN (-7.4, n=16)
-Forward  leak PIR to: ASV (+6.5, n=17), TEL (+3.7, n=17), RED (+3.0, n=16), ZAL (+2.7, n=17)
-         stifle:      IST (-3.2, n=17), OLY (-3.4, n=17), ULK (-4.2, n=17), DUB (-4.9, n=17)
-Center   leak PIR to: MUN (+5.1, n=17), BAS (+3.9, n=16), ASV (+3.9, n=17), PRS (+2.7, n=17)
-         stifle:      BAR (-1.9, n=16), IST (-2.6, n=16), ZAL (-3.0, n=17), OLY (-3.5, n=17)
+Guard    leak PIR to: MUN (+5.0, n=17), ASV (+3.9, n=17), BES (+3.7, n=17), PRS (+3.2, n=17)
+         stifle:      OLY (-3.4, n=17), ULK (-4.7, n=17), PAR (-4.9, n=17), PAN (-5.9, n=17)
+Forward  leak PIR to: ASV (+6.5, n=17), TEL (+3.7, n=17), ZAL (+2.7, n=17), RED (+2.5, n=17)
+         stifle:      IST (-3.2, n=17), OLY (-3.3, n=17), ULK (-4.2, n=17), DUB (-5.0, n=17)
+Center   leak PIR to: MUN (+5.2, n=17), ASV (+3.8, n=17), BAS (+3.4, n=17), PRS (+2.7, n=17)
+         stifle:      BAR (-2.4, n=17), IST (-2.4, n=16), ZAL (-2.8, n=17), OLY (-3.5, n=17)
 ```
 
 ## Top value outside the squad (exp pts per credit, players with a game this matchday)
-- Guard: Kamar Baldwin MTA 6.2 → 9.38 (top100 0%); Evan Fournier OLY 11.4 → 16.77 (top100 14%); Wendell Moore VIR 9.8 → 13.78 (top100 0%); Devon Hall MIL 9.2 → 12.76 (top100 0%); Facundo Campazzo RMB 12.3 → 17.06 (top100 0%)
-- Forward: Awudu Abass VIR 4.5 → 7.93 (top100 2%); Tyson Ward OLY 8.9 → 12.74 (top100 1%); Dustin Sleva ZAL 6.6 → 9.35 (top100 1%); Mbaye Ndiaye OLY 8.5 → 11.69 (top100 0%); Kessler Edwards VIR 8.4 → 11.15 (top100 0%)
-- Center: Aleksander Balcerowski BAR 8.2 → 13.0 (top100 0%); Zacharie Perrin KBA 9.9 → 14.99 (top100 4%); Mouhamet Diouf VIR 9.1 → 13.41 (top100 2%); Damian Jones RMB 7.5 → 10.6 (top100 0%); Walter Tavares RMB 14.6 → 19.7 (top100 0%)
+- Guard: Tyson Carter CZV 9.2 → 13.83 (top100 2%); Dario Brizuela BAR 6.5 → 9.24 (top100 0%); Matteo Spagnolo KBA 5.2 → 7.38 (top100 0%); Kobi Simmons KBA 9.6 → 13.47 (top100 3%); Devon Hall MIL 9.5 → 12.73 (top100 0%)
+- Forward: Olivier Nkamhoua BAR 7.1 → 10.75 (top100 1%); Ish Wainright HTA 6.3 → 9.18 (top100 0%); Tyson Ward OLY 8.9 → 12.34 (top100 3%); Mbaye Ndiaye OLY 8.6 → 11.46 (top100 7%); Will Clyburn FBT 11.9 → 15.68 (top100 2%)
+- Center: Zacharie Perrin KBA 9.8 → 16.09 (top100 3%); Kenan Kamenjas KBA 7.2 → 11.04 (top100 1%); Mouhamed Faye PBB 9.2 → 13.66 (top100 0%); Allan Dokossi PBB 9.6 → 12.66 (top100 0%); Neal Sako VBC 10.5 → 13.31 (top100 0%)
 
 ## Blocked by the availability gate (not buyable this matchday)
 - none with a projection of 8+ points (injured / doubtful players are excluded and listed under Flags)
@@ -99,10 +82,10 @@ _Positive = switching the rule off would add expected points this matchday. Anyt
 | rule | Δ exp pts | would swap out | would bring in |
 |---|---|---|---|
 | availability gate (games / chance to play) | +0.0 | — | — |
-| trade hurdle | +0.0 | — | — |
+| trade hurdle | -1.8 | Carlik Jones, Gabriele Procida, Olivier Nkamhoua, Saras Jasikevicius, Will Clyburn | Georgios Bartzokas, Marius Grigonis, Shavon Shields, Tyson Carter, Tyson Ward |
 | club cap penalty (>3 per club) | +0.0 | — | — |
 | bench price floor penalty | +0.0 | — | — |
-| night balance | +0.0 | — | — |
+| night balance | -2.3 | Andres Feliz, Olivier Nkamhoua, Will Clyburn | Evan Fournier, Marius Grigonis, Tyson Ward |
 | 3-matchday horizon (this matchday only) | +0.0 | — | — |
 
 ## Flags
@@ -111,8 +94,8 @@ _Positive = switching the rule off would add expected points this matchday. Anyt
 ## Assumptions still to confirm
 - Coach: win by 21+ set to +25 (user-provided; not yet observed in API data).
 - Starting five constrained to 1–3 players per position (covers the platform's formations).
-- Market term: price model: Δprice = -0.004 + 0.0289 × (pts − avg) · R² 0.731 · n 3246 · MD 8→17; a player's expected move over the horizon is that slope × (projection − season average), decayed ×0.9 per matchday, valued at μ = 0.0 expected points per credit (frontier ≈ 0.95 pts/credit/matchday, re-spent every remaining round). Δprice column = expected credits over the horizon.
+- Market term: price model: Δprice = -0.003 + 0.0289 × (pts − avg) · R² 0.73 · n 3609 · MD 8→18; a player's expected move over the horizon is that slope × (projection − season average), decayed ×0.9 per matchday, valued at μ = 0.0 expected points per credit (frontier ≈ 0.95 pts/credit/matchday, re-spent every remaining round). Δprice column = expected credits over the horizon.
 - Elite-consensus tilt: expected points scaled by up to +4% at 100% top-100 ownership (raw model value kept as md_pts_model).
 - Soft rules from the top-100 study: 3 points penalty per player above 3 from one club; 0.5 point per credit for bench players under 6.0.
-- Trade discipline: each incoming player must clear 2.0 pts + 0.00×sd; no trade-ins with < 3 season games (unless ≥ 2 games and ≥ 20 projected minutes) or < 70% to play (objective discount on this squad: 8.0; not deducted from the expected points).
+- Trade discipline: each incoming player must clear 2.0 pts + 0.00×sd; no trade-ins with < 3 season games (unless ≥ 2 games and ≥ 20 projected minutes) or < 70% to play (objective discount on this squad: 6.0; not deducted from the expected points).
 - Optimiser status: Optimal / Optimal.

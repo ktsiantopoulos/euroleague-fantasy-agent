@@ -1,0 +1,44 @@
+{
+ "matchday": {
+  "id": 1544,
+  "number": 17
+ },
+ "round": {
+  "id": 2560,
+  "number": 1
+ },
+ "match": {
+  "id": 12085,
+  "status": "played",
+  "ot": false,
+  "started_at": "2026-12-15T17:00:00.000000Z",
+  "home_team": {
+   "id": 148,
+   "name": "Maccabi Rapyd Tel Aviv",
+   "abbreviation": "MTA",
+   "score": 77
+  },
+  "away_team": {
+   "id": 155,
+   "name": "Zalgiris Kaunas",
+   "abbreviation": "ZAL",
+   "score": 93
+  }
+ },
+ "fantasy_pts": -1,
+ "stats_items": [
+  {
+   "id": 194,
+   "name": "stl",
+   "value": 1,
+   "fantasy_pts": 1
+  },
+  {
+   "id": 199,
+   "name": "pf",
+   "value": 2,
+   "fantasy_pts": -2
+  }
+ ],
+ "label": "opponent"
+}

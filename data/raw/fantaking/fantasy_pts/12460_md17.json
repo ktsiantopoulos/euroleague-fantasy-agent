@@ -1,0 +1,62 @@
+{
+ "matchday": {
+  "id": 1544,
+  "number": 17
+ },
+ "round": {
+  "id": 2561,
+  "number": 2
+ },
+ "match": {
+  "id": 12091,
+  "status": "played",
+  "ot": false,
+  "started_at": "2026-12-16T17:00:00.000000Z",
+  "home_team": {
+   "id": 158,
+   "name": "Besiktas Fuzul Istanbul",
+   "abbreviation": "BJK",
+   "score": 77
+  },
+  "away_team": {
+   "id": 145,
+   "name": "Armani Olimpia Milan",
+   "abbreviation": "MIL",
+   "score": 84
+  }
+ },
+ "fantasy_pts": 13,
+ "stats_items": [
+  {
+   "id": 191,
+   "name": "pts",
+   "value": 12,
+   "fantasy_pts": 12
+  },
+  {
+   "id": 192,
+   "name": "reb",
+   "value": 3,
+   "fantasy_pts": 3
+  },
+  {
+   "id": 198,
+   "name": "fd",
+   "value": 2,
+   "fantasy_pts": 2
+  },
+  {
+   "id": 199,
+   "name": "pf",
+   "value": 1,
+   "fantasy_pts": -1
+  },
+  {
+   "id": 200,
+   "name": "fg_missed",
+   "value": 3,
+   "fantasy_pts": -3
+  }
+ ],
+ "label": "opponent"
+}

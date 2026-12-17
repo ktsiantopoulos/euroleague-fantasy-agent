@@ -1,12 +1,13 @@
-## run reason: pre-deadline (4.7h)  (deadline 2026-12-16T16:59:00+00:00, 4.66 h away)
+## run reason: manual  (deadline 2026-12-16T16:59:00+00:00, -13.24 h away)
 ## pull-official
-E2026: 167 games played, 7 box scores fetched now
+E2026: 170 games played, 3 box scores fetched now
 
 ## pull-platform
+  ! platform still reports MD 17 (all games played) - rolled over to MD 18, deadline 2026-12-17 17:59 UTC from the schedule
 pulled -> 
 /home/runner/work/euroleague-fantasy-agent/euroleague-fantasy-agent/data/raw/fan
-taking/md_17
-team: UnderTakers86  credits: 117  trades used: 4/4
+taking/md_18
+team: UnderTakers86  credits: 120.1  trades used: 0/4
 
 ## pull-external
   fantasyedge: 365 players, 15 columns kept
@@ -15,7 +16,7 @@ price base: fantasyedge 240, top100_md1 122, first_seen 12
 ## build
         games  rows  mismatches
 season                         
-E2026     167  3997           0
+E2026     170  4068           0
 teams mapped: 20; needs attention: 0
 method
 surname+team    318
@@ -23,14 +24,14 @@ UNMATCHED        27
 coach            20
 team context: 20 clubs · usage: 310 players · FDR: 20 clubs x next 5
 price base: fantasyedge 240, top100_md1 122, first_seen 12
-matchdays: 38 (one per round) · current MD 17 = R17, nights T1=2026-12-15, 
-T2=2026-12-16
+matchdays: 38 (one per round) · current MD 18 = R18, nights T1=2026-12-17, 
+T2=2026-12-18
 
 ## reconcile
-player-games compared: 5742
-exact matches: 3719 (64.8%)
-  no_boxscore_row: 1148
-  no_player: 820
+player-games compared: 6106
+exact matches: 3953 (64.7%)
+  no_boxscore_row: 1230
+  no_player: 868
   MISMATCH: 55
 
 first mismatches:
@@ -88,21 +89,23 @@ corr 0.533 · above p90 8% / below p10 5% (target 10% each)
 corr 0.575 · above p90 7% / below p10 8% (target 10% each)
 - MD16: 316 players · MAE 4.74 (platform avg_pts baseline 5.51) · bias +0.41 · 
 corr 0.615 · above p90 8% / below p10 6% (target 10% each)
+- MD17: 316 players · MAE 4.99 (platform avg_pts baseline 5.83) · bias +0.81 · 
+corr 0.585 · above p90 11% / below p10 10% (target 10% each)
 
 ## Bias by segment (mean projected − actual; positive = we over-project)
-- position: Center -0.5 (n=532), Forward +0.7 (n=966), Guard +0.4 (n=1253)
-- projected minutes: <10 +0.6 (n=562), 10-20 +0.3 (n=1342), 20-30 +0.4 (n=720), 
+- position: Center -0.4 (n=596), Forward +0.8 (n=1077), Guard +0.4 (n=1394)
+- projected minutes: <10 +0.6 (n=631), 10-20 +0.3 (n=1480), 20-30 +0.4 (n=812), 
 30+ +10.6 (n=1)
-- price: ≤6 +0.9 (n=759), 6-9 +0.1 (n=1073), 9-13 +0.5 (n=687), 13+ -0.6 (n=232)
-- availability: doubtful +0.2 (n=273), fit +0.4 (n=2478)
+- price: ≤6 +0.8 (n=863), 6-9 +0.3 (n=1182), 9-13 +0.5 (n=763), 13+ -0.5 (n=259)
+- availability: doubtful +0.1 (n=313), fit +0.5 (n=2754)
 
 ## Biggest misses
 - under-projected: Lonnie Walker IV (0→40), Antonio Blakeney (9→38), Moses 
 Wright (11→40), Austin Wiley (7→35), Cory Joseph (7→34)
-- over-projected: Elijah Bryant (19→-6), Johannes Thiemann (16→-5), Sasha 
-Vezenkov (21→0), Justinian Jessup (10→-9), Duane Washington (15→-2)
+- over-projected: Elijah Bryant (19→-6), Sasha Vezenkov (22→0), Johannes 
+Thiemann (16→-5), Yam Madar (16→-5), Sasha Vezenkov (21→0)
 
-## Coaches: MAE 10.6, bias +0.0 (n=179)
+## Coaches: MAE 10.7, bias -0.0 (n=199)
 
 ## scorecard
 # Decision scorecard
@@ -128,17 +131,19 @@ trades (actual) | trades: agent / you | hindsight | regret | captain regret |
 -16.6 | 245.85 | 136.8 | 11.0 (Sasha Vezenkov) |
 | 16 | 158.9 ± 33.2 | 208.5 | +1.49 | 201.5 | 204.6 (+3.1) | 176.05 | +25.4 / 
 +32.4 | 269.05 | 60.6 | 0.0 (Moses Wright) |
+| 17 | 174.7 ± 33.8 | 228.2 | +1.58 | 208.35 | 208.35 (same) | 173.2 | +35.2 / 
++55.0 | 269.6 | 41.5 | 2.7 (Moses Wright) |
 
-Mean z +0.15 (0 = unbiased; |z| > 2 on a matchday is a miss worth reading) · 
-mean regret 104.2 · cumulative trade value agent +93.9 / you +80.5
+Mean z +0.29 (0 = unbiased; |z| > 2 on a matchday is a miss worth reading) · 
+mean regret 98.0 · cumulative trade value agent +129.1 / you +135.5
 Market variant vs recommendation (matchdays where they differed): 3/6 wins, 
 cumulative +2.2 pts · raise MU_PRICE only once this is consistently positive.
 
 ## trade backtest
 # Trade-discipline replay
 
-Matchdays: 8, 9, 10, 11, 12, 13, 14, 15, 16 · realised gain = recommended squad 
-minus no-trade squad, both on actual points
+Matchdays: 8, 9, 10, 11, 12, 13, 14, 15, 16, 17 · realised gain = recommended 
+squad minus no-trade squad, both on actual points
 
 | setting | MD | trades | predicted gain | realised gain |
 |---|---|---|---|---|
@@ -150,27 +155,42 @@ minus no-trade squad, both on actual points
 
 ## learn
 learn: train R4-R15, hold-out R16, R17
-- new core: hold-out MAE R16 6.04, R17 6.02 vs current 6.04, 6.02 (gain +0.00)
+- new core: hold-out MAE R16 6.05, R17 6.27 vs current 6.05, 6.27 (gain +0.00)
 → kept current core
-- kept bias layer (9 segment(s)): hold-out mean |bias| 0.41 → 0.36, RMSE -0.018
-→ ADOPTED tier layer (3 segment(s)): hold-out segment |bias| R16 1.15 → 1.02, 
-R17 1.51 → 1.31, RMSE -0.023
-- sd scale kept at 1.072 (hold-out 80% band 84%; candidate ×1.063 → 84%)
+- kept bias layer (9 segment(s)): hold-out mean |bias| 0.29 → 0.24, RMSE -0.028
+- kept tier layer (3 segment(s)): hold-out segment |bias| R16 1.08 → 1.08, R17 
+1.15 → 1.15, RMSE +0.000
+- sd scale kept at 1.072 (hold-out 80% band 83%; candidate ×1.063 → 83%)
 health: no drift flags
+
+## top-100
+top-100: 373 roster previews fetched now
+# Top-348 managers — matchdays 1–17
+
+## Ownership in the top 348, matchday 17
+
+| player | pos | club | price | top own% | global% | captain # |
+|---|---|---|---|---|---|---|
+| Moses Wright | C | MIL | 16.4 | 28 | 25 | 47 |
+| Theo Maledon | G | RMB | 14.0 | 25 | 20 | 48 |
+| Aliou Diarra | C | VIR | 13.2 | 23 | 36 | 4 |
+| Azuolas Tubelis | F | ZAL | 13.3 | 21 | 27 | 0 |
+| Carlik Jones | G | PAR | 16.5 | 20 | 35 | 0 |
+| Alex Mumbru | H | VIR | 4.7 | 18 | 21 | 0 |
 
 ## backtest
              subset    n  mae_model  corr_model  mae_base_mean  corr_base_mean  
 mae_base_last3  corr_base_last3
-all dressed players 3215       5.47       0.464           5.62           0.441  
-5.94            0.395
-projected >= 15 min 1900       6.15       0.345           6.32           0.329  
-6.79            0.264
-   >= 3 prior games 3047       5.49       0.465           5.62           0.444  
-5.96            0.394
+all dressed players 3286       5.48       0.466           5.62           0.442  
+5.95            0.396
+projected >= 15 min 1944       6.17       0.347           6.34           0.330  
+6.80            0.266
+   >= 3 prior games 3115       5.51       0.466           5.63           0.445  
+5.97            0.395
 
 ## recommend
 - Trade discipline: each incoming player must clear 2.0 pts + 0.00×sd; no 
 trade-ins with < 3 season games (unless ≥ 2 games and ≥ 20 projected minutes) or
-< 70% to play (objective discount on this squad: 8.0; not deducted from the 
+< 70% to play (objective discount on this squad: 6.0; not deducted from the 
 expected points).
 - Optimiser status: Optimal / Optimal.

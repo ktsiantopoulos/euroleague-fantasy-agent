@@ -1,0 +1,395 @@
+{
+ "matchday": 18,
+ "frozen_utc": "2026-12-17T06:25:38Z",
+ "lock_utc": "2026-12-17T17:59:00Z",
+ "budget": 120.1,
+ "trades_left": 4,
+ "baseline_ids": [
+  "3791",
+  "3843",
+  "3850",
+  "3851",
+  "3916",
+  "3918",
+  "3964",
+  "3973",
+  "7221",
+  "7424",
+  "8993"
+ ],
+ "hold": {
+  "expected": 141.8,
+  "captain": "Moses Wright",
+  "squad": [
+   {
+    "platform_id": "3843",
+    "name": "Moses Wright",
+    "pos": "Center",
+    "role": "starter",
+    "captain": true,
+    "md_pts": 21.7,
+    "md_sd": 11.46
+   },
+   {
+    "platform_id": "3850",
+    "name": "Theo Maledon",
+    "pos": "Guard",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 20.97,
+    "md_sd": 10.35
+   },
+   {
+    "platform_id": "3791",
+    "name": "Carlik Jones",
+    "pos": "Guard",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 17.97,
+    "md_sd": 10.66
+   },
+   {
+    "platform_id": "7424",
+    "name": "Aliou Diarra",
+    "pos": "Center",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 16.72,
+    "md_sd": 7.25
+   },
+   {
+    "platform_id": "7221",
+    "name": "Azuolas Tubelis",
+    "pos": "Forward",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 13.63,
+    "md_sd": 7.36
+   },
+   {
+    "platform_id": "3851",
+    "name": "Andres Feliz",
+    "pos": "Guard",
+    "role": "sixth",
+    "captain": false,
+    "md_pts": 12.96,
+    "md_sd": 9.85
+   },
+   {
+    "platform_id": "3973",
+    "name": "Joel Parra",
+    "pos": "Forward",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 12.71,
+    "md_sd": 8.78
+   },
+   {
+    "platform_id": "3918",
+    "name": "Marius Grigonis",
+    "pos": "Forward",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 9.85,
+    "md_sd": 7.47
+   },
+   {
+    "platform_id": "3916",
+    "name": "Gabriele Procida",
+    "pos": "Forward",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 8.11,
+    "md_sd": 8.15
+   },
+   {
+    "platform_id": "8993",
+    "name": "Cory Joseph",
+    "pos": "Guard",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 7.85,
+    "md_sd": 8.67
+   },
+   {
+    "platform_id": "3964",
+    "name": "Alex Mumbru",
+    "pos": "Head Coach",
+    "role": "coach",
+    "captain": false,
+    "md_pts": -3.07,
+    "md_sd": 12.86
+   }
+  ]
+ },
+ "best": {
+  "expected": 161.1,
+  "captain": "Moses Wright",
+  "squad": [
+   {
+    "platform_id": "3843",
+    "name": "Moses Wright",
+    "pos": "Center",
+    "role": "starter",
+    "captain": true,
+    "md_pts": 21.7,
+    "md_sd": 11.46
+   },
+   {
+    "platform_id": "3850",
+    "name": "Theo Maledon",
+    "pos": "Guard",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 20.97,
+    "md_sd": 10.35
+   },
+   {
+    "platform_id": "3791",
+    "name": "Carlik Jones",
+    "pos": "Guard",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 17.97,
+    "md_sd": 10.66
+   },
+   {
+    "platform_id": "7424",
+    "name": "Aliou Diarra",
+    "pos": "Center",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 16.72,
+    "md_sd": 7.25
+   },
+   {
+    "platform_id": "3777",
+    "name": "Will Clyburn",
+    "pos": "Forward",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 15.68,
+    "md_sd": 7.43
+   },
+   {
+    "platform_id": "3851",
+    "name": "Andres Feliz",
+    "pos": "Guard",
+    "role": "sixth",
+    "captain": false,
+    "md_pts": 12.96,
+    "md_sd": 9.85
+   },
+   {
+    "platform_id": "3973",
+    "name": "Joel Parra",
+    "pos": "Forward",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 12.71,
+    "md_sd": 8.78
+   },
+   {
+    "platform_id": "11502",
+    "name": "Olivier Nkamhoua",
+    "pos": "Forward",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 10.75,
+    "md_sd": 5.68
+   },
+   {
+    "platform_id": "3916",
+    "name": "Gabriele Procida",
+    "pos": "Forward",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 8.11,
+    "md_sd": 8.15
+   },
+   {
+    "platform_id": "8993",
+    "name": "Cory Joseph",
+    "pos": "Guard",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 7.85,
+    "md_sd": 8.67
+   },
+   {
+    "platform_id": "3897",
+    "name": "Saras Jasikevicius",
+    "pos": "Head Coach",
+    "role": "coach",
+    "captain": false,
+    "md_pts": 13.67,
+    "md_sd": 12.86
+   }
+  ],
+  "trades_out": [
+   "Alex Mumbru",
+   "Azuolas Tubelis",
+   "Marius Grigonis"
+  ],
+  "trades_in": [
+   "Will Clyburn",
+   "Saras Jasikevicius",
+   "Olivier Nkamhoua"
+  ],
+  "price_gain": 0.15
+ },
+ "params": {
+  "w_minutes": [
+   0.1,
+   0.3,
+   0.6
+  ],
+  "rate_prior_minutes": 80.0,
+  "lam_recent": 0.3,
+  "eta_home": 0.02,
+  "gamma_dvp": 1.0,
+  "sd_prior_games": 4.0,
+  "horizon_weights": [
+   1.0,
+   0.6,
+   0.3
+  ],
+  "dnp_recent_penalty": 0.8,
+  "minutes_sample_prior": 0.5,
+  "sd_scale": 1.072,
+  "bias": {
+   "Center|10-15": 1.078,
+   "Center|15-20": 1.048,
+   "Center|<10": 1.131,
+   "Forward|10-15": 1.203,
+   "Forward|15-20": 1.069,
+   "Forward|<10": 1.284,
+   "Guard|10-15": 1.042,
+   "Guard|15-20": 1.092,
+   "Guard|<10": 1.6
+  },
+  "tier_bias": {
+   "cheap": 0.762,
+   "mid": 0.985,
+   "premium": 1.061
+  },
+  "flags": {}
+ },
+ "variant": {
+  "mu_price": 8.0,
+  "expected": 161.1,
+  "captain": "Moses Wright",
+  "squad": [
+   {
+    "platform_id": "3843",
+    "name": "Moses Wright",
+    "pos": "Center",
+    "role": "starter",
+    "captain": true,
+    "md_pts": 21.7,
+    "md_sd": 11.46
+   },
+   {
+    "platform_id": "3791",
+    "name": "Carlik Jones",
+    "pos": "Guard",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 17.97,
+    "md_sd": 10.66
+   },
+   {
+    "platform_id": "7424",
+    "name": "Aliou Diarra",
+    "pos": "Center",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 16.72,
+    "md_sd": 7.25
+   },
+   {
+    "platform_id": "3777",
+    "name": "Will Clyburn",
+    "pos": "Forward",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 15.68,
+    "md_sd": 7.43
+   },
+   {
+    "platform_id": "3851",
+    "name": "Andres Feliz",
+    "pos": "Guard",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 12.96,
+    "md_sd": 9.85
+   },
+   {
+    "platform_id": "3850",
+    "name": "Theo Maledon",
+    "pos": "Guard",
+    "role": "sixth",
+    "captain": false,
+    "md_pts": 20.97,
+    "md_sd": 10.35
+   },
+   {
+    "platform_id": "3973",
+    "name": "Joel Parra",
+    "pos": "Forward",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 12.71,
+    "md_sd": 8.78
+   },
+   {
+    "platform_id": "11502",
+    "name": "Olivier Nkamhoua",
+    "pos": "Forward",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 10.75,
+    "md_sd": 5.68
+   },
+   {
+    "platform_id": "3916",
+    "name": "Gabriele Procida",
+    "pos": "Forward",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 8.11,
+    "md_sd": 8.15
+   },
+   {
+    "platform_id": "8993",
+    "name": "Cory Joseph",
+    "pos": "Guard",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 7.85,
+    "md_sd": 8.67
+   },
+   {
+    "platform_id": "3897",
+    "name": "Saras Jasikevicius",
+    "pos": "Head Coach",
+    "role": "coach",
+    "captain": false,
+    "md_pts": 13.67,
+    "md_sd": 12.86
+   }
+  ],
+  "trades_out": [
+   "Alex Mumbru",
+   "Azuolas Tubelis",
+   "Marius Grigonis"
+  ],
+  "trades_in": [
+   "Will Clyburn",
+   "Saras Jasikevicius",
+   "Olivier Nkamhoua"
+  ],
+  "price_gain": 0.15
+ }
+}
