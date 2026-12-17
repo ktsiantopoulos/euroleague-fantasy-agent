@@ -13,6 +13,7 @@ from elfa.config import PROCESSED, RAW, ROOT
 from elfa.features.dvp import attach_positions, compute_dvp, dvp_summary
 from elfa.features.mapping import load_latest_market
 from elfa.features.matchdays import matchday_turns
+from elfa.features.trade_windows import FULL_HORIZON, horizon_length, next_window
 from elfa.ingest.odds import fetch_odds, odds_dir
 from elfa.model.baseline import changes_between, trade_baseline
 from elfa.model.inround import simulate
@@ -30,7 +31,6 @@ from elfa.model.teams import (
 from elfa.optimise import lineup as L
 
 ELITE_TILT = 0.04   # 4% at 100% top-100 ownership
-HORIZON_TXT = "3 matchdays"
 
 
 def _fmt_squad(sq: pd.DataFrame) -> str:
@@ -117,12 +117,12 @@ def _blocked_lines(proj: pd.DataFrame, best) -> list[str]:
     return [f"- {r.name} ({r.pos[0]}, {r.team}, {r.quotation} cr): {r.md_pts} pts projected — {r.reason}" for r in b.head(8).itertuples()]
 
 
-def _fmt_variant(best, variant, vdiff: dict, mu_mkt: float) -> str:
+def _fmt_variant(best, variant, vdiff: dict, mu_mkt: float, horizon_txt: str = "3 matchdays") -> str:
     rows = [
         "| | Recommendation (μ = 0) | Market variant |",
         "|---|---|---|",
         f"| Expected pts | {best.expected_md_pts} | {variant.expected_md_pts} ({vdiff['d_pts']:+.1f}) |",
-        f"| Expected Δbudget, {HORIZON_TXT} | {best.price_gain:+.1f} | {variant.price_gain:+.1f} ({vdiff['d_price']:+.1f}) |",
+        f"| Expected Δbudget, {horizon_txt} | {best.price_gain:+.1f} | {variant.price_gain:+.1f} ({vdiff['d_price']:+.1f}) |",
         f"| Trades used | {len(best.trades_in)} | {len(variant.trades_in)} |",
         f"| Captain / coach | {best.captain} / {best.coach} | {variant.captain} / {variant.coach} |",
     ]
@@ -186,7 +186,14 @@ def recommend(horizon_rounds: tuple[int, int, int] | None = None, mu_price: floa
     start_next = (first[-1].round + 1) if first else None
     second = upcoming_rounds(schedule, 1, start_next) if start_next else []
     third = upcoming_rounds(schedule, 1, start_next + 1) if start_next else []
-    horizon = [first, second, third]
+    # stop the horizon at the next unlimited-trade window: later value can be bought for free there
+    cur_round = first[-1].round if first else md_number
+    n_horizon = horizon_length(cur_round)
+    window = next_window(cur_round)
+    horizon = [first, second, third][:n_horizon]
+    horizon_txt = f"{n_horizon} matchday{'s' if n_horizon != 1 else ''}"
+    if n_horizon < FULL_HORIZON:
+        print(f"  unlimited trade window after R{window[0]} ({window[1]}): horizon cut to {horizon_txt}")
     turns = turns_from_market(market, team_map)
     n_turns = int(cfg["current_matchday"].get("num_rounds") or 0)
     if n_turns and turns and max(turns.values()) != n_turns:
@@ -208,7 +215,7 @@ def recommend(horizon_rounds: tuple[int, int, int] | None = None, mu_price: floa
     proj["md_p90"] = (proj.md_p90 * tilt).round(2)
     # market: expected price move over the horizon from (projection - season average), refit on the price log each run
     price_model = fit_price_model()
-    epc = expected_price_change(proj, price_model)
+    epc = expected_price_change(proj, price_model, horizon_mds=n_horizon)
     proj["dprice"] = proj.platform_id.map(epc).fillna(0.0)
     mu = L.MU_PRICE if mu_price is None else float(mu_price)
     print(f"  {price_model_summary(price_model)} · μ = {mu:.1f} pts/credit")
@@ -265,6 +272,9 @@ def recommend(horizon_rounds: tuple[int, int, int] | None = None, mu_price: floa
     ] + _stale_warning(md_number, first, cfg) + [
         "",
         "## Decision",
+    ] + ([(f"- **Unlimited trade window after R{window[0]} ({window[1]}):** planning horizon cut to {horizon_txt} — "
+           "future-round value is free to pick up in the window, so only this round's points count.")]
+         if n_horizon < FULL_HORIZON else []) + [
         f"- Game nights: {nights_txt}. Bench players with later nights are swap options; captain can move to a not-yet-played starter.",
         f"- {base.label.capitalize()}, best lineup: **{hold.expected_md_pts} pts** expected; in-round swaps add {plan_hold.gain:+.1f} (simulated).",
     ] + ([f"- Pending squad (your {base.pending_trades} current trade(s)), best lineup: **{pending.expected_md_pts} pts** expected "
@@ -278,7 +288,7 @@ def recommend(horizon_rounds: tuple[int, int, int] | None = None, mu_price: floa
           if (to_undo or to_add) else "- **Nothing to change on the platform** — your pending squad is already the recommendation."]
          if base.open else []) + [
         f"- Captain **{best.captain}**, coach **{best.coach}**." + (f" Kept by request: {', '.join(keep)}." if keep else ""),
-        f"- Market: recommended squad expected to move **{best.price_gain:+.1f} credits** over the next {HORIZON_TXT} "
+        f"- Market: recommended squad expected to move **{best.price_gain:+.1f} credits** over the next {horizon_txt} "
         f"(locked squad {hold.price_gain:+.1f}" + (f"; μ = {mu:.1f} pts/credit in the objective, {best.price_value:+.1f} pts" if mu else "; not in the objective") + "). "
         + (f"Market variant (μ = {mu_mkt:.0f}): {vdiff['summary']} — see below." if vdiff["differs"] else f"The market variant (μ = {mu_mkt:.0f}) picks the same squad."),
         "",
@@ -290,7 +300,7 @@ def recommend(horizon_rounds: tuple[int, int, int] | None = None, mu_price: floa
         "- Rule of thumb after each night: promote a not-yet-played bench player over a field player of the same position whose realised score is below the bench player's expectation; move the captaincy to the not-yet-played starter with the highest expectation if it beats the captain's realised total.",
         "",
         f"## Market variant (μ = {mu_mkt:.0f} pts/credit) vs the recommendation",
-        _fmt_variant(best, variant, vdiff, mu_mkt),
+        _fmt_variant(best, variant, vdiff, mu_mkt, horizon_txt),
         "",
         f"## {base.label.capitalize()}, best lineup (no trades)",
         _fmt_squad(hold.squad),
