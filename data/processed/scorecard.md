@@ -12,6 +12,7 @@
 | 15 | 160.6 ± 31.6 | 109.1 | -1.63 | 113.0 | 122.7 (+9.7) | 125.7 | -12.7 / -16.6 | 245.85 | 136.8 | 11.0 (Sasha Vezenkov) |
 | 16 | 158.9 ± 33.2 | 208.5 | +1.49 | 201.5 | 204.6 (+3.1) | 176.05 | +25.4 / +32.4 | 269.05 | 60.6 | 0.0 (Moses Wright) |
 | 17 | 174.7 ± 33.8 | 228.2 | +1.58 | 208.35 | 208.35 (same) | 173.2 | +35.2 / +55.0 | 269.6 | 41.5 | 2.7 (Moses Wright) |
+| 18 | 160.2 ± 33.3 | 193.3 | +0.99 | 208.2 | 197.6 (-10.6) | 186.1 | +22.1 / +7.2 | 269.3 | 76.0 | 2.2 (Theo Maledon) |
 
-Mean z +0.29 (0 = unbiased; |z| > 2 on a matchday is a miss worth reading) · mean regret 98.0 · cumulative trade value agent +129.1 / you +135.5
-Market variant vs recommendation (matchdays where they differed): 3/6 wins, cumulative +2.2 pts · raise MU_PRICE only once this is consistently positive.
+Mean z +0.35 (0 = unbiased; |z| > 2 on a matchday is a miss worth reading) · mean regret 96.0 · cumulative trade value agent +151.2 / you +142.7
+Market variant vs recommendation (matchdays where they differed): 3/7 wins, cumulative -8.4 pts · raise MU_PRICE only once this is consistently positive.

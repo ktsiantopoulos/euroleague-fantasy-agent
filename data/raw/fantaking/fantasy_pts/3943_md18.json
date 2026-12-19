@@ -1,0 +1,38 @@
+{
+ "matchday": {
+  "id": 1545,
+  "number": 18
+ },
+ "round": {
+  "id": 2563,
+  "number": 2
+ },
+ "match": {
+  "id": 12104,
+  "status": "played",
+  "ot": false,
+  "started_at": "2026-12-18T18:30:00.000000Z",
+  "home_team": {
+   "id": 149,
+   "name": "Olympiacos Piraeus",
+   "abbreviation": "OLY",
+   "score": 80
+  },
+  "away_team": {
+   "id": 152,
+   "name": "Partizan Mozzart Bet Belgrade",
+   "abbreviation": "PAR",
+   "score": 71
+  }
+ },
+ "fantasy_pts": -5,
+ "stats_items": [
+  {
+   "id": 206,
+   "name": "loss_1-10",
+   "value": 1,
+   "fantasy_pts": -5
+  }
+ ],
+ "label": "opponent"
+}

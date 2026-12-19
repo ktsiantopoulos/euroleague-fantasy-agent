@@ -1,6 +1,6 @@
 # Trade-discipline replay
 
-Matchdays: 8, 9, 10, 11, 12, 13, 14, 15, 16, 17 · realised gain = recommended squad minus no-trade squad, both on actual points
+Matchdays: 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18 · realised gain = recommended squad minus no-trade squad, both on actual points
 
 | setting | MD | trades | predicted gain | realised gain |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@ Matchdays: 8, 9, 10, 11, 12, 13, 14, 15, 16, 17 · realised gain = recommended s
 | current defaults | 15 | 4 | +23.2 | -12.7 |
 | current defaults | 16 | 3 | +12.3 | +25.4 |
 | current defaults | 17 | 3 | +10.3 | +35.2 |
+| current defaults | 18 | 3 | +18.6 | +22.1 |
 | no discipline | 8 | 4 | +18.1 | -2.2 |
 | no discipline | 9 | 4 | +9.6 | -3.1 |
 | no discipline | 10 | 4 | +26.9 | +45.4 |
@@ -24,16 +25,17 @@ Matchdays: 8, 9, 10, 11, 12, 13, 14, 15, 16, 17 · realised gain = recommended s
 | no discipline | 15 | 4 | +23.2 | -12.7 |
 | no discipline | 16 | 4 | +9.9 | +15.6 |
 | no discipline | 17 | 4 | +7.7 | -21.1 |
+| no discipline | 18 | 4 | +20.5 | +5.1 |
 
-Predicted trade gain overshoots realised by 1.3 pts per trade (all grid settings).
+Predicted trade gain overshoots realised by 1.4 pts per trade (all grid settings).
 
 Top grid settings by realised gain:
 
 ```
  trade_hurdle  trade_sd_penalty  min_games_in  trades  pred_gain  real_gain
-          4.0              0.00             3      30      129.3      171.9
-          4.0              0.00             1      30      127.4      164.5
-          2.0              0.25             1      31      127.8      136.2
-          2.0              0.00             1      37      142.3      128.5
-          2.0              0.00             3      37      143.3      127.8
+          4.0              0.00             3      32      146.2      181.4
+          4.0              0.00             1      32      144.3      174.0
+          2.0              0.00             1      40      160.9      150.6
+          2.0              0.00             3      40      161.9      149.9
+          2.0              0.25             1      33      144.7      145.7
 ```

@@ -1,0 +1,38 @@
+{
+ "matchday": {
+  "id": 1545,
+  "number": 18
+ },
+ "round": {
+  "id": 2563,
+  "number": 2
+ },
+ "match": {
+  "id": 12099,
+  "status": "played",
+  "ot": false,
+  "started_at": "2026-12-18T19:30:00.000000Z",
+  "home_team": {
+   "id": 144,
+   "name": "Crvena Zvezda Meridianbet Belgrade",
+   "abbreviation": "CZV",
+   "score": 113
+  },
+  "away_team": {
+   "id": 158,
+   "name": "Besiktas Fuzul Istanbul",
+   "abbreviation": "BJK",
+   "score": 73
+  }
+ },
+ "fantasy_pts": -20,
+ "stats_items": [
+  {
+   "id": 208,
+   "name": "loss_20",
+   "value": 1,
+   "fantasy_pts": -20
+  }
+ ],
+ "label": "opponent"
+}

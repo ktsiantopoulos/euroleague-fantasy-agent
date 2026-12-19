@@ -1,0 +1,38 @@
+{
+ "matchday": {
+  "id": 1545,
+  "number": 18
+ },
+ "round": {
+  "id": 2563,
+  "number": 2
+ },
+ "match": {
+  "id": 12101,
+  "status": "played",
+  "ot": false,
+  "started_at": "2026-12-18T19:30:00.000000Z",
+  "home_team": {
+   "id": 143,
+   "name": "Kosner Baskonia Vitoria-Gasteiz",
+   "abbreviation": "KBA",
+   "score": 100
+  },
+  "away_team": {
+   "id": 150,
+   "name": "Paris Basketball",
+   "abbreviation": "PBB",
+   "score": 83
+  }
+ },
+ "fantasy_pts": -10,
+ "stats_items": [
+  {
+   "id": 207,
+   "name": "loss_11-20",
+   "value": 1,
+   "fantasy_pts": -10
+  }
+ ],
+ "label": "opponent"
+}
