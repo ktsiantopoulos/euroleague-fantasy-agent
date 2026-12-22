@@ -25,6 +25,9 @@ BENCH_OPTION_WEIGHT = 1.0   # weight of the promotion option (0.5 = my conservat
 BENCH_PRICE_FLOOR = 6.0     # top-100 bench averages 7.4 credits; each credit below this costs ...
 BENCH_FLOOR_PENALTY = 0.5   # ... this many expected points. Replay MD 8-13 (frozen projections, actual points):
                             # 1.0 -> 1010.0, 0.0 -> 1009.0, 0.5 -> 1022.9 (never worse than 1.0 on any matchday)
+EXTRA_TRADE_BENCH_FLOOR_PENALTY = 0.0  # off on extra-trade matchdays (user decision 2026-12-22, R19 Maledon case): the
+                            # replay above covers 4-trade rounds only; with 11 changes the credits belong in a premium
+                            # core that 4-trade rounds cannot rebuild, and a cheap bench is fixable later.
 # Trade discipline (decision layer). MD 8-9 review: the agent's trade-ins scored 14 below projection and the
 # players it sold 32 above; across the replay grid the predicted trade gain overshot the realised one by ~6
 # points per trade (optimiser's curse). Replay (elfa.model.trade_backtest, MD 8-9 only): the availability gate
@@ -107,6 +110,17 @@ def gate_reason(n_games: int, prob_play: float, min_hat: float) -> str:
     return f"{n_games} game(s), {min_hat:.0f} min projected"
 
 
+def is_extra_trade(max_trades: int) -> bool:
+    """True when the platform grants more than STANDARD_TRADES changes this matchday."""
+    return int(max_trades) > STANDARD_TRADES
+
+
+def bench_floor_for(max_trades: int) -> float:
+    """Bench price floor penalty for a matchday: BENCH_FLOOR_PENALTY normally, EXTRA_TRADE_BENCH_FLOOR_PENALTY on
+    extra-trade matchdays."""
+    return EXTRA_TRADE_BENCH_FLOOR_PENALTY if is_extra_trade(max_trades) else BENCH_FLOOR_PENALTY
+
+
 def hurdle_for(max_trades: int) -> float:
     """Trade hurdle for a matchday: TRADE_HURDLE normally, EXTRA_TRADE_HURDLE when the platform grants more
     than STANDARD_TRADES (extra-trade matchdays, e.g. 11 changes)."""
@@ -151,6 +165,7 @@ def optimise(
     premium_price: float | None = None,
     premium_per_pos: int = 0,
     premium_total: int = 0,
+    bench_floor_penalty: float | None = None,
 ) -> Solution:
     """`future_factor` weights the points expected beyond this matchday (default FUTURE_FACTOR; 0 = this
     matchday only). The coach counts as one of the `max_trades` like any player.
@@ -164,10 +179,13 @@ def optimise(
 
     Structure (optional): with `premium_price` set, require at least `premium_per_pos` players priced at or above
     it in each of Guard/Forward/Center and/or `premium_total` such players overall (the top-100 study's
-    "stars" structure; off by default)."""
+    "stars" structure; off by default).
+
+    `bench_floor_penalty` overrides BENCH_FLOOR_PENALTY (see bench_floor_for: 0 on extra-trade matchdays)."""
     exp_price_change = exp_price_change or {}
     mu_price = MU_PRICE if mu_price is None else float(mu_price)
     ff = FUTURE_FACTOR if future_factor is None else float(future_factor)
+    bfp = BENCH_FLOOR_PENALTY if bench_floor_penalty is None else float(bench_floor_penalty)
     df = proj.copy()
     df = df[df.quotation > 0].reset_index(drop=True)
     ids = list(df.platform_id)
@@ -207,7 +225,7 @@ def optimise(
         + pulp.lpSum(x[i] * ff * fut[i] for i in ids)
         + mu_price * pulp.lpSum(x[i] * exp_price_change.get(i, 0.0) for i in ids)
         - CLUB_CAP_PENALTY * pulp.lpSum(over[cl] for cl in clubs)
-        - BENCH_FLOOR_PENALTY * pulp.lpSum(b[i] * max(BENCH_PRICE_FLOOR - q[i], 0.0) for i in players)
+        - bfp * pulp.lpSum(b[i] * max(BENCH_PRICE_FLOOR - q[i], 0.0) for i in players)
         - pulp.lpSum(x[i] * tcost[i] for i in new_ids)
     )
     for cl in clubs:
@@ -268,7 +286,7 @@ def optimise(
         return optimise(proj, budget, prev_ids, max_trades, mu_price, exp_price_change, lock_squad, keep_ids, balance=False,
                         future_factor=ff, trade_hurdle=hurdle, trade_sd_penalty=sd_pen, min_games_in=min_g,
                         min_prob_play_in=min_pp, premium_price=premium_price, premium_per_pos=premium_per_pos,
-                        premium_total=premium_total)
+                        premium_total=premium_total, bench_floor_penalty=bfp)
 
     chosen = [i for i in ids if x[i].value() and x[i].value() > 0.5]
     role = {}
@@ -308,7 +326,8 @@ def optimise(
 
 
 def rule_costs(proj: pd.DataFrame, budget: float, prev_ids: set[str], max_trades: int, base: Solution,
-               trade_hurdle: float | None = None, exp_price_change: dict[str, float] | None = None) -> list[dict]:
+               trade_hurdle: float | None = None, exp_price_change: dict[str, float] | None = None,
+               bench_floor_penalty: float | None = None, horizon_mds: int = 3) -> list[dict]:
     """What each house rule costs this matchday: re-solve with that one rule off and report the change in
     expected points and the players it swaps. A rule that hides a better squad shows up here every run,
     instead of silently (MD 14: the games gate hid Kamenjas)."""
@@ -317,8 +336,9 @@ def rule_costs(proj: pd.DataFrame, budget: float, prev_ids: set[str], max_trades
     M = sys.modules[__name__]
 
     def _solve(**kw):
-        return optimise(proj, budget, prev_ids, max_trades, mu_price=0.0, exp_price_change=exp_price_change,
-                        trade_hurdle=trade_hurdle if "trade_hurdle" not in kw else kw.pop("trade_hurdle"), **kw)
+        kw.setdefault("trade_hurdle", trade_hurdle)
+        kw.setdefault("bench_floor_penalty", bench_floor_penalty)
+        return optimise(proj, budget, prev_ids, max_trades, mu_price=0.0, exp_price_change=exp_price_change, **kw)
 
     def _patched(name, value, **kw):
         old = getattr(M, name)
@@ -332,9 +352,10 @@ def rule_costs(proj: pd.DataFrame, budget: float, prev_ids: set[str], max_trades
         ("availability gate (games / chance to play)", lambda: _solve(min_games_in=1, min_prob_play_in=0.0)),
         ("trade hurdle", lambda: _solve(trade_hurdle=0.0)),
         ("club cap penalty (>3 per club)", lambda: _patched("CLUB_CAP_PENALTY", 0.0)),
-        ("bench price floor penalty", lambda: _patched("BENCH_FLOOR_PENALTY", 0.0)),
+        ("bench price floor penalty" + (" (already off this matchday)" if bench_floor_penalty == 0 else ""),
+         lambda: _solve(bench_floor_penalty=0.0)),
         ("night balance", lambda: _solve(balance=False)),
-        ("3-matchday horizon (this matchday only)", lambda: _solve(future_factor=0.0)),
+        (f"{horizon_mds}-matchday horizon (this matchday only)", lambda: _solve(future_factor=0.0)),
     ]
     b_ids = set(base.squad.platform_id)
     names = dict(zip(proj.platform_id, proj.name))

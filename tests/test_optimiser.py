@@ -114,3 +114,34 @@ def test_buyable_gate_allows_small_sample_with_established_role():
     assert not buyable(2, 1.0, 12.0)             # two games, fringe minutes
     assert not buyable(10, 0.5, 30.0)            # unlikely to play
     assert buyable(1, 1.0, 0.0, min_games=1)     # gate switched off
+
+
+def test_bench_floor_off_on_extra_trade_matchdays():
+    from elfa.optimise import lineup as L
+
+    assert L.bench_floor_for(4) == L.BENCH_FLOOR_PENALTY
+    assert L.bench_floor_for(11) == L.EXTRA_TRADE_BENCH_FLOOR_PENALTY == 0.0
+    df = _market()
+    prev = _prev(df)
+    with_pen = optimise(df, 100.0, prev, 11, bench_floor_penalty=5.0)
+    without = optimise(df, 100.0, prev, 11, bench_floor_penalty=0.0)
+    assert with_pen.status == without.status == "Optimal"
+    # a heavy floor penalty can only push bench money up; switching it off never lowers raw expected points
+    assert without.expected_md_pts >= with_pen.expected_md_pts - 1e-6
+
+    def shortfall(sol):
+        bench = sol.squad[sol.squad.role == "bench"]
+        return (L.BENCH_PRICE_FLOOR - bench.quotation).clip(lower=0).sum()
+
+    assert shortfall(with_pen) <= shortfall(without) + 1e-6
+
+
+def test_rule_costs_report_bench_floor_and_horizon_labels():
+    from elfa.optimise import lineup as L
+
+    df = _market()
+    prev = _prev(df)
+    base = optimise(df, 100.0, prev, 11, bench_floor_penalty=0.0)
+    rows = {r["rule"]: r for r in L.rule_costs(df, 100.0, prev, 11, base, bench_floor_penalty=0.0, horizon_mds=5)}
+    assert "bench price floor penalty (already off this matchday)" in rows
+    assert "5-matchday horizon (this matchday only)" in rows
