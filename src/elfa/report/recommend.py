@@ -13,7 +13,13 @@ from elfa.config import PROCESSED, RAW, ROOT
 from elfa.features.dvp import attach_positions, compute_dvp, dvp_summary
 from elfa.features.mapping import load_latest_market
 from elfa.features.matchdays import matchday_turns
-from elfa.features.trade_windows import FULL_HORIZON, horizon_length, next_window
+from elfa.features.trade_windows import (
+    EXTRA_TRADE_HORIZON,
+    EXTRA_TRADE_HORIZON_WEIGHTS,
+    FULL_HORIZON,
+    horizon_length,
+    next_window,
+)
 from elfa.ingest.odds import fetch_odds, odds_dir
 from elfa.model.baseline import changes_between, trade_baseline
 from elfa.model.inround import simulate
@@ -184,15 +190,27 @@ def recommend(horizon_rounds: tuple[int, int, int] | None = None, mu_price: floa
     # nights (turns) inside the matchday — never use it to span several EuroLeague rounds.
     first = matchday_games(schedule, md_number)
     start_next = (first[-1].round + 1) if first else None
-    second = upcoming_rounds(schedule, 1, start_next) if start_next else []
-    third = upcoming_rounds(schedule, 1, start_next + 1) if start_next else []
+    # extra-trade matchday (e.g. 11 changes): only 4 per round afterwards, so plan further ahead with a flatter
+    # discount - the premium core bought now has to last until the next unlimited window
+    extra = L.is_extra_trade(base.max_trades)
+    full = EXTRA_TRADE_HORIZON if extra else FULL_HORIZON
+    params = params or Params.load()
+    if extra:
+        params = dataclasses.replace(params, horizon_weights=EXTRA_TRADE_HORIZON_WEIGHTS)
+    bench_floor = L.bench_floor_for(base.max_trades)
     # stop the horizon at the next unlimited-trade window: later value can be bought for free there
     cur_round = first[-1].round if first else md_number
-    n_horizon = horizon_length(cur_round)
-    window = next_window(cur_round)
-    horizon = [first, second, third][:n_horizon]
+    n_horizon = horizon_length(cur_round, full=full)
+    window = next_window(cur_round, full=full)
+    later = [upcoming_rounds(schedule, 1, start_next + k) if start_next else [] for k in range(full - 1)]
+    horizon = ([first] + later)[:n_horizon]
+    if len(horizon) > len(params.horizon_weights):
+        raise ValueError(f"horizon of {len(horizon)} matchdays but only {len(params.horizon_weights)} horizon weights")
     horizon_txt = f"{n_horizon} matchday{'s' if n_horizon != 1 else ''}"
-    if n_horizon < FULL_HORIZON:
+    if extra:
+        print(f"  extra-trade matchday ({base.max_trades} changes): horizon {horizon_txt}, weights "
+              f"{params.horizon_weights[:n_horizon]}, bench floor penalty {bench_floor}")
+    if n_horizon < min(full, FULL_HORIZON):
         print(f"  unlimited trade window after R{window[0]} ({window[1]}): horizon cut to {horizon_txt}")
     turns = turns_from_market(market, team_map)
     n_turns = int(cfg["current_matchday"].get("num_rounds") or 0)
@@ -222,22 +240,25 @@ def recommend(horizon_rounds: tuple[int, int, int] | None = None, mu_price: floa
     proj.to_csv(PROCESSED / f"projection_md{md_number:02d}.csv", index=False)
 
     # hold = the squad the optimiser trades away from (locked squad while the window is open), best lineup, no trades
-    hold = run_optimiser(proj, budget, base.ids, trades_left, mu, lock_squad=True, exp_price_change=epc)
+    hold = run_optimiser(proj, budget, base.ids, trades_left, mu, lock_squad=True, exp_price_change=epc,
+                         bench_floor_penalty=bench_floor)
     # pending = what is selected on the platform right now (differs from hold only while trades are pending)
-    pending = run_optimiser(proj, budget, roster_ids, 0, mu, lock_squad=True, exp_price_change=epc) if roster_ids != base.ids else hold
+    pending = (run_optimiser(proj, budget, roster_ids, 0, mu, lock_squad=True, exp_price_change=epc,
+                             bench_floor_penalty=bench_floor) if roster_ids != base.ids else hold)
     keep_ids = set()
     for k in keep or []:
         hit = proj[proj.name.str.lower().str.contains(k.lower())]
         keep_ids |= set(hit.platform_id)
     hurdle = L.hurdle_for(base.max_trades)
     best = run_optimiser(proj, budget, base.ids, trades_left, mu, lock_squad=False, keep_ids=keep_ids, exp_price_change=epc,
-                         trade_hurdle=hurdle)
+                         trade_hurdle=hurdle, bench_floor_penalty=bench_floor)
     # market variant: same rules, the market term at its season-long value; shown as a diff and scored alongside
     mu_mkt = L.MU_PRICE_MARKET
     variant = run_optimiser(proj, budget, base.ids, trades_left, mu_mkt, lock_squad=False, keep_ids=keep_ids, exp_price_change=epc,
-                            trade_hurdle=hurdle)
+                            trade_hurdle=hurdle, bench_floor_penalty=bench_floor)
     vdiff = variant_diff(best, variant)
-    rcosts = L.rule_costs(proj, budget, base.ids, trades_left, best, trade_hurdle=hurdle, exp_price_change=epc) if base.open else []
+    rcosts = (L.rule_costs(proj, budget, base.ids, trades_left, best, trade_hurdle=hurdle, exp_price_change=epc,
+                           bench_floor_penalty=bench_floor, horizon_mds=n_horizon) if base.open else [])
     # what to change on the platform to get from the pending squad to the recommended one
     best_ids = set(best.squad.platform_id)
     undo_ids, add_ids = changes_between(roster_ids, best_ids)
@@ -274,11 +295,15 @@ def recommend(horizon_rounds: tuple[int, int, int] | None = None, mu_price: floa
         "## Decision",
     ] + ([(f"- **Unlimited trade window after R{window[0]} ({window[1]}):** planning horizon cut to {horizon_txt} — "
            "future-round value is free to pick up in the window, so only this round's points count.")]
-         if n_horizon < FULL_HORIZON else []) + [
+         if n_horizon < min(full, FULL_HORIZON) else []) + [
         f"- Game nights: {nights_txt}. Bench players with later nights are swap options; captain can move to a not-yet-played starter.",
         f"- {base.label.capitalize()}, best lineup: **{hold.expected_md_pts} pts** expected; in-round swaps add {plan_hold.gain:+.1f} (simulated).",
     ] + ([f"- Pending squad (your {base.pending_trades} current trade(s)), best lineup: **{pending.expected_md_pts} pts** expected "
-          f"({pending.expected_md_pts - hold.expected_md_pts:+.1f} vs the locked squad)."] if pending is not hold else []) + ([f"- **Extra-trade matchday:** {base.max_trades} changes allowed (normally {L.STANDARD_TRADES}); trade hurdle off."]
+          f"({pending.expected_md_pts - hold.expected_md_pts:+.1f} vs the locked squad)."] if pending is not hold else []) + ([f"- **Extra-trade matchday:** {base.max_trades} changes allowed (normally {L.STANDARD_TRADES}); trade hurdle off; "
+          f"bench price floor off; planning horizon {horizon_txt}"
+          + (f" (to the window after R{window[0]})" if window else "")
+          + f", future weights {', '.join(f'{w:g}' for w in params.horizon_weights[:n_horizon])} - "
+          "only 4 changes per round afterwards, so the core bought now has to last."]
          if base.max_trades > L.STANDARD_TRADES else []) + [
         f"- Recommended with ≤{trades_left} trade(s): **{best.expected_md_pts} pts** expected (+{round(best.expected_md_pts - hold.expected_md_pts, 1)} vs {base.label}"
         + (f", {best.expected_md_pts - pending.expected_md_pts:+.1f} vs pending" if pending is not hold else "")
@@ -339,7 +364,8 @@ def recommend(horizon_rounds: tuple[int, int, int] | None = None, mu_price: floa
          f"decayed ×{HORIZON_DECAY} per matchday, valued at μ = {mu:.1f} expected points per credit (frontier ≈ 0.95 pts/credit/matchday, re-spent every remaining round). "
          "Δprice column = expected credits over the horizon."),
         "- Elite-consensus tilt: expected points scaled by up to +4% at 100% top-100 ownership (raw model value kept as md_pts_model).",
-        f"- Soft rules from the top-100 study: {L.CLUB_CAP_PENALTY:.0f} points penalty per player above {L.SOFT_CLUB_CAP} from one club; {L.BENCH_FLOOR_PENALTY} point per credit for bench players under {L.BENCH_PRICE_FLOOR:.1f}.",
+        f"- Soft rules from the top-100 study: {L.CLUB_CAP_PENALTY:.0f} points penalty per player above {L.SOFT_CLUB_CAP} from one club; {L.BENCH_FLOOR_PENALTY} point per credit for bench players under {L.BENCH_PRICE_FLOOR:.1f}"
+        + (" (off on this extra-trade matchday)." if extra else "."),
         f"- Trade discipline: each incoming player must clear {hurdle:.1f} pts + {L.TRADE_SD_PENALTY:.2f}×sd"
         + (f" (extra-trade matchday: {base.max_trades} changes, hurdle off; normally {L.TRADE_HURDLE:.1f})" if base.max_trades > L.STANDARD_TRADES else "")
         + "; "
