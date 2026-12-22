@@ -4,28 +4,28 @@
 
 | player | pos | club | price | top own% | global% | captain # |
 |---|---|---|---|---|---|---|
-| Theo Maledon | G | RMB | 14.9 | 28 | 29 | 78 |
-| Moses Wright | C | MIL | 17.1 | 25 | 27 | 5 |
-| Aliou Diarra | C | VIR | 13.5 | 23 | 36 | 0 |
-| Azuolas Tubelis | F | ZAL | 13.6 | 19 | 28 | 0 |
-| Evan Fournier | G | OLY | 11.7 | 15 | 25 | 0 |
-| Nadir Hifi | G | PBB | 16.8 | 14 | 18 | 3 |
-| Ibon Navarro | H | CZV | 6.6 | 12 | 18 | 0 |
-| Saras Jasikevicius | H | FBT | 8.4 | 11 | 12 | 0 |
-| Stefan Joksimovic | F | KBA | 5.2 | 10 | 20 | 0 |
+| Theo Maledon | G | RMB | 14.9 | 28 | 32 | 78 |
+| Moses Wright | C | MIL | 17.1 | 25 | 30 | 5 |
+| Aliou Diarra | C | VIR | 13.5 | 23 | 35 | 0 |
+| Azuolas Tubelis | F | ZAL | 13.6 | 19 | 29 | 0 |
+| Evan Fournier | G | OLY | 11.7 | 15 | 21 | 0 |
+| Nadir Hifi | G | PBB | 16.8 | 14 | 11 | 3 |
+| Ibon Navarro | H | CZV | 6.6 | 12 | 23 | 0 |
+| Saras Jasikevicius | H | FBT | 8.4 | 11 | 8 | 0 |
+| Stefan Joksimovic | F | KBA | 5.2 | 10 | 19 | 0 |
 | Giampaolo Ricci | F | MIL | 4.2 | 10 | 7 | 0 |
 | Elijah Bryant | G | HTA | 17.1 | 9 | 7 | 13 |
-| Kobi Simmons | G | KBA | 9.6 | 8 | 6 | 0 |
-| Nikos Rogkavopoulos | F | PAO | 4.5 | 6 | 13 | 0 |
-| Awudu Abass | F | VIR | 5.0 | 6 | 6 | 0 |
-| Sasha Vezenkov | F | OLY | 19.7 | 6 | 26 | 1 |
-| Andres Feliz | G | RMB | 9.5 | 6 | 15 | 0 |
-| Dwayne Bacon | F | DUB | 14.1 | 6 | 16 | 0 |
-| TJ Shorts | G | VBC | 17.1 | 5 | 16 | 0 |
+| Kobi Simmons | G | KBA | 9.6 | 8 | 3 | 0 |
+| Nikos Rogkavopoulos | F | PAO | 4.5 | 6 | 14 | 0 |
+| Awudu Abass | F | VIR | 5.0 | 6 | 7 | 0 |
+| Sasha Vezenkov | F | OLY | 19.7 | 6 | 35 | 1 |
+| Andres Feliz | G | RMB | 9.5 | 6 | 14 | 0 |
+| Dwayne Bacon | F | DUB | 14.1 | 6 | 9 | 0 |
+| TJ Shorts | G | VBC | 17.1 | 5 | 12 | 0 |
 | Joel Parra | F | BAR | 8.4 | 5 | 8 | 0 |
-| Xavi Pascual | H | DUB | 7.8 | 5 | 6 | 0 |
+| Xavi Pascual | H | DUB | 7.8 | 5 | 3 | 0 |
 
-**Most over-owned by the elite vs the crowd** (where their edge is): Giampaolo Ricci (+3 pp), Elijah Bryant (+2 pp), Kobi Simmons (+2 pp), Mikael Jantunen (+1 pp), Awudu Abass (+0 pp), Jeremy Morgan (+0 pp), Perry Dozier (+0 pp), Gonzalo Corbalan (+0 pp)
+**Most over-owned by the elite vs the crowd** (where their edge is): Kobi Simmons (+5 pp), Saras Jasikevicius (+3 pp), Giampaolo Ricci (+3 pp), Nadir Hifi (+3 pp), Elijah Bryant (+2 pp), Xavi Pascual (+2 pp), Mfiondu Kabengele (+0 pp), Metecan Birsen (+0 pp)
 
 ## Captain choices (top 3 per matchday)
 - MD1: Sasha Vezenkov (227), Jonas Valanciunas (36), Mathias Lessort (28)

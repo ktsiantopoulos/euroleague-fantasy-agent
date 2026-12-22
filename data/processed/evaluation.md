@@ -10,13 +10,13 @@
 - MD15: 315 players · MAE 4.77 (platform avg_pts baseline 5.52) · bias +0.88 · corr 0.575 · above p90 7% / below p10 8% (target 10% each)
 - MD16: 316 players · MAE 4.74 (platform avg_pts baseline 5.51) · bias +0.41 · corr 0.615 · above p90 8% / below p10 6% (target 10% each)
 - MD17: 316 players · MAE 4.99 (platform avg_pts baseline 5.83) · bias +0.81 · corr 0.585 · above p90 11% / below p10 10% (target 10% each)
-- MD18: 317 players · MAE 4.65 (platform avg_pts baseline 5.64) · bias -0.11 · corr 0.620 · above p90 9% / below p10 5% (target 10% each)
+- MD18: 318 players · MAE 4.64 (platform avg_pts baseline 5.65) · bias -0.10 · corr 0.620 · above p90 9% / below p10 5% (target 10% each)
 
 ## Bias by segment (mean projected − actual; positive = we over-project)
-- position: Center -0.3 (n=661), Forward +0.8 (n=1187), Guard +0.3 (n=1536)
-- projected minutes: <10 +0.6 (n=701), 10-20 +0.3 (n=1623), 20-30 +0.4 (n=900), 30+ +10.6 (n=1)
-- price: ≤6 +0.8 (n=974), 6-9 +0.3 (n=1288), 9-13 +0.3 (n=839), 13+ -0.4 (n=283)
-- availability: doubtful +0.1 (n=359), fit +0.4 (n=3025)
+- position: Center -0.3 (n=661), Forward +0.8 (n=1188), Guard +0.3 (n=1536)
+- projected minutes: <10 +0.6 (n=701), 10-20 +0.3 (n=1624), 20-30 +0.4 (n=900), 30+ +10.6 (n=1)
+- price: ≤6 +0.8 (n=974), 6-9 +0.3 (n=1288), 9-13 +0.3 (n=840), 13+ -0.4 (n=283)
+- availability: doubtful +0.1 (n=359), fit +0.4 (n=3026)
 
 ## Biggest misses
 - under-projected: Lonnie Walker IV (0→40), Antonio Blakeney (9→38), Moses Wright (11→40), Austin Wiley (7→35), Cory Joseph (7→34)

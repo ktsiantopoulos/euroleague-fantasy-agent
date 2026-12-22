@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-19T08:09:34Z",
+ "generated_utc": "2026-12-22T13:54:20Z",
  "drift": false,
  "reasons": [],
  "per_round": [
@@ -53,7 +53,7 @@
   },
   {
    "round": 12,
-   "mae_model": 5.7,
+   "mae_model": 5.71,
    "mae_best_baseline": 5.66,
    "model_wins": false
   },
@@ -71,7 +71,7 @@
   },
   {
    "round": 15,
-   "mae_model": 5.84,
+   "mae_model": 5.83,
    "mae_best_baseline": 5.98,
    "model_wins": true
   },
@@ -100,7 +100,7 @@
   "below_p10": 0.071,
   "inside_80": 0.81,
   "z_sd": 1.031,
-  "sd_scale": 0.983
+  "sd_scale": 0.984
  },
  "attribution": {
   "n": 3403,
@@ -108,7 +108,7 @@
   "minutes_share": 0.334,
   "rate_share": 0.666,
   "dnp_misses": 38,
-  "dnp_cost": 213.8
+  "dnp_cost": 213.9
  },
  "params": {
   "w_minutes": [

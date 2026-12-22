@@ -1,5 +1,5 @@
 {
- "formation_id": 28,
+ "formation_id": 31,
  "latest_snapshot": {
   "formation_id": 28,
   "players": [
@@ -162,76 +162,33 @@
    "stats_items": []
   },
   {
-   "id": 3843,
-   "first_name": "Moses",
-   "last_name": "Wright",
-   "position": {
-    "id": 30,
-    "name": "Center"
-   },
-   "team": {
-    "id": 145,
-    "name": "Armani Olimpia Milan",
-    "abbreviation": "MIL",
-    "position": "home"
-   },
-   "opponent": {
-    "id": 150,
-    "name": "Paris Basketball",
-    "abbreviation": "PBB"
-   },
-   "quotation": 17.3,
-   "is_on_fire": true,
-   "pts": 0,
-   "is_injured": false,
-   "probability_of_playing": 1,
-   "jersey": "5",
-   "face_path": null,
-   "active": true,
-   "court_position": 2,
-   "is_captain": false,
-   "captain_multiplier": 2,
-   "captain_config": null,
-   "match_played": false,
-   "round": {
-    "id": 2565,
-    "number": 2
-   },
-   "is_on_trade": false,
-   "started_from_bench": false,
-   "label": "opponent",
-   "match_live": false,
-   "has_scored": null,
-   "stats_items": []
-  },
-  {
-   "id": 3777,
-   "first_name": "Will",
-   "last_name": "Clyburn",
+   "id": 3766,
+   "first_name": "Sasha",
+   "last_name": "Vezenkov",
    "position": {
     "id": 29,
     "name": "Forward"
    },
    "team": {
-    "id": 147,
-    "name": "Fenerbahce Tarfin Istanbul",
-    "abbreviation": "FBT",
+    "id": 149,
+    "name": "Olympiacos Piraeus",
+    "abbreviation": "OLY",
     "position": "away"
    },
    "opponent": {
-    "id": 158,
-    "name": "Besiktas Fuzul Istanbul",
-    "abbreviation": "BJK"
+    "id": 141,
+    "name": "FC Bayern Munich",
+    "abbreviation": "BAY"
    },
-   "quotation": 12,
+   "quotation": 19.7,
    "is_on_fire": false,
    "pts": 0,
    "is_injured": false,
    "probability_of_playing": 1,
-   "jersey": "21",
+   "jersey": "14",
    "face_path": null,
    "active": true,
-   "court_position": 3,
+   "court_position": 2,
    "is_captain": false,
    "captain_multiplier": 2,
    "captain_config": null,
@@ -274,7 +231,7 @@
    "jersey": "12",
    "face_path": null,
    "active": true,
-   "court_position": 4,
+   "court_position": 3,
    "is_captain": true,
    "captain_multiplier": 2,
    "captain_config": null,
@@ -285,6 +242,49 @@
    },
    "is_on_trade": false,
    "started_from_bench": true,
+   "label": "opponent",
+   "match_live": false,
+   "has_scored": null,
+   "stats_items": []
+  },
+  {
+   "id": 4360,
+   "first_name": "Evan",
+   "last_name": "Fournier",
+   "position": {
+    "id": 28,
+    "name": "Guard"
+   },
+   "team": {
+    "id": 149,
+    "name": "Olympiacos Piraeus",
+    "abbreviation": "OLY",
+    "position": "away"
+   },
+   "opponent": {
+    "id": 141,
+    "name": "FC Bayern Munich",
+    "abbreviation": "BAY"
+   },
+   "quotation": 11.8,
+   "is_on_fire": false,
+   "pts": 0,
+   "is_injured": false,
+   "probability_of_playing": 1,
+   "jersey": "94",
+   "face_path": null,
+   "active": true,
+   "court_position": 4,
+   "is_captain": false,
+   "captain_multiplier": 2,
+   "captain_config": null,
+   "match_played": false,
+   "round": {
+    "id": 2564,
+    "number": 1
+   },
+   "is_on_trade": false,
+   "started_from_bench": false,
    "label": "opponent",
    "match_live": false,
    "has_scored": null,
@@ -334,178 +334,6 @@
    "stats_items": []
   },
   {
-   "id": 3791,
-   "first_name": "Carlik",
-   "last_name": "Jones",
-   "position": {
-    "id": 28,
-    "name": "Guard"
-   },
-   "team": {
-    "id": 152,
-    "name": "Partizan Mozzart Bet Belgrade",
-    "abbreviation": "PAR",
-    "position": "away"
-   },
-   "opponent": {
-    "id": 165,
-    "name": "Hapoel IBI Tel Aviv",
-    "abbreviation": "HTA"
-   },
-   "quotation": 16.4,
-   "is_on_fire": true,
-   "pts": 0,
-   "is_injured": false,
-   "probability_of_playing": 1,
-   "jersey": "1",
-   "face_path": null,
-   "active": true,
-   "court_position": 6,
-   "is_captain": false,
-   "captain_multiplier": 2,
-   "captain_config": null,
-   "match_played": false,
-   "round": {
-    "id": 2564,
-    "number": 1
-   },
-   "is_on_trade": false,
-   "started_from_bench": false,
-   "label": "opponent",
-   "match_live": false,
-   "has_scored": null,
-   "stats_items": []
-  },
-  {
-   "id": 3916,
-   "first_name": "Gabriele",
-   "last_name": "Procida",
-   "position": {
-    "id": 29,
-    "name": "Forward"
-   },
-   "team": {
-    "id": 153,
-    "name": "Real Madrid",
-    "abbreviation": "RMB",
-    "position": "away"
-   },
-   "opponent": {
-    "id": 154,
-    "name": "Virtus Bologna",
-    "abbreviation": "VIR"
-   },
-   "quotation": 5.8,
-   "is_on_fire": false,
-   "pts": 0,
-   "is_injured": false,
-   "probability_of_playing": 1,
-   "jersey": "9",
-   "face_path": null,
-   "active": true,
-   "court_position": 7,
-   "is_captain": false,
-   "captain_multiplier": 2,
-   "captain_config": null,
-   "match_played": false,
-   "round": {
-    "id": 2564,
-    "number": 1
-   },
-   "is_on_trade": false,
-   "started_from_bench": true,
-   "label": "opponent",
-   "match_live": false,
-   "has_scored": null,
-   "stats_items": []
-  },
-  {
-   "id": 11502,
-   "first_name": "Olivier",
-   "last_name": "Nkamhoua",
-   "position": {
-    "id": 29,
-    "name": "Forward"
-   },
-   "team": {
-    "id": 140,
-    "name": "FC Barcelona",
-    "abbreviation": "BAR",
-    "position": "away"
-   },
-   "opponent": {
-    "id": 139,
-    "name": "LDLC ASVEL Villeurbanne",
-    "abbreviation": "ASV"
-   },
-   "quotation": 7.3,
-   "is_on_fire": false,
-   "pts": 0,
-   "is_injured": false,
-   "probability_of_playing": 1,
-   "jersey": "13",
-   "face_path": null,
-   "active": true,
-   "court_position": 8,
-   "is_captain": false,
-   "captain_multiplier": 2,
-   "captain_config": null,
-   "match_played": false,
-   "round": {
-    "id": 2564,
-    "number": 1
-   },
-   "is_on_trade": false,
-   "started_from_bench": true,
-   "label": "opponent",
-   "match_live": false,
-   "has_scored": null,
-   "stats_items": []
-  },
-  {
-   "id": 3973,
-   "first_name": "Joel",
-   "last_name": "Parra",
-   "position": {
-    "id": 29,
-    "name": "Forward"
-   },
-   "team": {
-    "id": 140,
-    "name": "FC Barcelona",
-    "abbreviation": "BAR",
-    "position": "away"
-   },
-   "opponent": {
-    "id": 139,
-    "name": "LDLC ASVEL Villeurbanne",
-    "abbreviation": "ASV"
-   },
-   "quotation": 8.2,
-   "is_on_fire": false,
-   "pts": 0,
-   "is_injured": false,
-   "probability_of_playing": 1,
-   "jersey": "44",
-   "face_path": null,
-   "active": true,
-   "court_position": 9,
-   "is_captain": false,
-   "captain_multiplier": 2,
-   "captain_config": null,
-   "match_played": false,
-   "round": {
-    "id": 2564,
-    "number": 1
-   },
-   "is_on_trade": false,
-   "started_from_bench": false,
-   "label": "opponent",
-   "match_live": false,
-   "has_scored": null,
-   "stats_items": []
-  },
-  {
    "id": 8993,
    "first_name": "Cory",
    "last_name": "Joseph",
@@ -532,7 +360,7 @@
    "jersey": "34",
    "face_path": null,
    "active": true,
-   "court_position": 10,
+   "court_position": 6,
    "is_captain": false,
    "captain_multiplier": 2,
    "captain_config": null,
@@ -549,25 +377,197 @@
    "stats_items": []
   },
   {
-   "id": 3897,
-   "first_name": "Saras",
-   "last_name": "Jasikevicius",
+   "id": 8644,
+   "first_name": "Stefan",
+   "last_name": "Joksimovic",
+   "position": {
+    "id": 29,
+    "name": "Forward"
+   },
+   "team": {
+    "id": 143,
+    "name": "Kosner Baskonia Vitoria-Gasteiz",
+    "abbreviation": "KBA",
+    "position": "away"
+   },
+   "opponent": {
+    "id": 144,
+    "name": "Crvena Zvezda Meridianbet Belgrade",
+    "abbreviation": "CZV"
+   },
+   "quotation": 5.2,
+   "is_on_fire": false,
+   "pts": 0,
+   "is_injured": false,
+   "probability_of_playing": 1,
+   "jersey": "6",
+   "face_path": null,
+   "active": true,
+   "court_position": 7,
+   "is_captain": false,
+   "captain_multiplier": 2,
+   "captain_config": null,
+   "match_played": false,
+   "round": {
+    "id": 2565,
+    "number": 2
+   },
+   "is_on_trade": false,
+   "started_from_bench": true,
+   "label": "opponent",
+   "match_live": false,
+   "has_scored": null,
+   "stats_items": []
+  },
+  {
+   "id": 3773,
+   "first_name": "Nikola",
+   "last_name": "Mirotic",
+   "position": {
+    "id": 29,
+    "name": "Forward"
+   },
+   "team": {
+    "id": 174,
+    "name": "Valencia Basket",
+    "abbreviation": "VBC",
+    "position": "away"
+   },
+   "opponent": {
+    "id": 155,
+    "name": "Zalgiris Kaunas",
+    "abbreviation": "ZAL"
+   },
+   "quotation": 11.2,
+   "is_on_fire": false,
+   "pts": 0,
+   "is_injured": false,
+   "probability_of_playing": 1,
+   "jersey": "33",
+   "face_path": null,
+   "active": true,
+   "court_position": 8,
+   "is_captain": false,
+   "captain_multiplier": 2,
+   "captain_config": null,
+   "match_played": false,
+   "round": {
+    "id": 2565,
+    "number": 2
+   },
+   "is_on_trade": false,
+   "started_from_bench": true,
+   "label": "opponent",
+   "match_live": false,
+   "has_scored": null,
+   "stats_items": []
+  },
+  {
+   "id": 3936,
+   "first_name": "Nikos",
+   "last_name": "Rogkavopoulos",
+   "position": {
+    "id": 29,
+    "name": "Forward"
+   },
+   "team": {
+    "id": 151,
+    "name": "Panathinaikos AKTOR Athens",
+    "abbreviation": "PAO",
+    "position": "away"
+   },
+   "opponent": {
+    "id": 311,
+    "name": "Dubai Basketball",
+    "abbreviation": "DUB"
+   },
+   "quotation": 4.6,
+   "is_on_fire": false,
+   "pts": 0,
+   "is_injured": false,
+   "probability_of_playing": 1,
+   "jersey": "17",
+   "face_path": null,
+   "active": true,
+   "court_position": 9,
+   "is_captain": false,
+   "captain_multiplier": 2,
+   "captain_config": null,
+   "match_played": false,
+   "round": {
+    "id": 2565,
+    "number": 2
+   },
+   "is_on_trade": false,
+   "started_from_bench": true,
+   "label": "opponent",
+   "match_live": false,
+   "has_scored": null,
+   "stats_items": []
+  },
+  {
+   "id": 3843,
+   "first_name": "Moses",
+   "last_name": "Wright",
+   "position": {
+    "id": 30,
+    "name": "Center"
+   },
+   "team": {
+    "id": 145,
+    "name": "Armani Olimpia Milan",
+    "abbreviation": "MIL",
+    "position": "home"
+   },
+   "opponent": {
+    "id": 150,
+    "name": "Paris Basketball",
+    "abbreviation": "PBB"
+   },
+   "quotation": 17.3,
+   "is_on_fire": true,
+   "pts": 0,
+   "is_injured": false,
+   "probability_of_playing": 1,
+   "jersey": "5",
+   "face_path": null,
+   "active": true,
+   "court_position": 10,
+   "is_captain": false,
+   "captain_multiplier": 2,
+   "captain_config": null,
+   "match_played": false,
+   "round": {
+    "id": 2565,
+    "number": 2
+   },
+   "is_on_trade": false,
+   "started_from_bench": false,
+   "label": "opponent",
+   "match_live": false,
+   "has_scored": null,
+   "stats_items": []
+  },
+  {
+   "id": 3921,
+   "first_name": "Pablo",
+   "last_name": "Laso",
    "position": {
     "id": 31,
     "name": "Head Coach"
    },
    "team": {
-    "id": 147,
-    "name": "Fenerbahce Tarfin Istanbul",
-    "abbreviation": "FBT",
+    "id": 146,
+    "name": "Anadolu Efes Istanbul",
+    "abbreviation": "EFS",
     "position": "away"
    },
    "opponent": {
-    "id": 158,
-    "name": "Besiktas Fuzul Istanbul",
-    "abbreviation": "BJK"
+    "id": 148,
+    "name": "Maccabi Rapyd Tel Aviv",
+    "abbreviation": "MTA"
    },
-   "quotation": 8.7,
+   "quotation": 5.7,
    "is_on_fire": null,
    "pts": 0,
    "is_injured": false,
@@ -581,8 +581,8 @@
    "captain_config": null,
    "match_played": false,
    "round": {
-    "id": 2564,
-    "number": 1
+    "id": 2565,
+    "number": 2
    },
    "is_on_trade": false,
    "started_from_bench": true,
