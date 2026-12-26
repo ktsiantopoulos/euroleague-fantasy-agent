@@ -13,6 +13,7 @@
 | 16 | 158.9 ± 33.2 | 208.5 | +1.49 | 201.5 | 204.6 (+3.1) | 176.05 | +25.4 / +32.4 | 269.05 | 60.6 | 0.0 (Moses Wright) |
 | 17 | 174.7 ± 33.8 | 228.2 | +1.58 | 208.35 | 208.35 (same) | 173.2 | +35.2 / +55.0 | 269.6 | 41.5 | 2.7 (Moses Wright) |
 | 18 | 160.2 ± 33.3 | 193.3 | +0.99 | 208.2 | 197.6 (-10.6) | 186.1 | +22.1 / +7.2 | 269.3 | 76.0 | 2.2 (Theo Maledon) |
+| 19 | 166.3 ± 32.9 | 147.4 | -0.58 | 184.45 | 176.55 (-7.9) | 211.95 | -27.5 / -64.5 | 311.2 | 163.8 | 0.0 (Moses Wright) |
 
-Mean z +0.35 (0 = unbiased; |z| > 2 on a matchday is a miss worth reading) · mean regret 96.0 · cumulative trade value agent +151.2 / you +142.7
-Market variant vs recommendation (matchdays where they differed): 3/7 wins, cumulative -8.4 pts · raise MU_PRICE only once this is consistently positive.
+Mean z +0.28 (0 = unbiased; |z| > 2 on a matchday is a miss worth reading) · mean regret 101.6 · cumulative trade value agent +123.7 / you +78.2
+Market variant vs recommendation (matchdays where they differed): 3/8 wins, cumulative -16.3 pts · raise MU_PRICE only once this is consistently positive.

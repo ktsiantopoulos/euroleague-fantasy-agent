@@ -1,0 +1,399 @@
+{
+ "matchday": 20,
+ "frozen_utc": "2026-12-26T10:04:37Z",
+ "lock_utc": "2026-12-29T17:44:00Z",
+ "budget": 122.2,
+ "trades_left": 4,
+ "baseline_ids": [
+  "3766",
+  "3773",
+  "3843",
+  "3850",
+  "3851",
+  "3921",
+  "3936",
+  "4360",
+  "7424",
+  "8644",
+  "8993"
+ ],
+ "hold": {
+  "expected": 157.6,
+  "captain": "Moses Wright",
+  "squad": [
+   {
+    "platform_id": "3843",
+    "name": "Moses Wright",
+    "pos": "Center",
+    "role": "starter",
+    "captain": true,
+    "md_pts": 23.28,
+    "md_sd": 11.08
+   },
+   {
+    "platform_id": "3766",
+    "name": "Sasha Vezenkov",
+    "pos": "Forward",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 23.22,
+    "md_sd": 8.66
+   },
+   {
+    "platform_id": "3850",
+    "name": "Theo Maledon",
+    "pos": "Guard",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 19.94,
+    "md_sd": 9.86
+   },
+   {
+    "platform_id": "7424",
+    "name": "Aliou Diarra",
+    "pos": "Center",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 19.64,
+    "md_sd": 7.01
+   },
+   {
+    "platform_id": "3851",
+    "name": "Andres Feliz",
+    "pos": "Guard",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 13.71,
+    "md_sd": 9.8
+   },
+   {
+    "platform_id": "3773",
+    "name": "Nikola Mirotic",
+    "pos": "Forward",
+    "role": "sixth",
+    "captain": false,
+    "md_pts": 10.31,
+    "md_sd": 7.22
+   },
+   {
+    "platform_id": "4360",
+    "name": "Evan Fournier",
+    "pos": "Guard",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 15.06,
+    "md_sd": 9.35
+   },
+   {
+    "platform_id": "8993",
+    "name": "Cory Joseph",
+    "pos": "Guard",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 9.68,
+    "md_sd": 8.46
+   },
+   {
+    "platform_id": "8644",
+    "name": "Stefan Joksimovic",
+    "pos": "Forward",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 5.49,
+    "md_sd": 6.7
+   },
+   {
+    "platform_id": "3936",
+    "name": "Nikos Rogkavopoulos",
+    "pos": "Forward",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 5.06,
+    "md_sd": 7.08
+   },
+   {
+    "platform_id": "3921",
+    "name": "Pablo Laso",
+    "pos": "Head Coach",
+    "role": "coach",
+    "captain": false,
+    "md_pts": 6.57,
+    "md_sd": 12.86
+   }
+  ]
+ },
+ "best": {
+  "expected": 169.7,
+  "captain": "Moses Wright",
+  "squad": [
+   {
+    "platform_id": "3843",
+    "name": "Moses Wright",
+    "pos": "Center",
+    "role": "starter",
+    "captain": true,
+    "md_pts": 23.28,
+    "md_sd": 11.08
+   },
+   {
+    "platform_id": "3791",
+    "name": "Carlik Jones",
+    "pos": "Guard",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 22.58,
+    "md_sd": 10.6
+   },
+   {
+    "platform_id": "11487",
+    "name": "Dario Saric",
+    "pos": "Forward",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 20.16,
+    "md_sd": 7.94
+   },
+   {
+    "platform_id": "3850",
+    "name": "Theo Maledon",
+    "pos": "Guard",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 19.94,
+    "md_sd": 9.86
+   },
+   {
+    "platform_id": "7424",
+    "name": "Aliou Diarra",
+    "pos": "Center",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 19.64,
+    "md_sd": 7.01
+   },
+   {
+    "platform_id": "3851",
+    "name": "Andres Feliz",
+    "pos": "Guard",
+    "role": "sixth",
+    "captain": false,
+    "md_pts": 13.71,
+    "md_sd": 9.8
+   },
+   {
+    "platform_id": "3846",
+    "name": "Tyson Ward",
+    "pos": "Forward",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 15.3,
+    "md_sd": 6.64
+   },
+   {
+    "platform_id": "8993",
+    "name": "Cory Joseph",
+    "pos": "Guard",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 9.68,
+    "md_sd": 8.46
+   },
+   {
+    "platform_id": "8644",
+    "name": "Stefan Joksimovic",
+    "pos": "Forward",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 5.49,
+    "md_sd": 6.7
+   },
+   {
+    "platform_id": "3936",
+    "name": "Nikos Rogkavopoulos",
+    "pos": "Forward",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 5.06,
+    "md_sd": 7.08
+   },
+   {
+    "platform_id": "4172",
+    "name": "Sergio Scariolo",
+    "pos": "Head Coach",
+    "role": "coach",
+    "captain": false,
+    "md_pts": 9.38,
+    "md_sd": 12.86
+   }
+  ],
+  "trades_out": [
+   "Nikola Mirotic",
+   "Evan Fournier",
+   "Sasha Vezenkov",
+   "Pablo Laso"
+  ],
+  "trades_in": [
+   "Carlik Jones",
+   "Dario Saric",
+   "Tyson Ward",
+   "Sergio Scariolo"
+  ],
+  "price_gain": 0.64
+ },
+ "params": {
+  "w_minutes": [
+   0.1,
+   0.3,
+   0.6
+  ],
+  "rate_prior_minutes": 80.0,
+  "lam_recent": 0.3,
+  "eta_home": 0.02,
+  "gamma_dvp": 1.0,
+  "sd_prior_games": 4.0,
+  "horizon_weights": [
+   1.0,
+   0.6,
+   0.3
+  ],
+  "dnp_recent_penalty": 0.8,
+  "minutes_sample_prior": 0.5,
+  "sd_scale": 1.072,
+  "bias": {
+   "Center|10-15": 1.078,
+   "Center|15-20": 1.048,
+   "Center|<10": 1.131,
+   "Forward|10-15": 1.203,
+   "Forward|15-20": 1.069,
+   "Forward|<10": 1.284,
+   "Guard|10-15": 1.042,
+   "Guard|15-20": 1.092,
+   "Guard|<10": 1.6
+  },
+  "tier_bias": {
+   "cheap": 0.762,
+   "mid": 0.985,
+   "premium": 1.061
+  },
+  "flags": {}
+ },
+ "variant": {
+  "mu_price": 8.0,
+  "expected": 169.7,
+  "captain": "Moses Wright",
+  "squad": [
+   {
+    "platform_id": "3843",
+    "name": "Moses Wright",
+    "pos": "Center",
+    "role": "starter",
+    "captain": true,
+    "md_pts": 23.28,
+    "md_sd": 11.08
+   },
+   {
+    "platform_id": "3791",
+    "name": "Carlik Jones",
+    "pos": "Guard",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 22.58,
+    "md_sd": 10.6
+   },
+   {
+    "platform_id": "11487",
+    "name": "Dario Saric",
+    "pos": "Forward",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 20.16,
+    "md_sd": 7.94
+   },
+   {
+    "platform_id": "3850",
+    "name": "Theo Maledon",
+    "pos": "Guard",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 19.94,
+    "md_sd": 9.86
+   },
+   {
+    "platform_id": "7424",
+    "name": "Aliou Diarra",
+    "pos": "Center",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 19.64,
+    "md_sd": 7.01
+   },
+   {
+    "platform_id": "3851",
+    "name": "Andres Feliz",
+    "pos": "Guard",
+    "role": "sixth",
+    "captain": false,
+    "md_pts": 13.71,
+    "md_sd": 9.8
+   },
+   {
+    "platform_id": "3846",
+    "name": "Tyson Ward",
+    "pos": "Forward",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 15.3,
+    "md_sd": 6.64
+   },
+   {
+    "platform_id": "8993",
+    "name": "Cory Joseph",
+    "pos": "Guard",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 9.68,
+    "md_sd": 8.46
+   },
+   {
+    "platform_id": "8644",
+    "name": "Stefan Joksimovic",
+    "pos": "Forward",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 5.49,
+    "md_sd": 6.7
+   },
+   {
+    "platform_id": "3936",
+    "name": "Nikos Rogkavopoulos",
+    "pos": "Forward",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 5.06,
+    "md_sd": 7.08
+   },
+   {
+    "platform_id": "4172",
+    "name": "Sergio Scariolo",
+    "pos": "Head Coach",
+    "role": "coach",
+    "captain": false,
+    "md_pts": 9.38,
+    "md_sd": 12.86
+   }
+  ],
+  "trades_out": [
+   "Nikola Mirotic",
+   "Evan Fournier",
+   "Sasha Vezenkov",
+   "Pablo Laso"
+  ],
+  "trades_in": [
+   "Carlik Jones",
+   "Dario Saric",
+   "Tyson Ward",
+   "Sergio Scariolo"
+  ],
+  "price_gain": 0.64
+ }
+}

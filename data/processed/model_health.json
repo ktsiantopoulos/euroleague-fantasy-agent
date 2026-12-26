@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-22T13:54:20Z",
+ "generated_utc": "2026-12-26T10:02:07Z",
  "drift": false,
  "reasons": [],
  "per_round": [
@@ -92,23 +92,29 @@
    "mae_model": 5.68,
    "mae_best_baseline": 5.82,
    "model_wins": true
+  },
+  {
+   "round": 19,
+   "mae_model": 5.75,
+   "mae_best_baseline": 5.74,
+   "model_wins": false
   }
  ],
  "calibration": {
-  "n": 3417,
-  "above_p90": 0.12,
-  "below_p10": 0.071,
+  "n": 3646,
+  "above_p90": 0.119,
+  "below_p10": 0.07,
   "inside_80": 0.81,
-  "z_sd": 1.031,
-  "sd_scale": 0.984
+  "z_sd": 1.026,
+  "sd_scale": 0.983
  },
  "attribution": {
-  "n": 3403,
+  "n": 3631,
   "minutes_mae": 4.94,
-  "minutes_share": 0.334,
-  "rate_share": 0.666,
-  "dnp_misses": 38,
-  "dnp_cost": 213.9
+  "minutes_share": 0.335,
+  "rate_share": 0.665,
+  "dnp_misses": 43,
+  "dnp_cost": 245.2
  },
  "params": {
   "w_minutes": [

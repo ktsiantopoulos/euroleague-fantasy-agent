@@ -1,0 +1,62 @@
+{
+ "matchday": {
+  "id": 1546,
+  "number": 19
+ },
+ "round": {
+  "id": 2564,
+  "number": 1
+ },
+ "match": {
+  "id": 12105,
+  "status": "played",
+  "ot": false,
+  "started_at": "2026-12-22T17:00:00.000000Z",
+  "home_team": {
+   "id": 158,
+   "name": "Besiktas Fuzul Istanbul",
+   "abbreviation": "BJK",
+   "score": 71
+  },
+  "away_team": {
+   "id": 147,
+   "name": "Fenerbahce Tarfin Istanbul",
+   "abbreviation": "FBT",
+   "score": 90
+  }
+ },
+ "fantasy_pts": 23.1,
+ "stats_items": [
+  {
+   "id": 191,
+   "name": "pts",
+   "value": 16,
+   "fantasy_pts": 16
+  },
+  {
+   "id": 192,
+   "name": "reb",
+   "value": 8,
+   "fantasy_pts": 8
+  },
+  {
+   "id": 198,
+   "name": "fd",
+   "value": 3,
+   "fantasy_pts": 3
+  },
+  {
+   "id": 199,
+   "name": "pf",
+   "value": 3,
+   "fantasy_pts": -3
+  },
+  {
+   "id": 200,
+   "name": "fg_missed",
+   "value": 3,
+   "fantasy_pts": -3
+  }
+ ],
+ "label": "opponent"
+}
