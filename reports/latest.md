@@ -1,4 +1,4 @@
-## run reason: manual  (deadline 2026-12-29T17:44:00+00:00, 54.62 h away)
+## run reason: manual  (deadline 2026-12-29T17:44:00+00:00, 52.87 h away)
 ## pull-official
 E2026: 190 games played, 0 box scores fetched now
 
@@ -115,8 +115,9 @@ Thiemann (16→-5), Yam Madar (16→-5), Sasha Vezenkov (21→0)
 ## scorecard
 # Decision scorecard
 
-| MD | expected | actual | z | agent rec (actual) | market variant (actual) | no
-trades (actual) | trades: agent / you | hindsight | regret | captain regret |
+| MD | expected | actual | z | agent rec (actual) | challenger variant (actual) 
+| no trades (actual) | trades: agent / you | hindsight | regret | captain regret
+|
 |---|---|---|---|---|---|---|---|---|---|---|
 | 8 | 150.4 ± 28.5 | 155.2 | +0.17 | 154.05 | — | 163.85 | -9.8 / -8.7 | 248.25 
 | 93.1 | 0.0 (Sasha Vezenkov) |
@@ -145,8 +146,10 @@ trades (actual) | trades: agent / you | hindsight | regret | captain regret |
 
 Mean z +0.28 (0 = unbiased; |z| > 2 on a matchday is a miss worth reading) · 
 mean regret 101.6 · cumulative trade value agent +123.7 / you +78.2
-Market variant vs recommendation (matchdays where they differed): 3/8 wins, 
-cumulative -16.3 pts · raise MU_PRICE only once this is consistently positive.
+Variant vs recommendation (matchdays where they differed): 3/8 wins, cumulative 
+-16.3 pts. Up to MD 19 the variant was the old market term (pts − avg price 
+rule, μ = 8); from MD 20 it is the challenger (price rule on pts and price, μ = 
+8, trade hurdle 4).
 
 ## trade backtest
 # Trade-discipline replay
@@ -158,18 +161,18 @@ recommended squad minus no-trade squad, both on actual points
 |---|---|---|---|---|
 | current defaults | 8 | 4 | +17.4 | -2.6 |
 | current defaults | 9 | 4 | +11.6 | +5.4 |
-| current defaults | 10 | 4 | +26.9 | +45.4 |
-| current defaults | 11 | 4 | +8.3 | +2.4 |
+| current defaults | 10 | 4 | +28.8 | +45.4 |
+| current defaults | 11 | 4 | -1.5 | +2.4 |
 | current defaults | 12 | 4 | +13.8 | -8.8 |
 
 ## learn
 learn: train R4-R17, hold-out R18, R19
-- new core: hold-out MAE R18 5.68, R19 5.75 vs current 5.68, 5.75 (gain +0.00)
+- new core: hold-out MAE R18 5.88, R19 5.51 vs current 5.88, 5.51 (gain +0.00)
 → kept current core
-- kept bias layer (8 segment(s)): hold-out mean |bias| 0.37 → 0.57, RMSE +0.051
-- kept tier layer (3 segment(s)): hold-out segment |bias| R18 1.59 → 1.83, R19 
-1.25 → 1.16, RMSE +0.016
-- sd scale kept at 1.072 (hold-out 80% band 83%; candidate ×1.058 → 82%)
+- kept bias layer (9 segment(s)): hold-out mean |bias| 0.53 → 0.65, RMSE +0.036
+- kept tier layer (3 segment(s)): hold-out segment |bias| R18 1.51 → 1.71, R19 
+1.07 → 0.99, RMSE +0.026
+- sd scale kept at 1.051 (hold-out 80% band 82%; candidate ×1.057 → 82%)
 health: no drift flags
 
 ## top-100
@@ -190,11 +193,11 @@ top-100: 0 roster previews fetched now
 ## backtest
              subset    n  mae_model  corr_model  mae_base_mean  corr_base_mean  
 mae_base_last3  corr_base_last3
-all dressed players 3758       5.42       0.478           5.57           0.451  
+all dressed players 3758       5.42       0.482           5.57           0.451  
 5.92            0.406
-projected >= 15 min 2233       6.11       0.361           6.26           0.342  
-6.75            0.279
-   >= 3 prior games 3578       5.44       0.480           5.56           0.456  
+projected >= 15 min 2453       6.06       0.372           6.26           0.337  
+6.71            0.285
+   >= 3 prior games 3578       5.44       0.483           5.56           0.456  
 5.93            0.408
 
 ## recommend

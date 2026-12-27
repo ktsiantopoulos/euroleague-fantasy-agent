@@ -1,6 +1,6 @@
 {
  "matchday": 20,
- "frozen_utc": "2026-12-27T12:50:34Z",
+ "frozen_utc": "2026-12-27T13:00:51Z",
  "lock_utc": "2026-12-29T17:44:00Z",
  "budget": 122.2,
  "trades_left": 4,
@@ -36,7 +36,7 @@
     "pos": "Center",
     "role": "starter",
     "captain": false,
-    "md_pts": 22.78,
+    "md_pts": 22.77,
     "md_sd": 10.86
    },
    {
@@ -157,7 +157,7 @@
     "pos": "Center",
     "role": "starter",
     "captain": false,
-    "md_pts": 22.78,
+    "md_pts": 22.77,
     "md_sd": 10.86
    },
    {
@@ -242,8 +242,8 @@
   },
   "trades_out": [
    "Evan Fournier",
-   "Pablo Laso",
    "Cory Joseph",
+   "Pablo Laso",
    "Nikola Mirotic"
   ],
   "trades_in": [
@@ -252,7 +252,7 @@
    "Awudu Abass",
    "Anton Gavel"
   ],
-  "price_gain": 3.31
+  "price_gain": 3.3
  },
  "params": {
   "w_minutes": [
@@ -333,22 +333,22 @@
     "md_sd": 6.87
    },
    {
-    "platform_id": "3851",
-    "name": "Andres Feliz",
-    "pos": "Guard",
-    "role": "starter",
-    "captain": false,
-    "md_pts": 13.66,
-    "md_sd": 9.61
-   },
-   {
     "platform_id": "4360",
     "name": "Evan Fournier",
     "pos": "Guard",
-    "role": "sixth",
+    "role": "starter",
     "captain": false,
     "md_pts": 15.91,
     "md_sd": 9.16
+   },
+   {
+    "platform_id": "3851",
+    "name": "Andres Feliz",
+    "pos": "Guard",
+    "role": "sixth",
+    "captain": false,
+    "md_pts": 13.66,
+    "md_sd": 9.61
    },
    {
     "platform_id": "3846",
@@ -397,8 +397,8 @@
    }
   ],
   "trades_out": [
-   "Moses Wright",
    "Cory Joseph",
+   "Moses Wright",
    "Nikola Mirotic"
   ],
   "trades_in": [

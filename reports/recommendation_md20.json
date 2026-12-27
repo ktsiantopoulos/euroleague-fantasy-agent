@@ -8,7 +8,7 @@
   "2026-12-29",
   "2026-12-30"
  ],
- "generated_utc": "2026-12-27T12:50:34Z",
+ "generated_utc": "2026-12-27T13:00:51Z",
  "team": "UnderTakers86",
  "budget": 122.2,
  "trades_left": 4,
@@ -39,8 +39,8 @@
    ],
    "fitted": true
   },
-  "best_price_gain": 3.31,
-  "hold_price_gain": 2.91,
+  "best_price_gain": 3.3,
+  "hold_price_gain": 2.9,
   "best_price_value": 0.0
  },
  "baseline": {
@@ -52,11 +52,11 @@
   "locked_known": true
  },
  "pending": {
-  "expected": 151.3,
-  "cost": 120.5,
+  "expected": 167.5,
+  "cost": 121.7,
   "status": "Optimal",
   "captain": "Carlik Jones",
-  "coach": "Ibon Navarro",
+  "coach": "Sergio Scariolo",
   "squad": [
    {
     "role": "starter",
@@ -81,8 +81,8 @@
     "pos": "Center",
     "team": "MIL",
     "quotation": 17.7,
-    "dprice": 0.332,
-    "md_pts": 22.78,
+    "dprice": 0.331,
+    "md_pts": 22.77,
     "md_p90": 36.69,
     "md_sd": 10.86,
     "elite_own": 27,
@@ -90,7 +90,7 @@
     "flags": "",
     "captain": false,
     "first_turn": 2,
-    "games_json": "[{\"turn\": 2, \"opp\": \"VIR\", \"home\": false, \"fp\": 22.78, \"sd\": 10.86, \"pw\": 0.476}]"
+    "games_json": "[{\"turn\": 2, \"opp\": \"VIR\", \"home\": false, \"fp\": 22.77, \"sd\": 10.86, \"pw\": 0.476}]"
    },
    {
     "role": "starter",
@@ -103,7 +103,7 @@
     "md_p90": 33.48,
     "md_sd": 9.66,
     "elite_own": 28,
-    "why": "23 min proj (starter, last 22), 0.86 PIR/min over 16 g · T1 vs DUB (DvP -0.6, win 66%) → 21.1",
+    "why": "23 min proj (starter, last 22), 0.86 PIR/min over 16 g · T1 vs DUB (DvP -0.6, win 65%) → 21.1",
     "flags": "",
     "captain": false,
     "first_turn": 1,
@@ -128,54 +128,54 @@
    },
    {
     "role": "starter",
-    "name": "Azuolas Tubelis",
+    "name": "Dario Saric",
     "pos": "Forward",
-    "team": "ZAL",
-    "quotation": 13.9,
-    "dprice": 0.068,
-    "md_pts": 15.09,
-    "md_p90": 23.94,
-    "md_sd": 6.91,
-    "elite_own": 16,
-    "why": "24 min proj (starter, last 19), 0.64 PIR/min over 19 g · T1 @ PAR (DvP -0.2, win 45%) → 15.1",
-    "flags": "",
-    "captain": false,
-    "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"PAR\", \"home\": false, \"fp\": 15.09, \"sd\": 6.91, \"pw\": 0.451}]"
-   },
-   {
-    "role": "sixth",
-    "name": "Gabriele Procida",
-    "pos": "Forward",
-    "team": "RMB",
-    "quotation": 6.7,
-    "dprice": 0.205,
-    "md_pts": 7.74,
-    "md_p90": 19.3,
-    "md_sd": 9.02,
-    "elite_own": 1,
-    "why": "17 min proj (bench, last 24), 0.57 PIR/min over 16 g · T1 vs DUB (DvP -5.2, win 66%) → 7.7",
-    "flags": "",
-    "captain": false,
-    "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"DUB\", \"home\": true, \"fp\": 7.74, \"sd\": 9.02, \"pw\": 0.655}]"
-   },
-   {
-    "role": "bench",
-    "name": "Evan Fournier",
-    "pos": "Guard",
-    "team": "OLY",
-    "quotation": 11.6,
-    "dprice": 0.391,
-    "md_pts": 15.91,
-    "md_p90": 27.66,
-    "md_sd": 9.16,
-    "elite_own": 13,
-    "why": "28 min proj (starter, last 20), 0.49 PIR/min over 16 g · T2 @ ASV (DvP +3.9, win 78%) → 15.9",
+    "team": "EFS",
+    "quotation": 14.7,
+    "dprice": 0.29,
+    "md_pts": 18.59,
+    "md_p90": 28.57,
+    "md_sd": 7.78,
+    "elite_own": 4,
+    "why": "29 min proj (starter, last 34), 0.54 PIR/min over 19 g · T2 vs BAR (DvP +1.5, win 60%) → 18.6",
     "flags": "",
     "captain": false,
     "first_turn": 2,
-    "games_json": "[{\"turn\": 2, \"opp\": \"ASV\", \"home\": false, \"fp\": 15.91, \"sd\": 9.16, \"pw\": 0.779}]"
+    "games_json": "[{\"turn\": 2, \"opp\": \"BAR\", \"home\": true, \"fp\": 18.59, \"sd\": 7.78, \"pw\": 0.596}]"
+   },
+   {
+    "role": "sixth",
+    "name": "Andres Feliz",
+    "pos": "Guard",
+    "team": "RMB",
+    "quotation": 10.2,
+    "dprice": 0.346,
+    "md_pts": 13.66,
+    "md_p90": 25.97,
+    "md_sd": 9.61,
+    "elite_own": 1,
+    "why": "24 min proj (starter, last 26), 0.52 PIR/min over 19 g · T1 vs DUB (DvP -0.6, win 65%) → 13.7",
+    "flags": "",
+    "captain": false,
+    "first_turn": 1,
+    "games_json": "[{\"turn\": 1, \"opp\": \"DUB\", \"home\": true, \"fp\": 13.66, \"sd\": 9.61, \"pw\": 0.655}]"
+   },
+   {
+    "role": "bench",
+    "name": "Tyson Ward",
+    "pos": "Forward",
+    "team": "OLY",
+    "quotation": 9.1,
+    "dprice": 0.542,
+    "md_pts": 14.53,
+    "md_p90": 22.86,
+    "md_sd": 6.51,
+    "elite_own": 0,
+    "why": "28 min proj (starter, last 29), 0.41 PIR/min over 19 g · T2 @ ASV (DvP +6.6, win 78%) → 14.5",
+    "flags": "",
+    "captain": false,
+    "first_turn": 2,
+    "games_json": "[{\"turn\": 2, \"opp\": \"ASV\", \"home\": false, \"fp\": 14.53, \"sd\": 6.51, \"pw\": 0.779}]"
    },
    {
     "role": "bench",
@@ -209,7 +209,7 @@
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"PAM\", \"home\": true, \"fp\": 5.14, \"sd\": 6.57, \"pw\": 0.347}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"PAM\", \"home\": true, \"fp\": 5.14, \"sd\": 6.57, \"pw\": 0.348}]"
    },
    {
     "role": "bench",
@@ -226,24 +226,24 @@
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"ULK\", \"home\": false, \"fp\": 4.29, \"sd\": 6.94, \"pw\": 0.469}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"ULK\", \"home\": false, \"fp\": 4.29, \"sd\": 6.94, \"pw\": 0.471}]"
    },
    {
     "role": "coach",
-    "name": "Ibon Navarro",
+    "name": "Sergio Scariolo",
     "pos": "Head Coach",
-    "team": "CZV",
-    "quotation": 7.2,
+    "team": "HTA",
+    "quotation": 6.6,
     "dprice": 0.0,
-    "md_pts": 1.49,
-    "md_p90": 17.66,
+    "md_pts": 8.98,
+    "md_p90": 25.15,
     "md_sd": 12.61,
-    "elite_own": 15,
-    "why": "@ PRS: margin -2, win 46% → EV +1.5",
+    "elite_own": 1,
+    "why": "vs TEL: margin +6, win 67% → EV +9.0",
     "flags": "coach",
     "captain": false,
-    "first_turn": 2,
-    "games_json": "[{\"turn\": 2, \"opp\": \"PRS\", \"home\": false, \"fp\": 1.49, \"sd\": 12.0, \"pw\": 0.465}]"
+    "first_turn": 1,
+    "games_json": "[{\"turn\": 1, \"opp\": \"TEL\", \"home\": true, \"fp\": 8.98, \"sd\": 12.0, \"pw\": 0.673}]"
    }
   ],
   "differs": true
@@ -251,32 +251,25 @@
  "changes_vs_pending": {
   "remove": [
    {
-    "name": "Gabriele Procida",
+    "name": "Dario Saric",
     "pos": "Forward",
-    "team": "RMB",
-    "price": 6.7,
-    "md_pts": 7.74
+    "team": "EFS",
+    "price": 14.7,
+    "md_pts": 18.59
    },
    {
-    "name": "Ibon Navarro",
-    "pos": "Head Coach",
-    "team": "CZV",
-    "price": 7.2,
-    "md_pts": 1.49
-   },
-   {
-    "name": "Evan Fournier",
-    "pos": "Guard",
+    "name": "Tyson Ward",
+    "pos": "Forward",
     "team": "OLY",
-    "price": 11.6,
-    "md_pts": 15.91
+    "price": 9.1,
+    "md_pts": 14.53
    },
    {
-    "name": "Azuolas Tubelis",
-    "pos": "Forward",
-    "team": "ZAL",
-    "price": 13.9,
-    "md_pts": 15.09
+    "name": "Sergio Scariolo",
+    "pos": "Head Coach",
+    "team": "HTA",
+    "price": 6.6,
+    "md_pts": 8.98
    },
    {
     "name": "Cory Joseph",
@@ -293,13 +286,6 @@
     "team": "OLY",
     "price": 19.8,
     "md_pts": 25.55
-   },
-   {
-    "name": "Andres Feliz",
-    "pos": "Guard",
-    "team": "RMB",
-    "price": 10.2,
-    "md_pts": 13.66
    },
    {
     "name": "Anton Gavel",
@@ -355,8 +341,8 @@
     "pos": "Center",
     "team": "MIL",
     "quotation": 17.7,
-    "dprice": 0.332,
-    "md_pts": 22.78,
+    "dprice": 0.331,
+    "md_pts": 22.77,
     "md_p90": 36.69,
     "md_sd": 10.86,
     "elite_own": 27,
@@ -364,7 +350,7 @@
     "flags": "",
     "captain": false,
     "first_turn": 2,
-    "games_json": "[{\"turn\": 2, \"opp\": \"VIR\", \"home\": false, \"fp\": 22.78, \"sd\": 10.86, \"pw\": 0.476}]"
+    "games_json": "[{\"turn\": 2, \"opp\": \"VIR\", \"home\": false, \"fp\": 22.77, \"sd\": 10.86, \"pw\": 0.476}]"
    },
    {
     "role": "starter",
@@ -377,7 +363,7 @@
     "md_p90": 33.48,
     "md_sd": 9.66,
     "elite_own": 28,
-    "why": "23 min proj (starter, last 22), 0.86 PIR/min over 16 g · T1 vs DUB (DvP -0.6, win 66%) → 21.1",
+    "why": "23 min proj (starter, last 22), 0.86 PIR/min over 16 g · T1 vs DUB (DvP -0.6, win 65%) → 21.1",
     "flags": "",
     "captain": true,
     "first_turn": 1,
@@ -411,7 +397,7 @@
     "md_p90": 25.97,
     "md_sd": 9.61,
     "elite_own": 1,
-    "why": "24 min proj (starter, last 26), 0.52 PIR/min over 19 g · T1 vs DUB (DvP -0.6, win 66%) → 13.7",
+    "why": "24 min proj (starter, last 26), 0.52 PIR/min over 19 g · T1 vs DUB (DvP -0.6, win 65%) → 13.7",
     "flags": "",
     "captain": false,
     "first_turn": 1,
@@ -432,7 +418,7 @@
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"BAS\", \"home\": false, \"fp\": 10.12, \"sd\": 7.08, \"pw\": 0.653}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"BAS\", \"home\": false, \"fp\": 10.12, \"sd\": 7.08, \"pw\": 0.652}]"
    },
    {
     "role": "bench",
@@ -483,7 +469,7 @@
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"PAM\", \"home\": true, \"fp\": 5.14, \"sd\": 6.57, \"pw\": 0.347}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"PAM\", \"home\": true, \"fp\": 5.14, \"sd\": 6.57, \"pw\": 0.348}]"
    },
    {
     "role": "bench",
@@ -500,7 +486,7 @@
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"ULK\", \"home\": false, \"fp\": 4.29, \"sd\": 6.94, \"pw\": 0.469}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"ULK\", \"home\": false, \"fp\": 4.29, \"sd\": 6.94, \"pw\": 0.471}]"
    },
    {
     "role": "coach",
@@ -517,7 +503,7 @@
     "flags": "coach",
     "captain": false,
     "first_turn": 2,
-    "games_json": "[{\"turn\": 2, \"opp\": \"BAR\", \"home\": true, \"fp\": 6.57, \"sd\": 12.0, \"pw\": 0.595}]"
+    "games_json": "[{\"turn\": 2, \"opp\": \"BAR\", \"home\": true, \"fp\": 6.57, \"sd\": 12.0, \"pw\": 0.596}]"
    }
   ]
  },
@@ -545,18 +531,18 @@
     "md_pts": 15.91
    },
    {
-    "name": "Pablo Laso",
-    "pos": "Head Coach",
-    "team": "EFS",
-    "price": 5.4,
-    "md_pts": 6.57
-   },
-   {
     "name": "Cory Joseph",
     "pos": "Guard",
     "team": "OLY",
     "price": 7.2,
     "md_pts": 9.9
+   },
+   {
+    "name": "Pablo Laso",
+    "pos": "Head Coach",
+    "team": "EFS",
+    "price": 5.4,
+    "md_pts": 6.57
    },
    {
     "name": "Nikola Mirotic",
@@ -637,8 +623,8 @@
     "pos": "Center",
     "team": "MIL",
     "quotation": 17.7,
-    "dprice": 0.332,
-    "md_pts": 22.78,
+    "dprice": 0.331,
+    "md_pts": 22.77,
     "md_p90": 36.69,
     "md_sd": 10.86,
     "elite_own": 27,
@@ -646,7 +632,7 @@
     "flags": "",
     "captain": false,
     "first_turn": 2,
-    "games_json": "[{\"turn\": 2, \"opp\": \"VIR\", \"home\": false, \"fp\": 22.78, \"sd\": 10.86, \"pw\": 0.476}]"
+    "games_json": "[{\"turn\": 2, \"opp\": \"VIR\", \"home\": false, \"fp\": 22.77, \"sd\": 10.86, \"pw\": 0.476}]"
    },
    {
     "role": "starter",
@@ -659,7 +645,7 @@
     "md_p90": 33.48,
     "md_sd": 9.66,
     "elite_own": 28,
-    "why": "23 min proj (starter, last 22), 0.86 PIR/min over 16 g · T1 vs DUB (DvP -0.6, win 66%) → 21.1",
+    "why": "23 min proj (starter, last 22), 0.86 PIR/min over 16 g · T1 vs DUB (DvP -0.6, win 65%) → 21.1",
     "flags": "",
     "captain": false,
     "first_turn": 1,
@@ -693,7 +679,7 @@
     "md_p90": 25.97,
     "md_sd": 9.61,
     "elite_own": 1,
-    "why": "24 min proj (starter, last 26), 0.52 PIR/min over 19 g · T1 vs DUB (DvP -0.6, win 66%) → 13.7",
+    "why": "24 min proj (starter, last 26), 0.52 PIR/min over 19 g · T1 vs DUB (DvP -0.6, win 65%) → 13.7",
     "flags": "",
     "captain": false,
     "first_turn": 1,
@@ -710,7 +696,7 @@
     "md_p90": 25.12,
     "md_sd": 9.25,
     "elite_own": 7,
-    "why": "23 min proj (starter, last 26), 0.50 PIR/min over 19 g · T2 @ PRS (DvP +4.4, win 46%) → 13.3",
+    "why": "23 min proj (starter, last 26), 0.50 PIR/min over 19 g · T2 @ PRS (DvP +4.4, win 47%) → 13.3",
     "flags": "",
     "captain": false,
     "first_turn": 2,
@@ -748,7 +734,7 @@
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"PAM\", \"home\": true, \"fp\": 5.14, \"sd\": 6.57, \"pw\": 0.347}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"PAM\", \"home\": true, \"fp\": 5.14, \"sd\": 6.57, \"pw\": 0.348}]"
    },
    {
     "role": "bench",
@@ -765,7 +751,7 @@
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"ULK\", \"home\": false, \"fp\": 4.29, \"sd\": 6.94, \"pw\": 0.469}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"ULK\", \"home\": false, \"fp\": 4.29, \"sd\": 6.94, \"pw\": 0.471}]"
    },
    {
     "role": "coach",
@@ -778,7 +764,7 @@
     "md_p90": 24.62,
     "md_sd": 12.61,
     "elite_own": 0,
-    "why": "vs BES: margin +6, win 66% → EV +8.5",
+    "why": "vs BES: margin +6, win 65% → EV +8.5",
     "flags": "coach",
     "captain": false,
     "first_turn": 2,
@@ -832,18 +818,18 @@
   "summary": "Moses Wright → Dain Dainja, Awudu Abass → Tyson Ward, Tyson Carter → Evan Fournier, Anton Gavel → Pablo Laso for -5.0 pts and +0.3 credits",
   "trades_out": [
    {
-    "name": "Moses Wright",
-    "pos": "Center",
-    "team": "MIL",
-    "price": 17.7,
-    "md_pts": 22.78
-   },
-   {
     "name": "Cory Joseph",
     "pos": "Guard",
     "team": "OLY",
     "price": 7.2,
     "md_pts": 9.9
+   },
+   {
+    "name": "Moses Wright",
+    "pos": "Center",
+    "team": "MIL",
+    "price": 17.7,
+    "md_pts": 22.77
    },
    {
     "name": "Nikola Mirotic",
@@ -922,7 +908,7 @@
     "md_p90": 33.48,
     "md_sd": 9.66,
     "elite_own": 28,
-    "why": "23 min proj (starter, last 22), 0.86 PIR/min over 16 g · T1 vs DUB (DvP -0.6, win 66%) → 21.1",
+    "why": "23 min proj (starter, last 22), 0.86 PIR/min over 16 g · T1 vs DUB (DvP -0.6, win 65%) → 21.1",
     "flags": "",
     "captain": false,
     "first_turn": 1,
@@ -947,23 +933,6 @@
    },
    {
     "role": "starter",
-    "name": "Andres Feliz",
-    "pos": "Guard",
-    "team": "RMB",
-    "quotation": 10.2,
-    "dprice": 0.346,
-    "md_pts": 13.66,
-    "md_p90": 25.97,
-    "md_sd": 9.61,
-    "elite_own": 1,
-    "why": "24 min proj (starter, last 26), 0.52 PIR/min over 19 g · T1 vs DUB (DvP -0.6, win 66%) → 13.7",
-    "flags": "",
-    "captain": false,
-    "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"DUB\", \"home\": true, \"fp\": 13.66, \"sd\": 9.61, \"pw\": 0.655}]"
-   },
-   {
-    "role": "sixth",
     "name": "Evan Fournier",
     "pos": "Guard",
     "team": "OLY",
@@ -980,6 +949,23 @@
     "games_json": "[{\"turn\": 2, \"opp\": \"ASV\", \"home\": false, \"fp\": 15.91, \"sd\": 9.16, \"pw\": 0.779}]"
    },
    {
+    "role": "sixth",
+    "name": "Andres Feliz",
+    "pos": "Guard",
+    "team": "RMB",
+    "quotation": 10.2,
+    "dprice": 0.346,
+    "md_pts": 13.66,
+    "md_p90": 25.97,
+    "md_sd": 9.61,
+    "elite_own": 1,
+    "why": "24 min proj (starter, last 26), 0.52 PIR/min over 19 g · T1 vs DUB (DvP -0.6, win 65%) → 13.7",
+    "flags": "",
+    "captain": false,
+    "first_turn": 1,
+    "games_json": "[{\"turn\": 1, \"opp\": \"DUB\", \"home\": true, \"fp\": 13.66, \"sd\": 9.61, \"pw\": 0.655}]"
+   },
+   {
     "role": "bench",
     "name": "Tyson Ward",
     "pos": "Forward",
@@ -987,7 +973,7 @@
     "quotation": 9.1,
     "dprice": 0.542,
     "md_pts": 14.53,
-    "md_p90": 22.87,
+    "md_p90": 22.86,
     "md_sd": 6.51,
     "elite_own": 0,
     "why": "28 min proj (starter, last 29), 0.41 PIR/min over 19 g · T2 @ ASV (DvP +6.6, win 78%) → 14.5",
@@ -1011,7 +997,7 @@
     "flags": "only 2 game(s)",
     "captain": false,
     "first_turn": 2,
-    "games_json": "[{\"turn\": 2, \"opp\": \"IST\", \"home\": false, \"fp\": 12.99, \"sd\": 11.68, \"pw\": 0.405}]"
+    "games_json": "[{\"turn\": 2, \"opp\": \"IST\", \"home\": false, \"fp\": 12.99, \"sd\": 11.68, \"pw\": 0.404}]"
    },
    {
     "role": "bench",
@@ -1028,7 +1014,7 @@
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"PAM\", \"home\": true, \"fp\": 5.14, \"sd\": 6.57, \"pw\": 0.347}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"PAM\", \"home\": true, \"fp\": 5.14, \"sd\": 6.57, \"pw\": 0.348}]"
    },
    {
     "role": "bench",
@@ -1045,7 +1031,7 @@
     "flags": "",
     "captain": false,
     "first_turn": 1,
-    "games_json": "[{\"turn\": 1, \"opp\": \"ULK\", \"home\": false, \"fp\": 4.29, \"sd\": 6.94, \"pw\": 0.469}]"
+    "games_json": "[{\"turn\": 1, \"opp\": \"ULK\", \"home\": false, \"fp\": 4.29, \"sd\": 6.94, \"pw\": 0.471}]"
    },
    {
     "role": "coach",
@@ -1062,7 +1048,7 @@
     "flags": "coach",
     "captain": false,
     "first_turn": 2,
-    "games_json": "[{\"turn\": 2, \"opp\": \"BAR\", \"home\": true, \"fp\": 6.57, \"sd\": 12.0, \"pw\": 0.595}]"
+    "games_json": "[{\"turn\": 2, \"opp\": \"BAR\", \"home\": true, \"fp\": 6.57, \"sd\": 12.0, \"pw\": 0.596}]"
    }
   ]
  },
@@ -1093,7 +1079,7 @@
   },
   {
    "rule": "night balance",
-   "d_pts": 0.6,
+   "d_pts": 0.5,
    "out": [
     "Andres Feliz",
     "Tyson Carter"
@@ -1105,7 +1091,7 @@
   },
   {
    "rule": "3-matchday horizon (this matchday only)",
-   "d_pts": 0.8,
+   "d_pts": 0.7,
    "out": [
     "Nikos Rogkavopoulos",
     "Tyson Carter"
@@ -1153,6 +1139,14 @@
     "flags": "only 2 game(s)"
    },
    {
+    "name": "Evan Fournier",
+    "team": "OLY",
+    "price": 11.6,
+    "md_pts": 15.91,
+    "elite_own": 13,
+    "flags": ""
+   },
+   {
     "name": "Kamar Baldwin",
     "team": "MTA",
     "price": 7.5,
@@ -1167,25 +1161,9 @@
     "md_pts": 13.4,
     "elite_own": 1,
     "flags": ""
-   },
-   {
-    "name": "Andres Feliz",
-    "team": "RMB",
-    "price": 10.2,
-    "md_pts": 13.66,
-    "elite_own": 1,
-    "flags": ""
    }
   ],
   "Forward": [
-   {
-    "name": "Tyson Ward",
-    "team": "OLY",
-    "price": 9.1,
-    "md_pts": 14.53,
-    "elite_own": 0,
-    "flags": ""
-   },
    {
     "name": "Lamar Stevens",
     "team": "PAR",
@@ -1198,7 +1176,7 @@
     "name": "Ish Wainright",
     "team": "HTA",
     "price": 6.7,
-    "md_pts": 9.2,
+    "md_pts": 9.19,
     "elite_own": 0,
     "flags": ""
    },
@@ -1217,6 +1195,14 @@
     "md_pts": 25.55,
     "elite_own": 23,
     "flags": ""
+   },
+   {
+    "name": "Mbaye Ndiaye",
+    "team": "OLY",
+    "price": 8.8,
+    "md_pts": 11.31,
+    "elite_own": 0,
+    "flags": ""
    }
   ],
   "Center": [
@@ -1224,7 +1210,7 @@
     "name": "Jasiel Rivero",
     "team": "VBC",
     "price": 7.7,
-    "md_pts": 10.95,
+    "md_pts": 10.94,
     "elite_own": 0,
     "flags": ""
    },
