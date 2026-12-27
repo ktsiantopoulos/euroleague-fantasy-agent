@@ -5,27 +5,27 @@
 | player | pos | club | price | top own% | global% | captain # |
 |---|---|---|---|---|---|---|
 | Theo Maledon | G | RMB | 15.3 | 28 | 33 | 5 |
-| Moses Wright | C | MIL | 17.3 | 27 | 30 | 54 |
+| Moses Wright | C | MIL | 17.3 | 27 | 29 | 54 |
 | Sasha Vezenkov | F | OLY | 19.7 | 23 | 37 | 39 |
 | Aliou Diarra | C | VIR | 13.8 | 17 | 35 | 0 |
 | Chris Jones | G | CZV | 13.7 | 17 | 22 | 0 |
 | Azuolas Tubelis | F | ZAL | 13.8 | 16 | 28 | 0 |
-| Ibon Navarro | H | CZV | 7.1 | 15 | 20 | 0 |
+| Ibon Navarro | H | CZV | 7.1 | 15 | 19 | 0 |
 | Evan Fournier | G | OLY | 11.8 | 13 | 19 | 0 |
 | Nikos Rogkavopoulos | F | PAO | 4.6 | 13 | 15 | 0 |
 | Awudu Abass | F | VIR | 5.0 | 9 | 8 | 0 |
 | Mikael Jantunen | F | RMB | 6.2 | 9 | 8 | 0 |
 | Georgios Bartzokas | H | OLY | 10.4 | 7 | 7 | 0 |
-| Tyson Carter | G | CZV | 9.6 | 7 | 14 | 0 |
+| Tyson Carter | G | CZV | 9.6 | 7 | 13 | 0 |
 | Carlik Jones | G | PAR | 16.4 | 7 | 26 | 1 |
-| Nikola Milutinov | C | OLY | 12.5 | 7 | 5 | 0 |
+| Nikola Milutinov | C | OLY | 12.5 | 7 | 4 | 0 |
 | Stefan Joksimovic | F | KBA | 5.2 | 7 | 18 | 0 |
 | Leandro Bolmaro | G | MIL | 9.6 | 4 | 2 | 0 |
 | Chima Moneke | F | CZV | 14.5 | 4 | 8 | 0 |
 | Ognjen Dobric | F | CZV | 4.5 | 4 | 11 | 0 |
 | Perry Dozier | G | EFS | 5.3 | 4 | 2 | 0 |
 
-**Most over-owned by the elite vs the crowd** (where their edge is): Leandro Bolmaro (+2 pp), Perry Dozier (+2 pp), Nikola Milutinov (+2 pp), Awudu Abass (+1 pp), Mikael Jantunen (+1 pp), Nigel Williams-Goss (+0 pp), Georgios Bartzokas (+0 pp), Reggie Perry (+0 pp)
+**Most over-owned by the elite vs the crowd** (where their edge is): Nikola Milutinov (+3 pp), Leandro Bolmaro (+2 pp), Perry Dozier (+2 pp), Awudu Abass (+1 pp), Mikael Jantunen (+1 pp), Nigel Williams-Goss (+0 pp), Georgios Bartzokas (+0 pp), Reggie Perry (+0 pp)
 
 ## Captain choices (top 3 per matchday)
 - MD1: Sasha Vezenkov (229), Jonas Valanciunas (39), Mathias Lessort (28)
@@ -43,7 +43,7 @@
 - MD13: Sasha Vezenkov (107), TJ Shorts (45), Nadir Hifi (27)
 - MD14: Sasha Vezenkov (135), Moses Wright (41), Theo Maledon (10)
 - MD15: Sasha Vezenkov (82), Nadir Hifi (33), Moses Wright (28)
-- MD16: Moses Wright (107), Carlik Jones (24), Nadir Hifi (6)
+- MD16: Moses Wright (107), Carlik Jones (24), Aliou Diarra (6)
 - MD17: Theo Maledon (60), Moses Wright (58), Aliou Diarra (4)
 - MD18: Theo Maledon (90), Elijah Bryant (14), Moses Wright (8)
 - MD19: Moses Wright (54), Sasha Vezenkov (39), Theo Maledon (5)
@@ -95,7 +95,7 @@
 - MD12: Saras Jasikevicius (129), Tomas Masiulis (80), Mantas Sernius (9)
 - MD13: Pablo Laso (100), Anton Gavel (42), Xavier Albert (41)
 - MD14: Ibon Navarro (105), Pedro Martinez (28), Pablo Laso (13)
-- MD15: Georgios Bartzokas (135), Maxime Lefevre (8), Saras Jasikevicius (8)
+- MD15: Georgios Bartzokas (135), Maxime Lefevre (8), Pedro Martinez (8)
 - MD16: Luca Banchi (59), Dimitris Itoudis (29), Tomas Masiulis (24)
 - MD17: Alex Mumbru (80), Pedro Martinez (41), Luca Banchi (2)
 - MD18: Saras Jasikevicius (50), Ibon Navarro (49), Xavi Pascual (17)

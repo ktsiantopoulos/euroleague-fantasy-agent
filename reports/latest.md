@@ -1,12 +1,12 @@
-## run reason: daily  (deadline 2026-12-29T17:44:00+00:00, 79.97 h away)
+## run reason: manual  (deadline 2026-12-29T17:44:00+00:00, 54.62 h away)
 ## pull-official
-E2026: 190 games played, 10 box scores fetched now
+E2026: 190 games played, 0 box scores fetched now
 
 ## pull-platform
 pulled -> 
 /home/runner/work/euroleague-fantasy-agent/euroleague-fantasy-agent/data/raw/fan
 taking/md_20
-team: UnderTakers86  credits: 122.2  trades used: 0/4
+team: UnderTakers86  credits: 122.2  trades used: 4/4
 
 ## pull-external
   fantasyedge: 365 players, 15 columns kept
@@ -18,10 +18,10 @@ season
 E2026     190  4546           0
 teams mapped: 20; needs attention: 0
 method
-surname+team        320
+surname+team        319
 UNMATCHED            23
 coach                20
-surname+any-team      2
+surname+any-team      3
 team context: 20 clubs · usage: 316 players · FDR: 20 clubs x next 5
 price base: fantasyedge 240, top100_md1 122, first_seen 15
 matchdays: 38 (one per round) · current MD 20 = R20, nights T1=2026-12-29, 
@@ -173,7 +173,7 @@ learn: train R4-R17, hold-out R18, R19
 health: no drift flags
 
 ## top-100
-top-100: 267 roster previews fetched now
+top-100: 0 roster previews fetched now
 # Top-363 managers — matchdays 1–19
 
 ## Ownership in the top 363, matchday 19
@@ -181,7 +181,7 @@ top-100: 267 roster previews fetched now
 | player | pos | club | price | top own% | global% | captain # |
 |---|---|---|---|---|---|---|
 | Theo Maledon | G | RMB | 15.3 | 28 | 33 | 5 |
-| Moses Wright | C | MIL | 17.3 | 27 | 30 | 54 |
+| Moses Wright | C | MIL | 17.3 | 27 | 29 | 54 |
 | Sasha Vezenkov | F | OLY | 19.7 | 23 | 37 | 39 |
 | Aliou Diarra | C | VIR | 13.8 | 17 | 35 | 0 |
 | Chris Jones | G | CZV | 13.7 | 17 | 22 | 0 |

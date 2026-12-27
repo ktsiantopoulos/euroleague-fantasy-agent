@@ -1,6 +1,6 @@
 {
  "matchday": 20,
- "frozen_utc": "2026-12-26T10:04:37Z",
+ "frozen_utc": "2026-12-27T11:14:49Z",
  "lock_utc": "2026-12-29T17:44:00Z",
  "budget": 122.2,
  "trades_left": 4,
@@ -36,7 +36,7 @@
     "pos": "Forward",
     "role": "starter",
     "captain": false,
-    "md_pts": 23.22,
+    "md_pts": 23.23,
     "md_sd": 8.66
    },
    {
@@ -45,7 +45,7 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 19.94,
+    "md_pts": 19.95,
     "md_sd": 9.86
    },
    {
@@ -63,7 +63,7 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 13.71,
+    "md_pts": 13.72,
     "md_sd": 9.8
    },
    {
@@ -72,7 +72,7 @@
     "pos": "Forward",
     "role": "sixth",
     "captain": false,
-    "md_pts": 10.31,
+    "md_pts": 10.3,
     "md_sd": 7.22
    },
    {
@@ -81,7 +81,7 @@
     "pos": "Guard",
     "role": "bench",
     "captain": false,
-    "md_pts": 15.06,
+    "md_pts": 15.07,
     "md_sd": 9.35
    },
    {
@@ -90,7 +90,7 @@
     "pos": "Guard",
     "role": "bench",
     "captain": false,
-    "md_pts": 9.68,
+    "md_pts": 9.69,
     "md_sd": 8.46
    },
    {
@@ -99,7 +99,7 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 5.49,
+    "md_pts": 5.5,
     "md_sd": 6.7
    },
    {
@@ -108,7 +108,7 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 5.06,
+    "md_pts": 5.07,
     "md_sd": 7.08
    },
    {
@@ -123,7 +123,7 @@
   ]
  },
  "best": {
-  "expected": 169.7,
+  "expected": 169.4,
   "captain": "Moses Wright",
   "squad": [
    {
@@ -141,7 +141,7 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 22.58,
+    "md_pts": 22.59,
     "md_sd": 10.6
    },
    {
@@ -150,17 +150,8 @@
     "pos": "Forward",
     "role": "starter",
     "captain": false,
-    "md_pts": 20.16,
+    "md_pts": 20.17,
     "md_sd": 7.94
-   },
-   {
-    "platform_id": "3850",
-    "name": "Theo Maledon",
-    "pos": "Guard",
-    "role": "starter",
-    "captain": false,
-    "md_pts": 19.94,
-    "md_sd": 9.86
    },
    {
     "platform_id": "7424",
@@ -175,10 +166,19 @@
     "platform_id": "3851",
     "name": "Andres Feliz",
     "pos": "Guard",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 13.72,
+    "md_sd": 9.8
+   },
+   {
+    "platform_id": "3850",
+    "name": "Theo Maledon",
+    "pos": "Guard",
     "role": "sixth",
     "captain": false,
-    "md_pts": 13.71,
-    "md_sd": 9.8
+    "md_pts": 19.95,
+    "md_sd": 9.86
    },
    {
     "platform_id": "3846",
@@ -195,7 +195,7 @@
     "pos": "Guard",
     "role": "bench",
     "captain": false,
-    "md_pts": 9.68,
+    "md_pts": 9.69,
     "md_sd": 8.46
    },
    {
@@ -204,7 +204,7 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 5.49,
+    "md_pts": 5.5,
     "md_sd": 6.7
    },
    {
@@ -213,7 +213,7 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 5.06,
+    "md_pts": 5.07,
     "md_sd": 7.08
    },
    {
@@ -222,15 +222,15 @@
     "pos": "Head Coach",
     "role": "coach",
     "captain": false,
-    "md_pts": 9.38,
+    "md_pts": 8.98,
     "md_sd": 12.86
    }
   ],
   "trades_out": [
-   "Nikola Mirotic",
-   "Evan Fournier",
    "Sasha Vezenkov",
-   "Pablo Laso"
+   "Pablo Laso",
+   "Evan Fournier",
+   "Nikola Mirotic"
   ],
   "trades_in": [
    "Carlik Jones",
@@ -279,7 +279,7 @@
  },
  "variant": {
   "mu_price": 8.0,
-  "expected": 169.7,
+  "expected": 167.9,
   "captain": "Moses Wright",
   "squad": [
    {
@@ -297,7 +297,7 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 22.58,
+    "md_pts": 22.59,
     "md_sd": 10.6
    },
    {
@@ -306,7 +306,7 @@
     "pos": "Forward",
     "role": "starter",
     "captain": false,
-    "md_pts": 20.16,
+    "md_pts": 20.17,
     "md_sd": 7.94
    },
    {
@@ -315,7 +315,7 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 19.94,
+    "md_pts": 19.95,
     "md_sd": 9.86
    },
    {
@@ -333,7 +333,7 @@
     "pos": "Guard",
     "role": "sixth",
     "captain": false,
-    "md_pts": 13.71,
+    "md_pts": 13.72,
     "md_sd": 9.8
    },
    {
@@ -351,17 +351,17 @@
     "pos": "Guard",
     "role": "bench",
     "captain": false,
-    "md_pts": 9.68,
+    "md_pts": 9.69,
     "md_sd": 8.46
    },
    {
-    "platform_id": "8644",
-    "name": "Stefan Joksimovic",
+    "platform_id": "7243",
+    "name": "Nathan Sestina",
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 5.49,
-    "md_sd": 6.7
+    "md_pts": 7.4,
+    "md_sd": 6.27
    },
    {
     "platform_id": "3936",
@@ -369,31 +369,31 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 5.06,
+    "md_pts": 5.07,
     "md_sd": 7.08
    },
    {
-    "platform_id": "4172",
-    "name": "Sergio Scariolo",
+    "platform_id": "3921",
+    "name": "Pablo Laso",
     "pos": "Head Coach",
     "role": "coach",
     "captain": false,
-    "md_pts": 9.38,
+    "md_pts": 6.57,
     "md_sd": 12.86
    }
   ],
   "trades_out": [
-   "Nikola Mirotic",
-   "Evan Fournier",
    "Sasha Vezenkov",
-   "Pablo Laso"
+   "Evan Fournier",
+   "Nikola Mirotic",
+   "Stefan Joksimovic"
   ],
   "trades_in": [
    "Carlik Jones",
    "Dario Saric",
    "Tyson Ward",
-   "Sergio Scariolo"
+   "Nathan Sestina"
   ],
-  "price_gain": 0.64
+  "price_gain": 0.76
  }
 }
