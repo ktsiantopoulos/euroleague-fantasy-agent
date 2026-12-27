@@ -15,7 +15,7 @@ from dataclasses import dataclass
 import pandas as pd
 
 from elfa.config import PROCESSED
-from elfa.model.scorecard import actual_points, score
+from elfa.model.scorecard import actual_points, score_planned
 from elfa.optimise.lineup import optimise
 
 
@@ -31,6 +31,14 @@ class Case:
 
 def _squad(sol) -> list[dict]:
     return [{"platform_id": str(r.platform_id), "role": r.role, "captain": bool(r.captain)} for r in sol.squad.itertuples()]
+
+
+def _plan(sol) -> dict | None:
+    """Captain plan of a solution in the scorecard's form (fallback looked up by name in the squad)."""
+    if not getattr(sol, "captain_fallback", None):
+        return None
+    hit = sol.squad[sol.squad.name == sol.captain_fallback]
+    return {"fallback_id": str(hit.platform_id.iloc[0]), "threshold": sol.captain_threshold} if len(hit) else None
 
 
 def load_cases() -> list[Case]:
@@ -51,7 +59,7 @@ def load_cases() -> list[Case]:
 def replay(case: Case, **kw) -> dict:
     hold = optimise(case.proj, case.budget, case.baseline_ids, case.max_trades, lock_squad=True)
     best = optimise(case.proj, case.budget, case.baseline_ids, case.max_trades, **kw)
-    hold_act, best_act = score(_squad(hold), case.pts), score(_squad(best), case.pts)
+    hold_act, best_act = score_planned(_squad(hold), case.pts, _plan(hold)), score_planned(_squad(best), case.pts, _plan(best))
     return {
         "matchday": case.matchday, **kw,
         "n_trades": len(best.trades_in), "trades_in": ", ".join(best.trades_in), "trades_out": ", ".join(best.trades_out),

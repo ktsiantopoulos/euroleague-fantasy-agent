@@ -16,12 +16,13 @@ from elfa.features.matchdays import matchday_turns
 from elfa.features.trade_windows import FULL_HORIZON, horizon_length, next_window
 from elfa.ingest.odds import fetch_odds, odds_dir
 from elfa.model.baseline import changes_between, trade_baseline
-from elfa.model.inround import simulate
+from elfa.model.inround import between_nights, between_nights_lines, realised_from_boxscores, simulate
 from elfa.model.optimise_bridge import run_optimiser
 from elfa.model.prices import HORIZON_DECAY, expected_price_change, fit_price_model
 from elfa.model.prices import summary as price_model_summary
 from elfa.model.projection import Params, project
 from elfa.model.teams import (
+    g_played,
     load_schedule,
     matchday_games,
     team_ratings,
@@ -30,7 +31,10 @@ from elfa.model.teams import (
 )
 from elfa.optimise import lineup as L
 
-ELITE_TILT = 0.04   # 4% at 100% top-100 ownership
+# Consensus tilt: expected points scaled by top-100 ownership. Off since the 2026-12-27 review - over MD 8-19
+# ownership added nothing to the projection (coefficient 0.02 points per ownership point, t = 0.7). The column
+# stays in the report as information.
+ELITE_TILT = 0.0
 
 
 def _fmt_squad(sq: pd.DataFrame) -> str:
@@ -117,9 +121,28 @@ def _blocked_lines(proj: pd.DataFrame, best) -> list[str]:
     return [f"- {r.name} ({r.pos[0]}, {r.team}, {r.quotation} cr): {r.md_pts} pts projected — {r.reason}" for r in b.head(8).itertuples()]
 
 
+def _captain_record(sol) -> dict | None:
+    """Captain plan in the form the scorecard replays: fallback starter's id and the score below which to move."""
+    if not getattr(sol, "captain_fallback", None):
+        return None
+    hit = sol.squad[sol.squad.name == sol.captain_fallback]
+    if not len(hit):
+        return None
+    return {"start": sol.captain, "fallback": sol.captain_fallback, "fallback_id": str(hit.platform_id.iloc[0]),
+            "threshold": sol.captain_threshold, "option": sol.captain_option}
+
+
+def _captain_line(sol) -> str:
+    if sol.captain_fallback:
+        return (f"**{sol.captain}** starts as captain (he plays first). After his game: keep him if he scored "
+                f"**{sol.captain_threshold:.1f} or more**, otherwise move the captaincy to **{sol.captain_fallback}** "
+                f"(worth {sol.captain_option:+.1f} expected points over a fixed captain)")
+    return f"**{sol.captain}**"
+
+
 def _fmt_variant(best, variant, vdiff: dict, mu_mkt: float, horizon_txt: str = "3 matchdays") -> str:
     rows = [
-        "| | Recommendation (μ = 0) | Market variant |",
+        "| | Recommendation (μ = 0) | Challenger variant |",
         "|---|---|---|",
         f"| Expected pts | {best.expected_md_pts} | {variant.expected_md_pts} ({vdiff['d_pts']:+.1f}) |",
         f"| Expected Δbudget, {horizon_txt} | {best.price_gain:+.1f} | {variant.price_gain:+.1f} ({vdiff['d_price']:+.1f}) |",
@@ -131,8 +154,8 @@ def _fmt_variant(best, variant, vdiff: dict, mu_mkt: float, horizon_txt: str = "
         return "\n".join(rows)
     ch = "; ".join(f"{s_['out']} → {s_['in']} ({s_['d_pts']:+.1f} pts, {s_['d_price']:+.1f} cr)" for s_ in vdiff["swaps"] if s_["out"] and s_["in"])
     rows.append(f"| Changes | — | {ch or vdiff['summary']} |")
-    rows += ["", "_Both squads are frozen before the lock and scored after the round (scorecard: 'market variant' column); "
-             "once the variant has beaten the recommendation over several matchdays, raise MU_PRICE._"]
+    rows += ["", "_Both squads are frozen before the lock and scored after the round (scorecard: 'challenger variant' column); "
+             "the challenger is promoted only once it has beaten the recommendation over several matchdays._"]
     return "\n".join(rows)
 
 
@@ -183,6 +206,15 @@ def recommend(horizon_rounds: tuple[int, int, int] | None = None, mu_price: floa
     # One fantasy matchday == one EuroLeague round. The platform's `num_rounds` is the number of game
     # nights (turns) inside the matchday — never use it to span several EuroLeague rounds.
     first = matchday_games(schedule, md_number)
+    # Between game nights the platform's "current round" can already point at the next night; trades are closed
+    # all the same once any game of this matchday's own round has been played.
+    own_round = [g for g in first if g.round == md_number]
+    n_done = sum(g_played(schedule, g.game_code) for g in own_round)
+    in_round = bool(own_round) and 0 < n_done < len(own_round)
+    if in_round and base.open:
+        base = trade_baseline(md_dir, tmd, cfg, market_ids, now=dt.datetime.max.replace(tzinfo=dt.UTC))
+        trades_left = base.trades_left
+        print(f"  matchday in progress ({n_done}/{len(own_round)} games played): trades closed")
     start_next = (first[-1].round + 1) if first else None
     second = upcoming_rounds(schedule, 1, start_next) if start_next else []
     third = upcoming_rounds(schedule, 1, start_next + 1) if start_next else []
@@ -213,7 +245,7 @@ def recommend(horizon_rounds: tuple[int, int, int] | None = None, mu_price: floa
     proj["md_pts"] = (proj.md_pts * tilt).round(2)
     proj["horizon_pts"] = (proj.horizon_pts * tilt).round(2)
     proj["md_p90"] = (proj.md_p90 * tilt).round(2)
-    # market: expected price move over the horizon from (projection - season average), refit on the price log each run
+    # market: expected price move over the horizon from the projection and the current price, refit on the price log each run
     price_model = fit_price_model()
     epc = expected_price_change(proj, price_model, horizon_mds=n_horizon)
     proj["dprice"] = proj.platform_id.map(epc).fillna(0.0)
@@ -232,10 +264,12 @@ def recommend(horizon_rounds: tuple[int, int, int] | None = None, mu_price: floa
     hurdle = L.hurdle_for(base.max_trades)
     best = run_optimiser(proj, budget, base.ids, trades_left, mu, lock_squad=False, keep_ids=keep_ids, exp_price_change=epc,
                          trade_hurdle=hurdle)
-    # market variant: same rules, the market term at its season-long value; shown as a diff and scored alongside
+    # challenger variant: the market term at its season-long value plus a higher trade hurdle (off on extra-trade
+    # matchdays, like the normal hurdle); shown as a diff and scored alongside
     mu_mkt = L.MU_PRICE_MARKET
+    v_hurdle = hurdle if base.max_trades > L.STANDARD_TRADES else L.VARIANT_TRADE_HURDLE
     variant = run_optimiser(proj, budget, base.ids, trades_left, mu_mkt, lock_squad=False, keep_ids=keep_ids, exp_price_change=epc,
-                            trade_hurdle=hurdle)
+                            trade_hurdle=v_hurdle)
     vdiff = variant_diff(best, variant)
     rcosts = L.rule_costs(proj, budget, base.ids, trades_left, best, trade_hurdle=hurdle, exp_price_change=epc) if base.open else []
     # what to change on the platform to get from the pending squad to the recommended one
@@ -260,6 +294,19 @@ def recommend(horizon_rounds: tuple[int, int, int] | None = None, mu_price: floa
     nights_txt = ", ".join(f"T{i + 1}={d[5:]}" for i, d in enumerate(nights))
     plan_best = simulate(best.squad)
     plan_hold = simulate(hold.squad)
+    # between game nights: what to change now, from the scores already in
+    bn, bn_lines = None, []
+    if in_round:
+        box = realised_from_boxscores(pg, schedule, player_map, md_number)
+        bn = between_nights(roster.get("players", []), proj, box)
+        if bn["state"] == "between":
+            left = sorted(g.date_utc for g in own_round if not g_played(schedule, g.game_code))
+            next_tip = left[0][:16].replace("T", " ") if left else "unknown"
+            bn_lines = ["", "## Between-nights plan",
+                        f"**Between nights: next tip-off {next_tip} UTC** ({n_done} of {len(own_round)} games played; trades are closed, "
+                        "only bench swaps and the captaincy can change).",
+                        ""] + between_nights_lines(bn)
+        print(f"  between nights: {bn['state']}, {len(bn['swaps'])} swap(s), captain move: {bool(bn['captain'])}")
     lines = [
         f"# Recommendation — matchday {md_number} ({rounds_txt})",
         "",
@@ -269,7 +316,7 @@ def recommend(horizon_rounds: tuple[int, int, int] | None = None, mu_price: floa
          f"trades {trades_left} vs the {base.label} ({base.pending_trades} pending on the platform) · "
          f"odds {'ON (' + str(len(odds)) + ' games)' if odds else 'OFF (model margins)'}"),
         f"_{base.note}_",
-    ] + _stale_warning(md_number, first, cfg) + [
+    ] + _stale_warning(md_number, first, cfg) + bn_lines + [
         "",
         "## Decision",
     ] + ([(f"- **Unlimited trade window after R{window[0]} ({window[1]}):** planning horizon cut to {horizon_txt} — "
@@ -287,10 +334,11 @@ def recommend(horizon_rounds: tuple[int, int, int] | None = None, mu_price: floa
     ] + ([f"- **To do on the platform** (from what you have selected now): remove {', '.join(to_undo) or '—'} → add {', '.join(to_add) or '—'}"
           if (to_undo or to_add) else "- **Nothing to change on the platform** — your pending squad is already the recommendation."]
          if base.open else []) + [
-        f"- Captain **{best.captain}**, coach **{best.coach}**." + (f" Kept by request: {', '.join(keep)}." if keep else ""),
+        (f"- Matchday in progress: captain and swaps are in the between-nights plan above. Coach **{best.coach}**." if in_round else
+         f"- Captain: {_captain_line(best)}. Coach **{best.coach}**.") + (f" Kept by request: {', '.join(keep)}." if keep else ""),
         f"- Market: recommended squad expected to move **{best.price_gain:+.1f} credits** over the next {horizon_txt} "
         f"(locked squad {hold.price_gain:+.1f}" + (f"; μ = {mu:.1f} pts/credit in the objective, {best.price_value:+.1f} pts" if mu else "; not in the objective") + "). "
-        + (f"Market variant (μ = {mu_mkt:.0f}): {vdiff['summary']} — see below." if vdiff["differs"] else f"The market variant (μ = {mu_mkt:.0f}) picks the same squad."),
+        + (f"Challenger variant (μ = {mu_mkt:.0f}, hurdle {v_hurdle:.0f}): {vdiff['summary']} — see below." if vdiff["differs"] else f"The challenger variant (μ = {mu_mkt:.0f}, hurdle {v_hurdle:.0f}) picks the same squad."),
         "",
         "## Recommended squad (with trades)",
         _fmt_squad(best.squad),
@@ -299,7 +347,7 @@ def recommend(horizon_rounds: tuple[int, int, int] | None = None, mu_price: floa
         "- " + ("\n- ".join(plan_best.notes) if plan_best.notes else "no frequent swaps — the lineup is mostly set-and-forget"),
         "- Rule of thumb after each night: promote a not-yet-played bench player over a field player of the same position whose realised score is below the bench player's expectation; move the captaincy to the not-yet-played starter with the highest expectation if it beats the captain's realised total.",
         "",
-        f"## Market variant (μ = {mu_mkt:.0f} pts/credit) vs the recommendation",
+        f"## Challenger variant (μ = {mu_mkt:.0f} pts/credit, trade hurdle {v_hurdle:.0f}) vs the recommendation",
         _fmt_variant(best, variant, vdiff, mu_mkt, horizon_txt),
         "",
         f"## {base.label.capitalize()}, best lineup (no trades)",
@@ -335,10 +383,11 @@ def recommend(horizon_rounds: tuple[int, int, int] | None = None, mu_price: floa
         "## Assumptions still to confirm",
         "- Coach: win by 21+ set to +25 (user-provided; not yet observed in API data).",
         "- Starting five constrained to 1–3 players per position (covers the platform's formations).",
-        (f"- Market term: {price_model_summary(price_model)}; a player's expected move over the horizon is that slope × (projection − season average), "
-         f"decayed ×{HORIZON_DECAY} per matchday, valued at μ = {mu:.1f} expected points per credit (frontier ≈ 0.95 pts/credit/matchday, re-spent every remaining round). "
+        (f"- Market term: {price_model_summary(price_model)}; a player's expected move over the horizon is that rule applied to his projection and price, "
+         f"decayed ×{HORIZON_DECAY} per matchday, valued at μ = {mu:.1f} expected points per credit in the recommendation and {mu_mkt:.0f} in the challenger variant. "
          "Δprice column = expected credits over the horizon."),
-        "- Elite-consensus tilt: expected points scaled by up to +4% at 100% top-100 ownership (raw model value kept as md_pts_model).",
+        "- Captain: chosen for the option to move the armband after his game (a captain who plays first can be replaced by a later starter, never the other way round).",
+        "- Top-100 ownership is shown for information only; it no longer changes the projection.",
         f"- Soft rules from the top-100 study: {L.CLUB_CAP_PENALTY:.0f} points penalty per player above {L.SOFT_CLUB_CAP} from one club; {L.BENCH_FLOOR_PENALTY} point per credit for bench players under {L.BENCH_PRICE_FLOOR:.1f}.",
         f"- Trade discipline: each incoming player must clear {hurdle:.1f} pts + {L.TRADE_SD_PENALTY:.2f}×sd"
         + (f" (extra-trade matchday: {base.max_trades} changes, hurdle off; normally {L.TRADE_HURDLE:.1f})" if base.max_trades > L.STANDARD_TRADES else "")
@@ -385,7 +434,9 @@ def recommend(horizon_rounds: tuple[int, int, int] | None = None, mu_price: floa
                     "coach": pending.coach, "squad": _records(pending.squad), "differs": pending is not hold},
         "changes_vs_pending": {"remove": _pl(to_undo), "add": _pl(to_add)},
         "hold": {"expected": hold.expected_md_pts, "inround_gain": round(plan_hold.gain, 1), "cost": hold.cost, "status": hold.status, "captain": hold.captain, "coach": hold.coach, "squad": _records(hold.squad)},
+        "between_nights": ({"state": bn["state"], "swaps": bn["swaps"], "captain": bn["captain"]} if bn else None),
         "best": {"expected": best.expected_md_pts, "inround_gain": round(plan_best.gain, 1), "cost": best.cost, "status": best.status, "captain": best.captain, "coach": best.coach,
+                 "captain_plan": _captain_record(best),
                  "trades_out": _pl(best.trades_out), "trades_in": _pl(best.trades_in), "squad": _records(best.squad), "plan": plan_best.notes},
         "variant": {"mu_price": mu_mkt, "expected": variant.expected_md_pts, "price_gain": variant.price_gain, "cost": variant.cost,
                     "status": variant.status, "captain": variant.captain, "coach": variant.coach, "differs": vdiff["differs"],
@@ -436,13 +487,17 @@ def freeze_if_pre_lock(md_number: int, proj: pd.DataFrame, first: list, base, ho
     decision = {
         "matchday": md_number, "frozen_utc": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "lock_utc": lock.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "budget": budget, "trades_left": trades_left, "baseline_ids": sorted(base.ids),
-        "hold": {"expected": float(hold.expected_md_pts), "captain": hold.captain, "squad": _squad_records(hold)},
+        "hold": {"expected": float(hold.expected_md_pts), "captain": hold.captain, "squad": _squad_records(hold),
+                 "captain_plan": _captain_record(hold)},
         "best": {"expected": float(best.expected_md_pts), "captain": best.captain, "squad": _squad_records(best),
+                 "captain_plan": _captain_record(best),
                  "trades_out": best.trades_out, "trades_in": best.trades_in, "price_gain": float(getattr(best, "price_gain", 0.0))},
         "params": dataclasses.asdict(params or Params.load()),
     }
     if variant is not None:
-        decision["variant"] = {"mu_price": float(L.MU_PRICE_MARKET), "expected": float(variant.expected_md_pts), "captain": variant.captain,
+        decision["variant"] = {"mu_price": float(L.MU_PRICE_MARKET), "trade_hurdle": float(L.VARIANT_TRADE_HURDLE),
+                               "kind": "challenger (pts+price rule)", "captain_plan": _captain_record(variant),
+                               "expected": float(variant.expected_md_pts), "captain": variant.captain,
                                "squad": _squad_records(variant), "trades_out": variant.trades_out, "trades_in": variant.trades_in,
                                "price_gain": float(getattr(variant, "price_gain", 0.0))}
     (PROCESSED / f"decision_md{md_number:02d}_locked.json").write_text(json.dumps(decision, indent=1, default=str), encoding="utf-8")

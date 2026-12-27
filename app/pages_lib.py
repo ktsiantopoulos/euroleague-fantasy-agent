@@ -351,7 +351,7 @@ def page_recommendation(proj: pd.DataFrame, md: int):
                 if sw:
                     st.dataframe(pd.DataFrame(sw).rename(columns={"out": "Out", "in": "In", "pos": "Pos", "d_pts": "Δ exp pts", "d_price": "Δ credits"}),
                                  hide_index=True, use_container_width=True)
-            st.caption("Both squads are frozen before the lock and scored after the round — see the 'market variant' column of the scorecard on the Model health page.")
+            st.caption("Both squads are frozen before the lock and scored after the round — see the 'challenger variant' column of the scorecard on the Model health page.")
     mk = rec.get("market") or {}
     if mk:
         model = mk.get("model") or {}
@@ -359,7 +359,8 @@ def page_recommendation(proj: pd.DataFrame, md: int):
         st.caption(f"Market: recommended squad expected to move {mk.get('best_price_gain', 0):+.1f} credits over the horizon "
                    f"(locked squad {mk.get('hold_price_gain', 0):+.1f}) · valued at μ = {mk.get('mu_price', 0):.1f} pts/credit "
                    f"({mk.get('best_price_value', 0):+.1f} pts in the objective, not in the expected points) · "
-                   f"price model Δ = {model.get('slope', 0.03):.3f} × (pts − avg), {fit}")
+                   + (f"price model Δ = {model.get('intercept', 0):+.2f} + {model.get('slope', 0.03):.4f} × pts {model.get('price_coef', 0):+.4f} × price, {fit}"
+                      if "price_coef" in model else f"price model Δ = {model.get('slope', 0.03):.3f} × (pts − avg), {fit}"))
     st.write("")
     left, right = st.columns([2.2, 1])
     with left:

@@ -18,6 +18,15 @@ import pandas as pd
 from elfa.model.teams import Game, coach_ev, margin_mu, win_prob
 
 WIN_BONUS = 0.10
+# Players the platform lists at <= 50% to play scored about half of what `prob_play x PIR` projected
+# (MD 8-19, 128 player-matchdays: projected 2.9, actual 1.6), so their chance to play is cut again by this factor.
+DOUBTFUL_MAX_PROB = 0.5
+DOUBTFUL_HAIRCUT = 0.5
+
+
+def effective_prob_play(prob_play: float) -> float:
+    """Chance to play used in the projection: the platform's value, halved again at or below DOUBTFUL_MAX_PROB."""
+    return prob_play * DOUBTFUL_HAIRCUT if 0.0 < prob_play <= DOUBTFUL_MAX_PROB else prob_play
 
 
 @dataclass
@@ -32,6 +41,9 @@ class Params:
     dnp_recent_penalty: float = 0.5                            # multiply minutes if last game was a DNP
     minutes_sample_prior: float = 0.5                          # n/(n+0.5): 1 game -> 0.67, 7 games -> 0.93
     sd_scale: float = 1.0                                      # calibration: multiplies every sd (fit so 80% intervals hold 80%)
+    minutes_halflife: float = 0.0                              # > 0: minutes = exponentially weighted mean of all games (half-life in games)
+                                                               # instead of w_minutes; DNP penalty and sample prior then do not apply
+    pos_prior: bool = False                                    # shrink PIR/min toward the player's position mean, not the league mean
     bias: dict = field(default_factory=dict)                   # "pos|minutes band" -> multiplier on projected points (shrunk, guarded)
     tier_bias: dict = field(default_factory=dict)              # season-start price band (cheap/mid/premium) -> multiplier, all minutes (shrunk, guarded)
     flags: dict = field(default_factory=dict)
@@ -135,23 +147,39 @@ def bias_factor(p: "Params", pos: str | None, min_hat: float) -> float:
     return float((p.bias or {}).get(f"{pos}|{minutes_band(min_hat)}", 1.0))
 
 
+def position_rates(pg: pd.DataFrame) -> dict[str, float]:
+    """PIR per minute by fantasy position over the played games in `pg` (empty when `pg` carries no positions)."""
+    if "fpos" not in pg:
+        return {}
+    pl = pg[pg.minutes > 0]
+    g = pl.groupby("fpos").agg(pir=("pir", "sum"), minutes=("minutes", "sum"))
+    return {k: float(r.pir / r.minutes) for k, r in g.iterrows() if r.minutes > 0}
+
+
 def _player_form(pg: pd.DataFrame, league_rate: float, league_sd: float, p: Params) -> pd.DataFrame:
     """One row per person code with minutes_hat, rate_hat, sd, n_games, last_minutes."""
     rows = []
+    pos_rate = position_rates(pg) if p.pos_prior else {}
+    has_pos = "fpos" in pg
     for code, g in pg.sort_values("date_utc").groupby("player_code"):
         mins = g.minutes.to_numpy()
         pirs = g.pir.to_numpy()
         n = len(mins)
         last, m3, m5 = mins[-1], mins[-3:].mean(), mins[-5:].mean()
-        w1, w3, w5 = p.w_minutes
-        min_hat = w1 * last + w3 * m3 + w5 * m5
-        if last == 0 and n >= 2:
-            min_hat *= p.dnp_recent_penalty
-        min_hat *= n / (n + p.minutes_sample_prior)   # small samples: discount toward 0
+        if p.minutes_halflife > 0:
+            w = 0.5 ** (np.arange(n)[::-1] / p.minutes_halflife)
+            min_hat = float((w * mins).sum() / w.sum())
+        else:
+            w1, w3, w5 = p.w_minutes
+            min_hat = w1 * last + w3 * m3 + w5 * m5
+            if last == 0 and n >= 2:
+                min_hat *= p.dnp_recent_penalty
+            min_hat *= n / (n + p.minutes_sample_prior)   # small samples: discount toward 0
+        prior = pos_rate.get(g.fpos.iloc[-1], league_rate) if (pos_rate and has_pos) else league_rate
         tot_min, tot_pir = mins.sum(), pirs.sum()
-        rate_season = (tot_pir + p.rate_prior_minutes * league_rate) / (tot_min + p.rate_prior_minutes)
+        rate_season = (tot_pir + p.rate_prior_minutes * prior) / (tot_min + p.rate_prior_minutes)
         m5s, p5s = mins[-5:].sum(), pirs[-5:].sum()
-        rate_recent = (p5s + p.rate_prior_minutes * league_rate) / (m5s + p.rate_prior_minutes)
+        rate_recent = (p5s + p.rate_prior_minutes * prior) / (m5s + p.rate_prior_minutes)
         rate_hat = p.lam_recent * rate_recent + (1 - p.lam_recent) * rate_season
         sd = pirs.std(ddof=0) if n > 1 else league_sd
         sd = (n * sd + p.sd_prior_games * league_sd) / (n + p.sd_prior_games)
@@ -221,6 +249,8 @@ def project(
         flags = []
         if pos != "Head Coach" and (fl := availability_flag(m.get("is_injured"), prob_play)):
             flags.append(fl)
+        prob_platform = prob_play                    # the flag, the gate and the output keep the platform's value ...
+        prob_play = effective_prob_play(prob_play)   # ... the points use the haircut one
         why = []
         games_detail = []
         md_pts, md_var, horizon_pts, games_md = 0.0, 0.0, 0.0, 0
@@ -280,7 +310,7 @@ def project(
                 "platform_id": pid, "name": f"{m.get('first_name','')} {m.get('last_name','')}".strip(),
                 "pos": pos, "team": team_pl, "team_off": team, "quotation": float(m["quotation"]),
                 "avg_pts_platform": m.get("avg_pts"), "popularity": m.get("popularity"),
-                "prob_play": prob_play, "min_hat": round(min_hat, 1), "rate_hat": round(rate_hat, 3),
+                "prob_play": prob_platform, "min_hat": round(min_hat, 1), "rate_hat": round(rate_hat, 3),
                 "n_games": int(f.n_games) if f is not None else 0,
                 "games_md": games_md, "md_pts": round(md_pts, 2), "md_sd": round(float(np.sqrt(md_var)), 2),
                 "md_p90": round(md_pts + 1.2816 * float(np.sqrt(md_var)), 2),

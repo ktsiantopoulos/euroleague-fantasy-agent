@@ -1,6 +1,6 @@
 {
  "matchday": 20,
- "frozen_utc": "2026-12-27T11:14:49Z",
+ "frozen_utc": "2026-12-27T12:50:34Z",
  "lock_utc": "2026-12-29T17:44:00Z",
  "budget": 122.2,
  "trades_left": 4,
@@ -18,35 +18,35 @@
   "8993"
  ],
  "hold": {
-  "expected": 157.6,
-  "captain": "Moses Wright",
+  "expected": 158.1,
+  "captain": "Theo Maledon",
   "squad": [
-   {
-    "platform_id": "3843",
-    "name": "Moses Wright",
-    "pos": "Center",
-    "role": "starter",
-    "captain": true,
-    "md_pts": 23.28,
-    "md_sd": 11.08
-   },
    {
     "platform_id": "3766",
     "name": "Sasha Vezenkov",
     "pos": "Forward",
     "role": "starter",
     "captain": false,
-    "md_pts": 23.23,
-    "md_sd": 8.66
+    "md_pts": 25.55,
+    "md_sd": 8.49
+   },
+   {
+    "platform_id": "3843",
+    "name": "Moses Wright",
+    "pos": "Center",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 22.78,
+    "md_sd": 10.86
    },
    {
     "platform_id": "3850",
     "name": "Theo Maledon",
     "pos": "Guard",
     "role": "starter",
-    "captain": false,
-    "md_pts": 19.95,
-    "md_sd": 9.86
+    "captain": true,
+    "md_pts": 21.1,
+    "md_sd": 9.66
    },
    {
     "platform_id": "7424",
@@ -54,8 +54,8 @@
     "pos": "Center",
     "role": "starter",
     "captain": false,
-    "md_pts": 19.64,
-    "md_sd": 7.01
+    "md_pts": 19.6,
+    "md_sd": 6.87
    },
    {
     "platform_id": "3851",
@@ -63,8 +63,8 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 13.72,
-    "md_sd": 9.8
+    "md_pts": 13.66,
+    "md_sd": 9.61
    },
    {
     "platform_id": "3773",
@@ -72,8 +72,8 @@
     "pos": "Forward",
     "role": "sixth",
     "captain": false,
-    "md_pts": 10.3,
-    "md_sd": 7.22
+    "md_pts": 10.12,
+    "md_sd": 7.08
    },
    {
     "platform_id": "4360",
@@ -81,8 +81,8 @@
     "pos": "Guard",
     "role": "bench",
     "captain": false,
-    "md_pts": 15.07,
-    "md_sd": 9.35
+    "md_pts": 15.91,
+    "md_sd": 9.16
    },
    {
     "platform_id": "8993",
@@ -90,8 +90,8 @@
     "pos": "Guard",
     "role": "bench",
     "captain": false,
-    "md_pts": 9.69,
-    "md_sd": 8.46
+    "md_pts": 9.9,
+    "md_sd": 8.3
    },
    {
     "platform_id": "8644",
@@ -99,8 +99,8 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 5.5,
-    "md_sd": 6.7
+    "md_pts": 5.14,
+    "md_sd": 6.57
    },
    {
     "platform_id": "3936",
@@ -108,8 +108,8 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 5.07,
-    "md_sd": 7.08
+    "md_pts": 4.29,
+    "md_sd": 6.94
    },
    {
     "platform_id": "3921",
@@ -118,40 +118,56 @@
     "role": "coach",
     "captain": false,
     "md_pts": 6.57,
-    "md_sd": 12.86
+    "md_sd": 12.61
    }
-  ]
+  ],
+  "captain_plan": {
+   "start": "Theo Maledon",
+   "fallback": "Sasha Vezenkov",
+   "fallback_id": "3766",
+   "threshold": 25.6,
+   "option": 2.03
+  }
  },
  "best": {
-  "expected": 169.4,
-  "captain": "Moses Wright",
+  "expected": 171.7,
+  "captain": "Carlik Jones",
   "squad": [
    {
-    "platform_id": "3843",
-    "name": "Moses Wright",
-    "pos": "Center",
+    "platform_id": "3766",
+    "name": "Sasha Vezenkov",
+    "pos": "Forward",
     "role": "starter",
-    "captain": true,
-    "md_pts": 23.28,
-    "md_sd": 11.08
+    "captain": false,
+    "md_pts": 25.55,
+    "md_sd": 8.49
    },
    {
     "platform_id": "3791",
     "name": "Carlik Jones",
     "pos": "Guard",
     "role": "starter",
-    "captain": false,
-    "md_pts": 22.59,
-    "md_sd": 10.6
+    "captain": true,
+    "md_pts": 22.94,
+    "md_sd": 10.39
    },
    {
-    "platform_id": "11487",
-    "name": "Dario Saric",
-    "pos": "Forward",
+    "platform_id": "3843",
+    "name": "Moses Wright",
+    "pos": "Center",
     "role": "starter",
     "captain": false,
-    "md_pts": 20.17,
-    "md_sd": 7.94
+    "md_pts": 22.78,
+    "md_sd": 10.86
+   },
+   {
+    "platform_id": "3850",
+    "name": "Theo Maledon",
+    "pos": "Guard",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 21.1,
+    "md_sd": 9.66
    },
    {
     "platform_id": "7424",
@@ -159,44 +175,35 @@
     "pos": "Center",
     "role": "starter",
     "captain": false,
-    "md_pts": 19.64,
-    "md_sd": 7.01
+    "md_pts": 19.6,
+    "md_sd": 6.87
    },
    {
     "platform_id": "3851",
     "name": "Andres Feliz",
     "pos": "Guard",
-    "role": "starter",
-    "captain": false,
-    "md_pts": 13.72,
-    "md_sd": 9.8
-   },
-   {
-    "platform_id": "3850",
-    "name": "Theo Maledon",
-    "pos": "Guard",
     "role": "sixth",
     "captain": false,
-    "md_pts": 19.95,
-    "md_sd": 9.86
+    "md_pts": 13.66,
+    "md_sd": 9.61
    },
    {
-    "platform_id": "3846",
-    "name": "Tyson Ward",
+    "platform_id": "7217",
+    "name": "Tyson Carter",
+    "pos": "Guard",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 13.26,
+    "md_sd": 9.25
+   },
+   {
+    "platform_id": "7230",
+    "name": "Awudu Abass",
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 15.3,
-    "md_sd": 6.64
-   },
-   {
-    "platform_id": "8993",
-    "name": "Cory Joseph",
-    "pos": "Guard",
-    "role": "bench",
-    "captain": false,
-    "md_pts": 9.69,
-    "md_sd": 8.46
+    "md_pts": 6.62,
+    "md_sd": 5.87
    },
    {
     "platform_id": "8644",
@@ -204,8 +211,8 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 5.5,
-    "md_sd": 6.7
+    "md_pts": 5.14,
+    "md_sd": 6.57
    },
    {
     "platform_id": "3936",
@@ -213,32 +220,39 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 5.07,
-    "md_sd": 7.08
+    "md_pts": 4.29,
+    "md_sd": 6.94
    },
    {
-    "platform_id": "4172",
-    "name": "Sergio Scariolo",
+    "platform_id": "3974",
+    "name": "Anton Gavel",
     "pos": "Head Coach",
     "role": "coach",
     "captain": false,
-    "md_pts": 8.98,
-    "md_sd": 12.86
+    "md_pts": 8.46,
+    "md_sd": 12.61
    }
   ],
+  "captain_plan": {
+   "start": "Carlik Jones",
+   "fallback": "Sasha Vezenkov",
+   "fallback_id": "3766",
+   "threshold": 25.6,
+   "option": 2.97
+  },
   "trades_out": [
-   "Sasha Vezenkov",
-   "Pablo Laso",
    "Evan Fournier",
+   "Pablo Laso",
+   "Cory Joseph",
    "Nikola Mirotic"
   ],
   "trades_in": [
    "Carlik Jones",
-   "Dario Saric",
-   "Tyson Ward",
-   "Sergio Scariolo"
+   "Tyson Carter",
+   "Awudu Abass",
+   "Anton Gavel"
   ],
-  "price_gain": 0.64
+  "price_gain": 3.31
  },
  "params": {
   "w_minutes": [
@@ -258,56 +272,47 @@
   ],
   "dnp_recent_penalty": 0.8,
   "minutes_sample_prior": 0.5,
-  "sd_scale": 1.072,
-  "bias": {
-   "Center|10-15": 1.078,
-   "Center|15-20": 1.048,
-   "Center|<10": 1.131,
-   "Forward|10-15": 1.203,
-   "Forward|15-20": 1.069,
-   "Forward|<10": 1.284,
-   "Guard|10-15": 1.042,
-   "Guard|15-20": 1.092,
-   "Guard|<10": 1.6
-  },
+  "sd_scale": 1.051,
+  "minutes_halflife": 4.0,
+  "pos_prior": true,
+  "bias": {},
   "tier_bias": {
-   "cheap": 0.762,
-   "mid": 0.985,
-   "premium": 1.061
+   "cheap": 0.835,
+   "premium": 1.078
   },
   "flags": {}
  },
  "variant": {
   "mu_price": 8.0,
-  "expected": 167.9,
-  "captain": "Moses Wright",
+  "trade_hurdle": 4.0,
+  "kind": "challenger (pts+price rule)",
+  "captain_plan": {
+   "start": "Carlik Jones",
+   "fallback": "Sasha Vezenkov",
+   "fallback_id": "3766",
+   "threshold": 25.6,
+   "option": 2.97
+  },
+  "expected": 166.7,
+  "captain": "Carlik Jones",
   "squad": [
    {
-    "platform_id": "3843",
-    "name": "Moses Wright",
-    "pos": "Center",
+    "platform_id": "3766",
+    "name": "Sasha Vezenkov",
+    "pos": "Forward",
     "role": "starter",
-    "captain": true,
-    "md_pts": 23.28,
-    "md_sd": 11.08
+    "captain": false,
+    "md_pts": 25.55,
+    "md_sd": 8.49
    },
    {
     "platform_id": "3791",
     "name": "Carlik Jones",
     "pos": "Guard",
     "role": "starter",
-    "captain": false,
-    "md_pts": 22.59,
-    "md_sd": 10.6
-   },
-   {
-    "platform_id": "11487",
-    "name": "Dario Saric",
-    "pos": "Forward",
-    "role": "starter",
-    "captain": false,
-    "md_pts": 20.17,
-    "md_sd": 7.94
+    "captain": true,
+    "md_pts": 22.94,
+    "md_sd": 10.39
    },
    {
     "platform_id": "3850",
@@ -315,8 +320,8 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 19.95,
-    "md_sd": 9.86
+    "md_pts": 21.1,
+    "md_sd": 9.66
    },
    {
     "platform_id": "7424",
@@ -324,17 +329,26 @@
     "pos": "Center",
     "role": "starter",
     "captain": false,
-    "md_pts": 19.64,
-    "md_sd": 7.01
+    "md_pts": 19.6,
+    "md_sd": 6.87
    },
    {
     "platform_id": "3851",
     "name": "Andres Feliz",
     "pos": "Guard",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 13.66,
+    "md_sd": 9.61
+   },
+   {
+    "platform_id": "4360",
+    "name": "Evan Fournier",
+    "pos": "Guard",
     "role": "sixth",
     "captain": false,
-    "md_pts": 13.72,
-    "md_sd": 9.8
+    "md_pts": 15.91,
+    "md_sd": 9.16
    },
    {
     "platform_id": "3846",
@@ -342,26 +356,26 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 15.3,
-    "md_sd": 6.64
+    "md_pts": 14.53,
+    "md_sd": 6.51
    },
    {
-    "platform_id": "8993",
-    "name": "Cory Joseph",
-    "pos": "Guard",
+    "platform_id": "14009",
+    "name": "Dain Dainja",
+    "pos": "Center",
     "role": "bench",
     "captain": false,
-    "md_pts": 9.69,
-    "md_sd": 8.46
+    "md_pts": 12.99,
+    "md_sd": 11.68
    },
    {
-    "platform_id": "7243",
-    "name": "Nathan Sestina",
+    "platform_id": "8644",
+    "name": "Stefan Joksimovic",
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 7.4,
-    "md_sd": 6.27
+    "md_pts": 5.14,
+    "md_sd": 6.57
    },
    {
     "platform_id": "3936",
@@ -369,8 +383,8 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 5.07,
-    "md_sd": 7.08
+    "md_pts": 4.29,
+    "md_sd": 6.94
    },
    {
     "platform_id": "3921",
@@ -379,21 +393,19 @@
     "role": "coach",
     "captain": false,
     "md_pts": 6.57,
-    "md_sd": 12.86
+    "md_sd": 12.61
    }
   ],
   "trades_out": [
-   "Sasha Vezenkov",
-   "Evan Fournier",
-   "Nikola Mirotic",
-   "Stefan Joksimovic"
+   "Moses Wright",
+   "Cory Joseph",
+   "Nikola Mirotic"
   ],
   "trades_in": [
    "Carlik Jones",
-   "Dario Saric",
-   "Tyson Ward",
-   "Nathan Sestina"
+   "Dain Dainja",
+   "Tyson Ward"
   ],
-  "price_gain": 0.76
+  "price_gain": 3.58
  }
 }

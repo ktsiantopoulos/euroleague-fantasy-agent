@@ -1,8 +1,10 @@
 {
-  "slope": 0.0287,
-  "intercept": -0.0002,
-  "r2": 0.731,
-  "n": 4334,
+  "form": "pts_price",
+  "slope": 0.0325,
+  "price_coef": -0.0402,
+  "intercept": 0.0936,
+  "r2": 0.838,
+  "n": 4096,
   "matchdays": [
     8,
     9,

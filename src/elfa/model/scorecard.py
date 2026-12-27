@@ -36,6 +36,18 @@ def score(squad: list[dict], pts: dict[str, float], key: str = "actual") -> floa
     return round(tot, 2)
 
 
+def score_planned(squad: list[dict], pts: dict[str, float], plan: dict | None) -> float:
+    """`score` with the frozen captain plan applied: if the starting captain scored below the plan's threshold,
+    the captaincy goes to the fallback starter (who plays on a later night). No plan -> plain `score`."""
+    if not plan or not plan.get("fallback_id") or plan.get("threshold") is None:
+        return score(squad, pts)
+    cap = next((p for p in squad if p.get("captain")), None)
+    if cap is None or float(pts.get(str(cap["platform_id"]), 0.0)) >= float(plan["threshold"]):
+        return score(squad, pts)
+    moved = [{**p, "captain": str(p["platform_id"]) == str(plan["fallback_id"])} for p in squad]
+    return score(moved, pts)
+
+
 def squad_sd(squad: list[dict], sd: dict[str, float]) -> float:
     var = 0.0
     for p in squad:
@@ -136,9 +148,10 @@ def scorecard() -> tuple[pd.DataFrame, str]:
         actual = team_pts if team_pts is not None else score(played, {**pts, **own})
         expected = score(played, {}, key="md_pts")
         sdv = squad_sd(played, sd)
-        rec_act, hold_act = score(dec["best"]["squad"], pts), score(dec["hold"]["squad"], pts)
+        rec_act = score_planned(dec["best"]["squad"], pts, dec["best"].get("captain_plan"))
+        hold_act = score_planned(dec["hold"]["squad"], pts, dec["hold"].get("captain_plan"))
         var = dec.get("variant")
-        var_act = score(var["squad"], pts) if var else None
+        var_act = score_planned(var["squad"], pts, var.get("captain_plan")) if var else None
         hs_pts, _hs = hindsight_best(proj, pts, float(dec["budget"]), set(dec["baseline_ids"]), int(dec["trades_left"]))
         starters = [p for p in played if p["role"] == "starter"]
         cap = next((p for p in played if p["captain"]), None)
@@ -161,7 +174,7 @@ def scorecard() -> tuple[pd.DataFrame, str]:
         return df, "no matchday with a pre-lock decision snapshot and final results yet (first one: MD 9)"
     df.to_csv(PROCESSED / "scorecard.csv", index=False)
     lines = ["# Decision scorecard", "",
-             "| MD | expected | actual | z | agent rec (actual) | market variant (actual) | no trades (actual) | trades: agent / you | hindsight | regret | captain regret |",
+             "| MD | expected | actual | z | agent rec (actual) | challenger variant (actual) | no trades (actual) | trades: agent / you | hindsight | regret | captain regret |",
              "|---|---|---|---|---|---|---|---|---|---|---|"]
     for r in df.itertuples():
         va = "—" if r.variant_actual is None or pd.isna(r.variant_actual) else (f"{r.variant_actual} ({r.variant_vs_rec:+.1f})" if r.variant_differs else f"{r.variant_actual} (same)")
@@ -172,8 +185,14 @@ def scorecard() -> tuple[pd.DataFrame, str]:
     vd = df[df.variant_differs.fillna(False).astype(bool)] if "variant_differs" in df else df.iloc[0:0]
     if len(vd):
         wins = int((vd.variant_vs_rec > 0).sum())
-        lines.append(f"Market variant vs recommendation (matchdays where they differed): {wins}/{len(vd)} wins, "
-                     f"cumulative {vd.variant_vs_rec.sum():+.1f} pts · raise MU_PRICE only once this is consistently positive.")
+        lines.append(f"Variant vs recommendation (matchdays where they differed): {wins}/{len(vd)} wins, "
+                     f"cumulative {vd.variant_vs_rec.sum():+.1f} pts. Up to MD 19 the variant was the old market term "
+                     "(pts − avg price rule, μ = 8); from MD 20 it is the challenger (price rule on pts and price, μ = 8, "
+                     "trade hurdle 4).")
+        new = vd[vd.matchday >= 20]
+        if len(new):
+            lines.append(f"Challenger only (MD 20+): {int((new.variant_vs_rec > 0).sum())}/{len(new)} wins, cumulative "
+                         f"{new.variant_vs_rec.sum():+.1f} pts · promote it only once this is consistently positive.")
     txt = "\n".join(lines)
     (PROCESSED / "scorecard.md").write_text(txt, encoding="utf-8")
     return df, txt

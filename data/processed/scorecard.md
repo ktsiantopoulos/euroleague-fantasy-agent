@@ -1,6 +1,6 @@
 # Decision scorecard
 
-| MD | expected | actual | z | agent rec (actual) | market variant (actual) | no trades (actual) | trades: agent / you | hindsight | regret | captain regret |
+| MD | expected | actual | z | agent rec (actual) | challenger variant (actual) | no trades (actual) | trades: agent / you | hindsight | regret | captain regret |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 8 | 150.4 ± 28.5 | 155.2 | +0.17 | 154.05 | — | 163.85 | -9.8 / -8.7 | 248.25 | 93.1 | 0.0 (Sasha Vezenkov) |
 | 9 | 147.6 ± 31.3 | 166.6 | +0.61 | 158.0 | — | 164.9 | -6.9 / +1.7 | 272.3 | 105.8 | 14.3 (Sasha Vezenkov) |
@@ -16,4 +16,4 @@
 | 19 | 166.3 ± 32.9 | 147.4 | -0.58 | 184.45 | 176.55 (-7.9) | 211.95 | -27.5 / -64.5 | 311.2 | 163.8 | 0.0 (Moses Wright) |
 
 Mean z +0.28 (0 = unbiased; |z| > 2 on a matchday is a miss worth reading) · mean regret 101.6 · cumulative trade value agent +123.7 / you +78.2
-Market variant vs recommendation (matchdays where they differed): 3/8 wins, cumulative -16.3 pts · raise MU_PRICE only once this is consistently positive.
+Variant vs recommendation (matchdays where they differed): 3/8 wins, cumulative -16.3 pts. Up to MD 19 the variant was the old market term (pts − avg price rule, μ = 8); from MD 20 it is the challenger (price rule on pts and price, μ = 8, trade hurdle 4).

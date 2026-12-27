@@ -56,6 +56,11 @@ container only — the next pipeline run or redeploy replaces it with the commit
 Never commit `.env`. For the scheduled GitHub Actions relay, store `FANTAKING_TOKEN` and
 `ODDS_API_KEY` as repository secrets.
 
+## Model review
+
+`docs/review-2026-12.md` — what was tested against actuals after R19 and what changed (captain option, between-nights plan,
+price rule, challenger variant, projection fixes).
+
 ## Status
 
 Phase 0 — data foundation. First target: matchday 8 (= EuroLeague R8, two game nights), deadline 2026-10-27 15:59 UTC.

@@ -17,6 +17,10 @@ MAX_SAME_CLUB = 6
 BENCH_FACTOR = 0.5
 FUTURE_FACTOR = 0.75        # average multiplier of a squad player in future matchdays
 CAPTAIN_SD_TILT = 0.4       # prefer high-ceiling captains
+# Captain option (2026-12-27 review). Between game nights the captaincy can move to a starter who has not played
+# yet, never back to one who has. A captain who plays on an earlier night therefore carries an option: keep him
+# if he scored well, otherwise hand the armband to the best later-night starter. Replay MD 8-19 on the frozen
+# recommendations: +26.8 points over 12 matchdays, never below the static captain.
 MIN_PROMOTABLE_BENCH = 2    # bench players whose first game is after night 1 (swap options)
 MIN_FIRST_NIGHT_FIELD = 3   # field players who play on night 1 (information before the swap window)
 SOFT_CLUB_CAP = 3           # top-100 managers hold at most 2-3 per club; each player above this costs ...
@@ -46,7 +50,13 @@ MIN_PROB_PLAY_TRADE_IN = 0.7  # never buy a player the platform rates below this
 # and a second "market variant" squad is built at MU_PRICE_MARKET, frozen pre-lock and scored by the scorecard
 # alongside the recommendation, so the data decides whether to turn it up or off.
 MU_PRICE = 0.0              # primary recommendation: expected points per credit of expected price change (0 = points only)
-MU_PRICE_MARKET = 8.0       # market variant: season-long value of a credit
+MU_PRICE_MARKET = 8.0       # challenger variant: season-long value of a credit
+# Challenger variant (2026-12-27 review). With the price rule refitted on points and price (elfa.model.prices), a
+# sequential replay of MD 8-19 scored: recommendation settings 2,096 pts / 126.1 credits; market term at 8 with a
+# hurdle of 4: 2,175 pts / 131.0 credits; hurdle 4 alone 2,089 / 124.6; the old (pts - avg) market term 1,919 / 120.9.
+# Twelve matchdays cannot separate 2,175 from 2,096, so the challenger runs as the shadow squad on the scorecard
+# and is promoted only if it keeps winning.
+VARIANT_TRADE_HURDLE = 4.0
 
 
 def _pos_part(mu: float, sd: float) -> float:
@@ -117,6 +127,39 @@ def trade_in_cost(md_sd: float, hurdle: float, sd_penalty: float) -> float:
     return hurdle + sd_penalty * max(float(md_sd or 0.0), 0.0)
 
 
+def captain_plan(squad: pd.DataFrame) -> dict | None:
+    """Starting captain that maximises expected captain points when the armband can move between nights.
+
+    For a starter i on night t with a best later-night starter F (by expected points):
+        value(i) = E[max(score_i, E[F])] = E[F] + E[(score_i - E[F])+]
+    and value(i) = E[score_i] when nobody plays later. Returns the pick with the fallback and the score below
+    which to move, or None when the squad has no starters. One night only -> the highest expectation, no fallback."""
+    st = squad[squad.role == "starter"]
+    if st.empty:
+        return None
+    turn = st.first_turn if "first_turn" in st else pd.Series(1, index=st.index)
+    best = None
+    for r in st.itertuples():
+        t = int(turn.loc[r.Index])
+        later = st[(turn > t) & (turn < 99)]
+        if t >= 99:
+            continue
+        if len(later):
+            fb = later.sort_values("md_pts", ascending=False).iloc[0]
+            value = float(fb.md_pts) + _pos_part(float(r.md_pts) - float(fb.md_pts), float(r.md_sd))
+            cand = {"platform_id": r.platform_id, "name": r.name, "turn": t, "value": value, "expected": float(r.md_pts),
+                    "fallback_id": fb.platform_id, "fallback": fb["name"], "threshold": round(float(fb.md_pts), 1)}
+        else:
+            cand = {"platform_id": r.platform_id, "name": r.name, "turn": t, "value": float(r.md_pts), "expected": float(r.md_pts),
+                    "fallback_id": None, "fallback": None, "threshold": None}
+        if best is None or cand["value"] > best["value"] + 1e-9:
+            best = cand
+    if best is not None:
+        best["value"] = round(best["value"], 2)
+        best["option"] = round(best["value"] - max(float(v) for v in st.md_pts), 2)
+    return best
+
+
 @dataclass
 class Solution:
     squad: pd.DataFrame
@@ -131,6 +174,9 @@ class Solution:
     trade_penalty: float = 0.0   # objective discount charged for the incoming players (not in expected_md_pts)
     price_gain: float = 0.0      # expected budget change (credits) over the horizon if this squad is held
     price_value: float = 0.0     # that gain as valued in the objective (mu_price x credits; not in expected_md_pts)
+    captain_fallback: str | None = None      # starter to hand the captaincy to after the captain's night ...
+    captain_threshold: float | None = None   # ... if the captain scored below this
+    captain_option: float = 0.0              # expected points the option adds over the best static captain
 
 
 def optimise(
@@ -285,6 +331,10 @@ def optimise(
     squad = df[df.platform_id.isin(chosen)].copy()
     squad["role"] = squad.platform_id.map(role)
     squad["captain"] = squad.platform_id == cap
+    plan = captain_plan(squad)
+    if plan is not None:
+        cap = plan["platform_id"]
+        squad["captain"] = squad.platform_id == cap
     order = {"starter": 0, "sixth": 1, "bench": 2, "coach": 3}
     squad = squad.sort_values(["role", "md_pts"], key=lambda col: col.map(order) if col.name == "role" else -col).reset_index(drop=True)
     mult = squad.role.map({"starter": 1, "sixth": 1, "bench": BENCH_FACTOR, "coach": 1}) + squad.captain.astype(int)
@@ -304,6 +354,9 @@ def optimise(
         trade_penalty=round(sum(tcost[i] for i in chosen if i in tcost), 1),
         price_gain=round(sum(exp_price_change.get(i, 0.0) for i in chosen), 2),
         price_value=round(mu_price * sum(exp_price_change.get(i, 0.0) for i in chosen), 1),
+        captain_fallback=plan["fallback"] if plan else None,
+        captain_threshold=plan["threshold"] if plan else None,
+        captain_option=plan["option"] if plan else 0.0,
     )
 
 

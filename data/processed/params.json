@@ -16,23 +16,14 @@
  ],
  "dnp_recent_penalty": 0.8,
  "minutes_sample_prior": 0.5,
- "sd_scale": 1.072,
- "bias": {
-  "Center|10-15": 1.078,
-  "Center|15-20": 1.048,
-  "Center|<10": 1.131,
-  "Forward|10-15": 1.203,
-  "Forward|15-20": 1.069,
-  "Forward|<10": 1.284,
-  "Guard|10-15": 1.042,
-  "Guard|15-20": 1.092,
-  "Guard|<10": 1.6
- },
+ "sd_scale": 1.051,
+ "minutes_halflife": 4.0,
+ "pos_prior": true,
+ "bias": {},
  "tier_bias": {
-  "cheap": 0.762,
-  "mid": 0.985,
-  "premium": 1.061
+  "cheap": 0.835,
+  "premium": 1.078
  },
  "flags": {},
- "note": "2026-12-16: ADOPTED tier layer (3 segment(s)): hold-out segment |bias| R16 1.15 \u2192 1.02, R17 1.51 \u2192 1.31, RMSE -0.023"
+ "note": "2026-12-27 review: minutes = exponentially weighted mean (half-life 4 games), PIR/min shrunk toward the position mean, minutes-bias layer dropped (it compensated the old minutes bias), tier layer = pooled R4-R19 ratio on the new core. Walk-forward R4-R19: RMSE 7.12 -> 7.08, minutes MAE 4.95 -> 4.76, Center bias -0.93 -> ~0."
 }

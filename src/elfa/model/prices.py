@@ -1,17 +1,19 @@
 """Platform price dynamics: how a player's quotation moves from one matchday to the next.
 
 Fitted on the committed price log (data/prices/md_XX.csv) joined to the per-player platform points
-(data/raw/fantaking/fantasy_pts). MD 8→11 (1,075 player-transitions): the move is almost entirely last
-round's score relative to the player's season average,
+(data/raw/fantaking/fantasy_pts). MD 8→20 (4,100 player-transitions): the move is the round's score against
+the player's current price,
 
-    Δprice ≈ 0.03 × (pts − avg_pts)        R² 0.72
+    Δprice ≈ 0.09 + 0.0325 × pts − 0.040 × price        R² 0.84
 
-Popularity and its change add nothing once that excess is in, and the slope is stable across the three
-transitions. A DNP counts as 0 points, so an injured player who is held loses ~0.6 credits a round.
+which matches the rulebook ("with the same score, a lower-priced player gains more"). A player gains value
+when he scores above roughly 1.24 × price − 2.9. The season average adds nothing once the price is in; the
+earlier form, 0.03 × (pts − avg_pts), explained 73% and - because a projection sits close to the season
+average - predicted almost no movement (R² 0.007 between expected and realised moves). A DNP counts as 0
+points, so an injured premium player who is held loses ~0.6 credits a round.
 
 `expected_price_change` turns our projection into an expected budget move over the optimiser's horizon,
-which the ILP values at MU_PRICE expected points per credit ("ride the market": buy rising players,
-sell falling ones, grow the budget for later rounds).
+which the ILP values at `mu_price` expected points per credit.
 """
 from __future__ import annotations
 
@@ -25,7 +27,9 @@ import pandas as pd
 
 from elfa.config import PRICES, PROCESSED, RAW
 
-DEFAULT_SLOPE = 0.03        # credits per point of excess over season average (fallback before any fit)
+DEFAULT_SLOPE = 0.0325      # credits per fantasy point scored (fallback before any fit)
+DEFAULT_PRICE_COEF = -0.040 # credits per credit of current price
+DEFAULT_INTERCEPT = 0.09
 MIN_PAIRS = 200             # refit only with at least this many player-transitions
 HORIZON_DECAY = 0.9         # excess shrinks as the season average absorbs each new result (~1/n, n≈10 games)
 HORIZON_MDS = 3             # same horizon as the optimiser (this matchday + two more)
@@ -67,35 +71,50 @@ def price_pairs() -> pd.DataFrame:
         if b != a + 1:
             continue    # a gap in the log would mix several rounds of movement into one pair
         A, B = snaps[a], snaps[b]
+        pos_col = "position" in A.columns
         for pid in A.index.intersection(B.index):
             qa, qb = A.at[pid, "quotation"], B.at[pid, "quotation"]
             sc = pts.get((int(pid), a))
-            if pd.isna(qa) or pd.isna(qb) or sc is None or pd.isna(A.at[pid, "avg_pts"]):
+            if pd.isna(qa) or pd.isna(qb) or sc is None or (pos_col and A.at[pid, "position"] == "Head Coach"):
                 continue
+            avg = A.at[pid, "avg_pts"]
             rows.append({"player_id": int(pid), "matchday": a, "price": float(qa), "dprice": round(float(qb - qa), 2),
-                         "pts": sc, "avg_pts": float(A.at[pid, "avg_pts"])})
+                         "pts": sc, "avg_pts": float(avg) if pd.notna(avg) else float("nan")})
     df = pd.DataFrame(rows)
     if len(df):
         df["excess"] = df.pts - df.avg_pts
     return df
 
 
+def _default_model(n: int = 0) -> dict:
+    return {"form": "pts_price", "slope": DEFAULT_SLOPE, "price_coef": DEFAULT_PRICE_COEF, "intercept": DEFAULT_INTERCEPT,
+            "r2": None, "n": n, "matchdays": [], "fitted": False}
+
+
 def fit_price_model(write: bool = True) -> dict:
-    """Δprice = intercept + slope × excess, least squares on the price log. Falls back to DEFAULT_SLOPE."""
+    """Δprice = intercept + slope × pts + price_coef × price, least squares on the price log.
+    Falls back to the default coefficients while the log is thin."""
     pairs = price_pairs()
-    model = {"slope": DEFAULT_SLOPE, "intercept": 0.0, "r2": None, "n": len(pairs), "matchdays": [], "fitted": False}
+    model = _default_model(len(pairs))
     if len(pairs) >= MIN_PAIRS:
-        X = np.c_[np.ones(len(pairs)), pairs.excess.values]
+        X = np.c_[np.ones(len(pairs)), pairs.pts.values, pairs.price.values]
         y = pairs.dprice.values
         beta, *_ = np.linalg.lstsq(X, y, rcond=None)
         pred = X @ beta
         ss_res = float(((y - pred) ** 2).sum())
         ss_tot = float(((y - y.mean()) ** 2).sum()) or 1.0
-        model.update(intercept=round(float(beta[0]), 4), slope=round(float(beta[1]), 4), r2=round(1 - ss_res / ss_tot, 3),
-                     matchdays=sorted(int(m) for m in pairs.matchday.unique()), fitted=True)
+        model.update(intercept=round(float(beta[0]), 4), slope=round(float(beta[1]), 4), price_coef=round(float(beta[2]), 4),
+                     r2=round(1 - ss_res / ss_tot, 3), matchdays=sorted(int(m) for m in pairs.matchday.unique()), fitted=True)
     if write:
         MODEL_FP.write_text(json.dumps(model, indent=2), encoding="utf-8")
     return model
+
+
+def break_even(price: float, model: dict | None = None) -> float:
+    """Fantasy points a player must score this round for his price to hold."""
+    m = model or load_price_model()
+    slope = float(m.get("slope", DEFAULT_SLOPE)) or DEFAULT_SLOPE
+    return -(float(m.get("intercept", DEFAULT_INTERCEPT)) + float(m.get("price_coef", DEFAULT_PRICE_COEF)) * float(price)) / slope
 
 
 def load_price_model() -> dict:
@@ -111,30 +130,39 @@ def expected_price_change(proj: pd.DataFrame, model: dict | None = None, horizon
                           decay: float = HORIZON_DECAY) -> dict[str, float]:
     """platform_id -> expected credits gained (or lost) over the horizon if the player is held.
 
-    This matchday's expected excess is `md_pts - avg_pts_platform` (a player without a game moves nothing);
-    later matchdays reuse that excess shrunk by `decay` each round, since the season average catches up.
-    Coaches have no market price dynamics worth modelling and get 0."""
+    This matchday's expected move is `intercept + slope × md_pts + price_coef × price` (a player without a
+    game moves nothing); later matchdays reuse it shrunk by `decay` each round, since a price that has moved
+    toward the player's level moves less the next time. Coaches follow a different, flatter rule and get 0.
+    A model saved in the old form (no `price_coef`) is read as the old rule, slope × (md_pts − avg_pts)."""
     m = model or load_price_model()
     slope, icpt = float(m.get("slope", DEFAULT_SLOPE)), float(m.get("intercept", 0.0))
+    old_form = "price_coef" not in m
+    c_price = float(m.get("price_coef", 0.0))
     mult = sum(decay ** k for k in range(horizon_mds))
     out: dict[str, float] = {}
     avg_col = "avg_pts_platform" if "avg_pts_platform" in proj else None
     for r in proj.itertuples():
-        if r.pos == "Head Coach" or avg_col is None:
-            out[r.platform_id] = 0.0
-            continue
-        avg = getattr(r, avg_col)
         games = getattr(r, "games_md", 1)
-        if pd.isna(avg) or not games:
+        if r.pos == "Head Coach" or not games:
             out[r.platform_id] = 0.0
             continue
-        excess = float(r.md_pts) - float(avg)
-        out[r.platform_id] = round((icpt + slope * excess) * mult, 3)
+        if old_form:
+            avg = getattr(r, avg_col) if avg_col else None
+            if avg is None or pd.isna(avg):
+                out[r.platform_id] = 0.0
+                continue
+            move = icpt + slope * (float(r.md_pts) - float(avg))
+        else:
+            move = icpt + slope * float(r.md_pts) + c_price * float(getattr(r, "quotation", 0.0) or 0.0)
+        out[r.platform_id] = round(move * mult, 3)
     return out
 
 
 def summary(model: dict) -> str:
+    if "price_coef" not in model:
+        return f"price model (old form): Δprice = {model.get('intercept', 0.0):+.3f} + {model.get('slope', 0.03):.4f} × (pts − avg)"
+    core = (f"Δprice = {model['intercept']:+.3f} + {model['slope']:.4f} × pts {model['price_coef']:+.4f} × price "
+            f"(holds value above {break_even(10.0, model):.1f} pts at 10 cr, {break_even(18.0, model):.1f} at 18 cr)")
     if not model.get("fitted"):
-        return f"price model: default slope {model.get('slope', DEFAULT_SLOPE)} (only {model.get('n', 0)} pairs logged)"
-    return (f"price model: Δprice = {model['intercept']:+.3f} + {model['slope']:.4f} × (pts − avg) · "
-            f"R² {model['r2']} · n {model['n']} · MD {model['matchdays'][0]}→{model['matchdays'][-1] + 1}")
+        return f"price model: default {core} (only {model.get('n', 0)} pairs logged)"
+    return f"price model: {core} · R² {model['r2']} · n {model['n']} · MD {model['matchdays'][0]}→{model['matchdays'][-1] + 1}"
