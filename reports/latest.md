@@ -1,4 +1,4 @@
-## run reason: manual  (deadline 2026-12-29T17:44:00+00:00, 52.87 h away)
+## run reason: manual  (deadline 2026-12-29T17:44:00+00:00, 3.04 h away)
 ## pull-official
 E2026: 190 games played, 0 box scores fetched now
 
@@ -184,11 +184,11 @@ top-100: 0 roster previews fetched now
 | player | pos | club | price | top own% | global% | captain # |
 |---|---|---|---|---|---|---|
 | Theo Maledon | G | RMB | 15.3 | 28 | 33 | 5 |
-| Moses Wright | C | MIL | 17.3 | 27 | 29 | 54 |
-| Sasha Vezenkov | F | OLY | 19.7 | 23 | 37 | 39 |
+| Moses Wright | C | MIL | 17.3 | 27 | 28 | 54 |
+| Sasha Vezenkov | F | OLY | 19.7 | 23 | 38 | 39 |
 | Aliou Diarra | C | VIR | 13.8 | 17 | 35 | 0 |
-| Chris Jones | G | CZV | 13.7 | 17 | 22 | 0 |
-| Azuolas Tubelis | F | ZAL | 13.8 | 16 | 28 | 0 |
+| Chris Jones | G | CZV | 13.7 | 17 | 23 | 0 |
+| Azuolas Tubelis | F | ZAL | 13.8 | 16 | 27 | 0 |
 
 ## backtest
              subset    n  mae_model  corr_model  mae_base_mean  corr_base_mean  

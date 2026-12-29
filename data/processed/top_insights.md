@@ -5,27 +5,27 @@
 | player | pos | club | price | top own% | global% | captain # |
 |---|---|---|---|---|---|---|
 | Theo Maledon | G | RMB | 15.3 | 28 | 33 | 5 |
-| Moses Wright | C | MIL | 17.3 | 27 | 29 | 54 |
-| Sasha Vezenkov | F | OLY | 19.7 | 23 | 37 | 39 |
+| Moses Wright | C | MIL | 17.3 | 27 | 28 | 54 |
+| Sasha Vezenkov | F | OLY | 19.7 | 23 | 38 | 39 |
 | Aliou Diarra | C | VIR | 13.8 | 17 | 35 | 0 |
-| Chris Jones | G | CZV | 13.7 | 17 | 22 | 0 |
-| Azuolas Tubelis | F | ZAL | 13.8 | 16 | 28 | 0 |
-| Ibon Navarro | H | CZV | 7.1 | 15 | 19 | 0 |
-| Evan Fournier | G | OLY | 11.8 | 13 | 19 | 0 |
+| Chris Jones | G | CZV | 13.7 | 17 | 23 | 0 |
+| Azuolas Tubelis | F | ZAL | 13.8 | 16 | 27 | 0 |
+| Ibon Navarro | H | CZV | 7.1 | 15 | 15 | 0 |
+| Evan Fournier | G | OLY | 11.8 | 13 | 18 | 0 |
 | Nikos Rogkavopoulos | F | PAO | 4.6 | 13 | 15 | 0 |
 | Awudu Abass | F | VIR | 5.0 | 9 | 8 | 0 |
-| Mikael Jantunen | F | RMB | 6.2 | 9 | 8 | 0 |
-| Georgios Bartzokas | H | OLY | 10.4 | 7 | 7 | 0 |
-| Tyson Carter | G | CZV | 9.6 | 7 | 13 | 0 |
-| Carlik Jones | G | PAR | 16.4 | 7 | 26 | 1 |
+| Mikael Jantunen | F | RMB | 6.2 | 9 | 9 | 0 |
+| Georgios Bartzokas | H | OLY | 10.4 | 7 | 9 | 0 |
+| Tyson Carter | G | CZV | 9.6 | 7 | 12 | 0 |
+| Carlik Jones | G | PAR | 16.4 | 7 | 27 | 1 |
 | Nikola Milutinov | C | OLY | 12.5 | 7 | 4 | 0 |
 | Stefan Joksimovic | F | KBA | 5.2 | 7 | 18 | 0 |
-| Leandro Bolmaro | G | MIL | 9.6 | 4 | 2 | 0 |
-| Chima Moneke | F | CZV | 14.5 | 4 | 8 | 0 |
+| Leandro Bolmaro | G | MIL | 9.6 | 4 | 1 | 0 |
+| Chima Moneke | F | CZV | 14.5 | 4 | 9 | 0 |
 | Ognjen Dobric | F | CZV | 4.5 | 4 | 11 | 0 |
 | Perry Dozier | G | EFS | 5.3 | 4 | 2 | 0 |
 
-**Most over-owned by the elite vs the crowd** (where their edge is): Nikola Milutinov (+3 pp), Leandro Bolmaro (+2 pp), Perry Dozier (+2 pp), Awudu Abass (+1 pp), Nigel Williams-Goss (+1 pp), Mikael Jantunen (+1 pp), Georgios Bartzokas (+0 pp), Reggie Perry (+0 pp)
+**Most over-owned by the elite vs the crowd** (where their edge is): Leandro Bolmaro (+3 pp), Nikola Milutinov (+3 pp), Perry Dozier (+2 pp), Awudu Abass (+1 pp), Nigel Williams-Goss (+1 pp), Ibon Navarro (+0 pp), Mikael Jantunen (+0 pp), Metecan Birsen (+0 pp)
 
 ## Captain choices (top 3 per matchday)
 - MD1: Sasha Vezenkov (229), Jonas Valanciunas (39), Mathias Lessort (28)

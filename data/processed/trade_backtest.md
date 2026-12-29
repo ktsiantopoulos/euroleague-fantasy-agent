@@ -29,15 +29,15 @@ Matchdays: 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19 · realised gain = recom
 | no discipline | 18 | 4 | +20.5 | +5.1 |
 | no discipline | 19 | 8 | +11.7 | -30.9 |
 
-Predicted trade gain overshoots realised by 1.6 pts per trade (all grid settings).
+Predicted trade gain overshoots realised by 1.5 pts per trade (all grid settings).
 
 Top grid settings by realised gain:
 
 ```
  trade_hurdle  trade_sd_penalty  min_games_in  trades  pred_gain  real_gain
           4.0              0.00             3      36      138.5      182.9
-          4.0              0.00             1      36      141.1      161.3
-          2.0              0.25             1      36      144.9      142.5
+          4.0              0.00             1      36      131.3      161.3
+          2.0              0.25             1      36      134.5      142.5
           2.0              0.25             3      34      145.0      136.0
-          2.0              0.00             1      45      173.0      129.3
+          2.0              0.00             1      45      163.2      129.3
 ```

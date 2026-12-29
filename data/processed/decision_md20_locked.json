@@ -1,6 +1,6 @@
 {
  "matchday": 20,
- "frozen_utc": "2026-12-27T13:00:51Z",
+ "frozen_utc": "2026-12-29T14:50:31Z",
  "lock_utc": "2026-12-29T17:44:00Z",
  "budget": 122.2,
  "trades_left": 4,
@@ -18,7 +18,7 @@
   "8993"
  ],
  "hold": {
-  "expected": 158.1,
+  "expected": 158.5,
   "captain": "Theo Maledon",
   "squad": [
    {
@@ -27,7 +27,7 @@
     "pos": "Forward",
     "role": "starter",
     "captain": false,
-    "md_pts": 25.55,
+    "md_pts": 25.69,
     "md_sd": 8.49
    },
    {
@@ -36,7 +36,7 @@
     "pos": "Center",
     "role": "starter",
     "captain": false,
-    "md_pts": 22.77,
+    "md_pts": 22.73,
     "md_sd": 10.86
    },
    {
@@ -45,7 +45,7 @@
     "pos": "Guard",
     "role": "starter",
     "captain": true,
-    "md_pts": 21.1,
+    "md_pts": 21.17,
     "md_sd": 9.66
    },
    {
@@ -54,7 +54,7 @@
     "pos": "Center",
     "role": "starter",
     "captain": false,
-    "md_pts": 19.6,
+    "md_pts": 19.64,
     "md_sd": 6.87
    },
    {
@@ -63,7 +63,7 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 13.66,
+    "md_pts": 13.71,
     "md_sd": 9.61
    },
    {
@@ -81,7 +81,7 @@
     "pos": "Guard",
     "role": "bench",
     "captain": false,
-    "md_pts": 15.91,
+    "md_pts": 16.0,
     "md_sd": 9.16
    },
    {
@@ -90,7 +90,7 @@
     "pos": "Guard",
     "role": "bench",
     "captain": false,
-    "md_pts": 9.9,
+    "md_pts": 9.96,
     "md_sd": 8.3
    },
    {
@@ -108,7 +108,7 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 4.29,
+    "md_pts": 4.25,
     "md_sd": 6.94
    },
    {
@@ -125,12 +125,12 @@
    "start": "Theo Maledon",
    "fallback": "Sasha Vezenkov",
    "fallback_id": "3766",
-   "threshold": 25.6,
-   "option": 2.03
+   "threshold": 25.7,
+   "option": 2.01
   }
  },
  "best": {
-  "expected": 171.7,
+  "expected": 171.5,
   "captain": "Carlik Jones",
   "squad": [
    {
@@ -139,7 +139,7 @@
     "pos": "Forward",
     "role": "starter",
     "captain": false,
-    "md_pts": 25.55,
+    "md_pts": 25.69,
     "md_sd": 8.49
    },
    {
@@ -157,17 +157,8 @@
     "pos": "Center",
     "role": "starter",
     "captain": false,
-    "md_pts": 22.77,
+    "md_pts": 22.73,
     "md_sd": 10.86
-   },
-   {
-    "platform_id": "3850",
-    "name": "Theo Maledon",
-    "pos": "Guard",
-    "role": "starter",
-    "captain": false,
-    "md_pts": 21.1,
-    "md_sd": 9.66
    },
    {
     "platform_id": "7424",
@@ -175,17 +166,26 @@
     "pos": "Center",
     "role": "starter",
     "captain": false,
-    "md_pts": 19.6,
+    "md_pts": 19.64,
     "md_sd": 6.87
    },
    {
     "platform_id": "3851",
     "name": "Andres Feliz",
     "pos": "Guard",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 13.71,
+    "md_sd": 9.61
+   },
+   {
+    "platform_id": "3850",
+    "name": "Theo Maledon",
+    "pos": "Guard",
     "role": "sixth",
     "captain": false,
-    "md_pts": 13.66,
-    "md_sd": 9.61
+    "md_pts": 21.17,
+    "md_sd": 9.66
    },
    {
     "platform_id": "7217",
@@ -193,7 +193,7 @@
     "pos": "Guard",
     "role": "bench",
     "captain": false,
-    "md_pts": 13.26,
+    "md_pts": 13.28,
     "md_sd": 9.25
    },
    {
@@ -202,7 +202,7 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 6.62,
+    "md_pts": 6.63,
     "md_sd": 5.87
    },
    {
@@ -220,7 +220,7 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 4.29,
+    "md_pts": 4.25,
     "md_sd": 6.94
    },
    {
@@ -229,7 +229,7 @@
     "pos": "Head Coach",
     "role": "coach",
     "captain": false,
-    "md_pts": 8.46,
+    "md_pts": 8.02,
     "md_sd": 12.61
    }
   ],
@@ -237,14 +237,14 @@
    "start": "Carlik Jones",
    "fallback": "Sasha Vezenkov",
    "fallback_id": "3766",
-   "threshold": 25.6,
-   "option": 2.97
+   "threshold": 25.7,
+   "option": 2.91
   },
   "trades_out": [
-   "Evan Fournier",
-   "Cory Joseph",
    "Pablo Laso",
-   "Nikola Mirotic"
+   "Nikola Mirotic",
+   "Evan Fournier",
+   "Cory Joseph"
   ],
   "trades_in": [
    "Carlik Jones",
@@ -252,7 +252,7 @@
    "Awudu Abass",
    "Anton Gavel"
   ],
-  "price_gain": 3.3
+  "price_gain": 3.33
  },
  "params": {
   "w_minutes": [
@@ -290,10 +290,10 @@
    "start": "Carlik Jones",
    "fallback": "Sasha Vezenkov",
    "fallback_id": "3766",
-   "threshold": 25.6,
-   "option": 2.97
+   "threshold": 25.7,
+   "option": 2.91
   },
-  "expected": 166.7,
+  "expected": 167.2,
   "captain": "Carlik Jones",
   "squad": [
    {
@@ -302,7 +302,7 @@
     "pos": "Forward",
     "role": "starter",
     "captain": false,
-    "md_pts": 25.55,
+    "md_pts": 25.69,
     "md_sd": 8.49
    },
    {
@@ -320,7 +320,7 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 21.1,
+    "md_pts": 21.17,
     "md_sd": 9.66
    },
    {
@@ -329,26 +329,26 @@
     "pos": "Center",
     "role": "starter",
     "captain": false,
-    "md_pts": 19.6,
+    "md_pts": 19.64,
     "md_sd": 6.87
-   },
-   {
-    "platform_id": "4360",
-    "name": "Evan Fournier",
-    "pos": "Guard",
-    "role": "starter",
-    "captain": false,
-    "md_pts": 15.91,
-    "md_sd": 9.16
    },
    {
     "platform_id": "3851",
     "name": "Andres Feliz",
     "pos": "Guard",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 13.71,
+    "md_sd": 9.61
+   },
+   {
+    "platform_id": "4360",
+    "name": "Evan Fournier",
+    "pos": "Guard",
     "role": "sixth",
     "captain": false,
-    "md_pts": 13.66,
-    "md_sd": 9.61
+    "md_pts": 16.0,
+    "md_sd": 9.16
    },
    {
     "platform_id": "3846",
@@ -356,7 +356,7 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 14.53,
+    "md_pts": 14.61,
     "md_sd": 6.51
    },
    {
@@ -365,7 +365,7 @@
     "pos": "Center",
     "role": "bench",
     "captain": false,
-    "md_pts": 12.99,
+    "md_pts": 12.98,
     "md_sd": 11.68
    },
    {
@@ -383,7 +383,7 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 4.29,
+    "md_pts": 4.25,
     "md_sd": 6.94
    },
    {
@@ -397,15 +397,15 @@
    }
   ],
   "trades_out": [
-   "Cory Joseph",
    "Moses Wright",
-   "Nikola Mirotic"
+   "Nikola Mirotic",
+   "Cory Joseph"
   ],
   "trades_in": [
    "Carlik Jones",
    "Dain Dainja",
    "Tyson Ward"
   ],
-  "price_gain": 3.58
+  "price_gain": 3.62
  }
 }
