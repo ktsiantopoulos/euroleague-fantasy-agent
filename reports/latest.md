@@ -1,6 +1,6 @@
-## run reason: manual  (deadline 2026-12-29T17:44:00+00:00, 3.04 h away)
+## run reason: manual, pre-deadline (4.8h)  (deadline 2026-12-30T17:29:00+00:00, 4.79 h away)
 ## pull-official
-E2026: 190 games played, 0 box scores fetched now
+E2026: 195 games played, 5 box scores fetched now
 
 ## pull-platform
 pulled -> 
@@ -15,14 +15,14 @@ price base: fantasyedge 240, top100_md1 122, first_seen 15
 ## build
         games  rows  mismatches
 season                         
-E2026     190  4546           0
+E2026     195  4666           0
 teams mapped: 20; needs attention: 0
 method
-surname+team        319
+surname+team        320
 UNMATCHED            23
 coach                20
-surname+any-team      3
-team context: 20 clubs · usage: 316 players · FDR: 20 clubs x next 5
+surname+any-team      2
+team context: 20 clubs · usage: 317 players · FDR: 20 clubs x next 5
 price base: fantasyedge 240, top100_md1 122, first_seen 15
 matchdays: 38 (one per round) · current MD 20 = R20, nights T1=2026-12-29, 
 T2=2026-12-30
@@ -166,43 +166,43 @@ recommended squad minus no-trade squad, both on actual points
 | current defaults | 12 | 4 | +13.8 | -8.8 |
 
 ## learn
-learn: train R4-R17, hold-out R18, R19
-- new core: hold-out MAE R18 5.88, R19 5.51 vs current 5.88, 5.51 (gain +0.00)
+learn: train R4-R18, hold-out R19, R20
+- new core: hold-out MAE R19 5.51, R20 5.69 vs current 5.51, 5.69 (gain +0.00)
 → kept current core
-- kept bias layer (9 segment(s)): hold-out mean |bias| 0.53 → 0.65, RMSE +0.036
-- kept tier layer (3 segment(s)): hold-out segment |bias| R18 1.51 → 1.71, R19 
-1.07 → 0.99, RMSE +0.026
-- sd scale kept at 1.051 (hold-out 80% band 82%; candidate ×1.057 → 82%)
+- kept bias layer (6 segment(s)): hold-out mean |bias| 0.21 → 0.17, RMSE +0.034
+- kept tier layer (3 segment(s)): hold-out segment |bias| R19 1.07 → 1.12, R20 
+1.95 → 1.93, RMSE +0.005
+- sd scale kept at 1.051 (hold-out 80% band 80%; candidate ×1.053 → 80%)
 health: no drift flags
 
 ## top-100
-top-100: 0 roster previews fetched now
-# Top-363 managers — matchdays 1–19
+top-100: 131 roster previews fetched now
+# Top-368 managers — matchdays 1–19
 
-## Ownership in the top 363, matchday 19
+## Ownership in the top 368, matchday 19
 
 | player | pos | club | price | top own% | global% | captain # |
 |---|---|---|---|---|---|---|
-| Theo Maledon | G | RMB | 15.3 | 28 | 33 | 5 |
-| Moses Wright | C | MIL | 17.3 | 27 | 28 | 54 |
-| Sasha Vezenkov | F | OLY | 19.7 | 23 | 38 | 39 |
-| Aliou Diarra | C | VIR | 13.8 | 17 | 35 | 0 |
-| Chris Jones | G | CZV | 13.7 | 17 | 23 | 0 |
-| Azuolas Tubelis | F | ZAL | 13.8 | 16 | 27 | 0 |
+| Theo Maledon | G | RMB | 15.3 | 32 | 33 | 6 |
+| Moses Wright | C | MIL | 17.3 | 31 | 27 | 63 |
+| Sasha Vezenkov | F | OLY | 19.7 | 27 | 38 | 46 |
+| Aliou Diarra | C | VIR | 13.8 | 20 | 35 | 0 |
+| Azuolas Tubelis | F | ZAL | 13.8 | 19 | 26 | 0 |
+| Chris Jones | G | CZV | 13.7 | 19 | 24 | 1 |
 
 ## backtest
              subset    n  mae_model  corr_model  mae_base_mean  corr_base_mean  
 mae_base_last3  corr_base_last3
-all dressed players 3758       5.42       0.482           5.57           0.451  
-5.92            0.406
-projected >= 15 min 2453       6.06       0.372           6.26           0.337  
-6.71            0.285
-   >= 3 prior games 3578       5.44       0.483           5.56           0.456  
-5.93            0.408
+all dressed players 3878       5.42       0.482           5.57           0.451  
+5.91            0.408
+projected >= 15 min 2531       6.05       0.373           6.25           0.337  
+6.70            0.287
+   >= 3 prior games 3697       5.44       0.483           5.56           0.456  
+5.92            0.409
 
 ## recommend
 - Trade discipline: each incoming player must clear 2.0 pts + 0.00×sd; no 
 trade-ins with < 3 season games (unless ≥ 2 games and ≥ 20 projected minutes) or
-< 70% to play (objective discount on this squad: 8.0; not deducted from the 
+< 70% to play (objective discount on this squad: 0.0; not deducted from the 
 expected points).
 - Optimiser status: Optimal / Optimal.
