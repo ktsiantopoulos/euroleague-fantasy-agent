@@ -1,4 +1,4 @@
-## run reason: manual  (deadline 2027-01-06T19:29:00+00:00, 149.79 h away)
+## run reason: manual  (deadline 2027-01-06T19:29:00+00:00, 148.80 h away)
 ## pull-official
 E2026: 200 games played, 0 box scores fetched now
 
