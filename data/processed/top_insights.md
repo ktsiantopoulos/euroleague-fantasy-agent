@@ -47,7 +47,7 @@
 - MD17: Moses Wright (70), Theo Maledon (67), Aliou Diarra (5)
 - MD18: Theo Maledon (106), Elijah Bryant (15), Moses Wright (11)
 - MD19: Moses Wright (72), Sasha Vezenkov (50), Theo Maledon (6)
-- MD20: Sasha Vezenkov (49), Carlik Jones (22), Theo Maledon (7)
+- MD20: Sasha Vezenkov (49), Carlik Jones (22), Moses Wright (7)
 
 ## Trades used per team (mean)
 - MD1: 0.0, MD2: 3.63, MD3: 3.51, MD4: 3.77, MD5: 3.86, MD6: 3.71, MD7: 6.25, MD8: 3.59, MD9: 3.66, MD10: 3.91, MD11: 3.71, MD12: 3.83, MD13: 3.78, MD14: 6.32, MD15: 3.93, MD16: 3.9, MD17: 3.95, MD18: 3.87, MD19: 5.93, MD20: 3.61
@@ -84,7 +84,7 @@
 
 ## Coach choices (top 3 per matchday)
 - MD1: Saras Jasikevicius (190), Oded Kattash (70), Zeljko Obradovic (56)
-- MD2: Xavier Albert (110), Zeljko Obradovic (110), Saras Jasikevicius (106)
+- MD2: Zeljko Obradovic (110), Xavier Albert (110), Saras Jasikevicius (106)
 - MD3: Xavier Albert (153), Zeljko Obradovic (150), Saras Jasikevicius (15)
 - MD4: Georgios Bartzokas (95), Pedro Martinez (95), Maxime Lefevre (67)
 - MD5: Dimitris Itoudis (131), Xavi Pascual (62), Pedro Martinez (59)
@@ -97,9 +97,9 @@
 - MD12: Saras Jasikevicius (133), Tomas Masiulis (80), Darius Songaila (14)
 - MD13: Pablo Laso (107), Anton Gavel (46), Xavier Albert (43)
 - MD14: Ibon Navarro (114), Pedro Martinez (30), Pablo Laso (13)
-- MD15: Georgios Bartzokas (146), Saras Jasikevicius (9), Pedro Martinez (9)
+- MD15: Georgios Bartzokas (146), Pedro Martinez (9), Saras Jasikevicius (9)
 - MD16: Luca Banchi (68), Dimitris Itoudis (29), Tomas Masiulis (24)
 - MD17: Alex Mumbru (93), Pedro Martinez (48), Luca Banchi (2)
 - MD18: Ibon Navarro (59), Saras Jasikevicius (58), Xavi Pascual (20)
 - MD19: Ibon Navarro (72), Georgios Bartzokas (33), Luca Banchi (11)
-- MD20: Georgios Bartzokas (64), Sergio Scariolo (31), Ibon Navarro (2)
+- MD20: Georgios Bartzokas (64), Sergio Scariolo (31), Joan Penarroya (2)
