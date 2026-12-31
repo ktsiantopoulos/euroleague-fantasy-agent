@@ -1,0 +1,38 @@
+{
+ "matchday": {
+  "id": 1547,
+  "number": 20
+ },
+ "round": {
+  "id": 2567,
+  "number": 2
+ },
+ "match": {
+  "id": 12123,
+  "status": "played",
+  "ot": false,
+  "started_at": "2026-12-30T19:30:00.000000Z",
+  "home_team": {
+   "id": 154,
+   "name": "Virtus Bologna",
+   "abbreviation": "VIR",
+   "score": 84
+  },
+  "away_team": {
+   "id": 145,
+   "name": "Armani Olimpia Milan",
+   "abbreviation": "MIL",
+   "score": 100
+  }
+ },
+ "fantasy_pts": 20,
+ "stats_items": [
+  {
+   "id": 203,
+   "name": "win_11-20",
+   "value": 1,
+   "fantasy_pts": 20
+  }
+ ],
+ "label": "opponent"
+}

@@ -1,0 +1,80 @@
+{
+ "matchday": {
+  "id": 1547,
+  "number": 20
+ },
+ "round": {
+  "id": 2566,
+  "number": 1
+ },
+ "match": {
+  "id": 12118,
+  "status": "played",
+  "ot": false,
+  "started_at": "2026-12-29T19:45:00.000000Z",
+  "home_team": {
+   "id": 152,
+   "name": "Partizan Mozzart Bet Belgrade",
+   "abbreviation": "PAR",
+   "score": 88
+  },
+  "away_team": {
+   "id": 155,
+   "name": "Zalgiris Kaunas",
+   "abbreviation": "ZAL",
+   "score": 76
+  }
+ },
+ "fantasy_pts": 27.5,
+ "stats_items": [
+  {
+   "id": 191,
+   "name": "pts",
+   "value": 19,
+   "fantasy_pts": 19
+  },
+  {
+   "id": 192,
+   "name": "reb",
+   "value": 2,
+   "fantasy_pts": 2
+  },
+  {
+   "id": 193,
+   "name": "ast",
+   "value": 8,
+   "fantasy_pts": 8
+  },
+  {
+   "id": 194,
+   "name": "stl",
+   "value": 3,
+   "fantasy_pts": 3
+  },
+  {
+   "id": 195,
+   "name": "tov",
+   "value": 3,
+   "fantasy_pts": -3
+  },
+  {
+   "id": 198,
+   "name": "fd",
+   "value": 5,
+   "fantasy_pts": 5
+  },
+  {
+   "id": 199,
+   "name": "pf",
+   "value": 1,
+   "fantasy_pts": -1
+  },
+  {
+   "id": 200,
+   "name": "fg_missed",
+   "value": 8,
+   "fantasy_pts": -8
+  }
+ ],
+ "label": "opponent"
+}

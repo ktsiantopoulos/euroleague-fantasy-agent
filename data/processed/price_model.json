@@ -1,10 +1,10 @@
 {
   "form": "pts_price",
-  "slope": 0.0325,
+  "slope": 0.0326,
   "price_coef": -0.0402,
-  "intercept": 0.0936,
-  "r2": 0.838,
-  "n": 4096,
+  "intercept": 0.0943,
+  "r2": 0.839,
+  "n": 4441,
   "matchdays": [
     8,
     9,
@@ -17,7 +17,8 @@
     16,
     17,
     18,
-    19
+    19,
+    20
   ],
   "fitted": true
 }
