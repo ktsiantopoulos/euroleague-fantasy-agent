@@ -42,7 +42,10 @@ def simulate(squad: pd.DataFrame, n_sims: int = 3000, seed: int = 7) -> InRoundP
     coach_pts = float(coach.md_pts.sum())
     n = len(players)
     games = [_games(r) for r in players.itertuples()]
-    turns = sorted({g["turn"] for gs in games for g in gs}) or [1]
+    # game nights the squad actually plays, in order. The platform numbers nights 1..N for the whole matchday
+    # (N = 3 on some weeks), and a squad can skip a night entirely, so the night number is NOT a column index.
+    turns = sorted({int(g["turn"]) for gs in games for g in gs}) or [1]
+    col = {t: k for k, t in enumerate(turns)}
     pos = players.pos.tolist()
     field0 = players.role.isin(["starter", "sixth"]).to_numpy()
     cap0 = int(np.argmax(players.captain.to_numpy())) if players.captain.any() else -1
@@ -53,10 +56,10 @@ def simulate(squad: pd.DataFrame, n_sims: int = 3000, seed: int = 7) -> InRoundP
     cap_moves = 0
     for _ in range(n_sims):
         # realised score per player per turn
-        real = np.zeros((n, len(turns) + 1))
+        real = np.zeros((n, len(turns)))
         for i, gs in enumerate(games):
             for g in gs:
-                real[i, g["turn"]] = rng.normal(g["fp"], g["sd"])
+                real[i, col[int(g["turn"])]] += rng.normal(g["fp"], g["sd"])
         total = real.sum(axis=1)
         # static: initial roles
         mult = np.where(field0, 1.0, 0.5)
@@ -73,7 +76,7 @@ def simulate(squad: pd.DataFrame, n_sims: int = 3000, seed: int = 7) -> InRoundP
             for i, gs in enumerate(games):
                 if any(g["turn"] == t for g in gs):
                     played[i] = True
-                    realised[i] += real[i, t]
+                    realised[i] += real[i, col[t]]
             if t == turns[-1]:
                 break
             # expectation of what remains for each player
@@ -115,7 +118,7 @@ def simulate(squad: pd.DataFrame, n_sims: int = 3000, seed: int = 7) -> InRoundP
         if swap_counts[i] / n_sims >= 0.15:
             notes.append(f"{players.name.iloc[i]} ({pos[i][0]}, T{players.first_turn.iloc[i]}) is promoted from the bench in {swap_counts[i] / n_sims:.0%} of simulations")
     if cap_moves / n_sims >= 0.15:
-        notes.append(f"captaincy is moved after the first night in {cap_moves / n_sims:.0%} of simulations")
+        notes.append(f"captaincy is moved between nights in {cap_moves / n_sims:.0%} of simulations")
     return InRoundPlan(round(static, 1), round(managed, 1), round(managed - static, 1), notes)
 
 
