@@ -38,8 +38,8 @@ Top grid settings by realised gain:
 ```
  trade_hurdle  trade_sd_penalty  min_games_in  trades  pred_gain  real_gain
           4.0              0.00             3      38      148.4      179.6
-          4.0              0.00             1      38      151.0      158.0
-          2.0              0.25             1      38      154.8      139.2
+          4.0              0.00             1      38      141.2      158.0
+          2.0              0.25             1      38      144.4      139.2
           2.0              0.25             3      36      154.9      132.7
           0.0              0.50             3      38      154.9      108.8
 ```

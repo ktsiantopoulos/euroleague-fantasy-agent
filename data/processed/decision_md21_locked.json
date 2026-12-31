@@ -1,0 +1,413 @@
+{
+ "matchday": 21,
+ "frozen_utc": "2026-12-31T17:12:47Z",
+ "lock_utc": "2027-01-06T19:29:00Z",
+ "budget": 124.3,
+ "trades_left": 4,
+ "baseline_ids": [
+  "3766",
+  "3791",
+  "3843",
+  "3850",
+  "3851",
+  "3936",
+  "3974",
+  "7217",
+  "7230",
+  "7424",
+  "8644"
+ ],
+ "hold": {
+  "expected": 154.7,
+  "captain": "Moses Wright",
+  "squad": [
+   {
+    "platform_id": "3843",
+    "name": "Moses Wright",
+    "pos": "Center",
+    "role": "starter",
+    "captain": true,
+    "md_pts": 25.08,
+    "md_sd": 10.78
+   },
+   {
+    "platform_id": "3766",
+    "name": "Sasha Vezenkov",
+    "pos": "Forward",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 23.3,
+    "md_sd": 8.59
+   },
+   {
+    "platform_id": "3791",
+    "name": "Carlik Jones",
+    "pos": "Guard",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 21.86,
+    "md_sd": 10.25
+   },
+   {
+    "platform_id": "3850",
+    "name": "Theo Maledon",
+    "pos": "Guard",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 19.55,
+    "md_sd": 9.45
+   },
+   {
+    "platform_id": "7217",
+    "name": "Tyson Carter",
+    "pos": "Guard",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 14.94,
+    "md_sd": 9.19
+   },
+   {
+    "platform_id": "3851",
+    "name": "Andres Feliz",
+    "pos": "Guard",
+    "role": "sixth",
+    "captain": false,
+    "md_pts": 13.07,
+    "md_sd": 9.58
+   },
+   {
+    "platform_id": "7424",
+    "name": "Aliou Diarra",
+    "pos": "Center",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 20.43,
+    "md_sd": 6.82
+   },
+   {
+    "platform_id": "7230",
+    "name": "Awudu Abass",
+    "pos": "Forward",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 5.81,
+    "md_sd": 6.06
+   },
+   {
+    "platform_id": "3936",
+    "name": "Nikos Rogkavopoulos",
+    "pos": "Forward",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 5.71,
+    "md_sd": 6.79
+   },
+   {
+    "platform_id": "8644",
+    "name": "Stefan Joksimovic",
+    "pos": "Forward",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 5.13,
+    "md_sd": 6.45
+   },
+   {
+    "platform_id": "3974",
+    "name": "Anton Gavel",
+    "pos": "Head Coach",
+    "role": "coach",
+    "captain": false,
+    "md_pts": -6.74,
+    "md_sd": 12.61
+   }
+  ],
+  "captain_plan": {
+   "start": "Moses Wright",
+   "fallback": "Tyson Carter",
+   "fallback_id": "7217",
+   "threshold": 14.9,
+   "option": 1.0
+  }
+ },
+ "best": {
+  "expected": 151.9,
+  "captain": "Joel Parra",
+  "squad": [
+   {
+    "platform_id": "3843",
+    "name": "Moses Wright",
+    "pos": "Center",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 25.08,
+    "md_sd": 10.78
+   },
+   {
+    "platform_id": "3791",
+    "name": "Carlik Jones",
+    "pos": "Guard",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 21.86,
+    "md_sd": 10.25
+   },
+   {
+    "platform_id": "3973",
+    "name": "Joel Parra",
+    "pos": "Forward",
+    "role": "starter",
+    "captain": true,
+    "md_pts": 12.94,
+    "md_sd": 8.57
+   },
+   {
+    "platform_id": "11502",
+    "name": "Olivier Nkamhoua",
+    "pos": "Forward",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 8.95,
+    "md_sd": 5.44
+   },
+   {
+    "platform_id": "3967",
+    "name": "Dario Brizuela",
+    "pos": "Guard",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 7.35,
+    "md_sd": 9.45
+   },
+   {
+    "platform_id": "7217",
+    "name": "Tyson Carter",
+    "pos": "Guard",
+    "role": "sixth",
+    "captain": false,
+    "md_pts": 14.94,
+    "md_sd": 9.19
+   },
+   {
+    "platform_id": "3766",
+    "name": "Sasha Vezenkov",
+    "pos": "Forward",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 23.3,
+    "md_sd": 8.59
+   },
+   {
+    "platform_id": "7424",
+    "name": "Aliou Diarra",
+    "pos": "Center",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 20.43,
+    "md_sd": 6.82
+   },
+   {
+    "platform_id": "3851",
+    "name": "Andres Feliz",
+    "pos": "Guard",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 13.07,
+    "md_sd": 9.58
+   },
+   {
+    "platform_id": "3936",
+    "name": "Nikos Rogkavopoulos",
+    "pos": "Forward",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 5.71,
+    "md_sd": 6.79
+   },
+   {
+    "platform_id": "3938",
+    "name": "Ibon Navarro",
+    "pos": "Head Coach",
+    "role": "coach",
+    "captain": false,
+    "md_pts": 16.59,
+    "md_sd": 12.61
+   }
+  ],
+  "captain_plan": {
+   "start": "Joel Parra",
+   "fallback": "Moses Wright",
+   "fallback_id": "3843",
+   "threshold": 25.1,
+   "option": 0.3
+  },
+  "trades_out": [
+   "Awudu Abass",
+   "Anton Gavel",
+   "Theo Maledon",
+   "Stefan Joksimovic"
+  ],
+  "trades_in": [
+   "Joel Parra",
+   "Ibon Navarro",
+   "Olivier Nkamhoua",
+   "Dario Brizuela"
+  ],
+  "price_gain": 3.38
+ },
+ "params": {
+  "w_minutes": [
+   0.1,
+   0.3,
+   0.6
+  ],
+  "rate_prior_minutes": 80.0,
+  "lam_recent": 0.3,
+  "eta_home": 0.02,
+  "gamma_dvp": 1.0,
+  "sd_prior_games": 4.0,
+  "horizon_weights": [
+   1.0,
+   0.6,
+   0.3
+  ],
+  "dnp_recent_penalty": 0.8,
+  "minutes_sample_prior": 0.5,
+  "sd_scale": 1.051,
+  "minutes_halflife": 4.0,
+  "pos_prior": true,
+  "bias": {},
+  "tier_bias": {
+   "cheap": 0.835,
+   "premium": 1.078
+  },
+  "flags": {}
+ },
+ "variant": {
+  "mu_price": 8.0,
+  "trade_hurdle": 4.0,
+  "kind": "challenger (pts+price rule)",
+  "captain_plan": {
+   "start": "Moses Wright",
+   "fallback": "Tyson Carter",
+   "fallback_id": "7217",
+   "threshold": 14.9,
+   "option": 1.0
+  },
+  "expected": 164.0,
+  "captain": "Moses Wright",
+  "squad": [
+   {
+    "platform_id": "3843",
+    "name": "Moses Wright",
+    "pos": "Center",
+    "role": "starter",
+    "captain": true,
+    "md_pts": 25.08,
+    "md_sd": 10.78
+   },
+   {
+    "platform_id": "3791",
+    "name": "Carlik Jones",
+    "pos": "Guard",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 21.86,
+    "md_sd": 10.25
+   },
+   {
+    "platform_id": "7217",
+    "name": "Tyson Carter",
+    "pos": "Guard",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 14.94,
+    "md_sd": 9.19
+   },
+   {
+    "platform_id": "3973",
+    "name": "Joel Parra",
+    "pos": "Forward",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 12.94,
+    "md_sd": 8.57
+   },
+   {
+    "platform_id": "11502",
+    "name": "Olivier Nkamhoua",
+    "pos": "Forward",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 8.95,
+    "md_sd": 5.44
+   },
+   {
+    "platform_id": "3967",
+    "name": "Dario Brizuela",
+    "pos": "Guard",
+    "role": "sixth",
+    "captain": false,
+    "md_pts": 7.35,
+    "md_sd": 9.45
+   },
+   {
+    "platform_id": "3766",
+    "name": "Sasha Vezenkov",
+    "pos": "Forward",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 23.3,
+    "md_sd": 8.59
+   },
+   {
+    "platform_id": "7424",
+    "name": "Aliou Diarra",
+    "pos": "Center",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 20.43,
+    "md_sd": 6.82
+   },
+   {
+    "platform_id": "3851",
+    "name": "Andres Feliz",
+    "pos": "Guard",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 13.07,
+    "md_sd": 9.58
+   },
+   {
+    "platform_id": "3936",
+    "name": "Nikos Rogkavopoulos",
+    "pos": "Forward",
+    "role": "bench",
+    "captain": false,
+    "md_pts": 5.71,
+    "md_sd": 6.79
+   },
+   {
+    "platform_id": "3938",
+    "name": "Ibon Navarro",
+    "pos": "Head Coach",
+    "role": "coach",
+    "captain": false,
+    "md_pts": 16.59,
+    "md_sd": 12.61
+   }
+  ],
+  "trades_out": [
+   "Awudu Abass",
+   "Anton Gavel",
+   "Theo Maledon",
+   "Stefan Joksimovic"
+  ],
+  "trades_in": [
+   "Joel Parra",
+   "Ibon Navarro",
+   "Olivier Nkamhoua",
+   "Dario Brizuela"
+  ],
+  "price_gain": 3.38
+ }
+}

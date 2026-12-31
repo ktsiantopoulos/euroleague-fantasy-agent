@@ -1,0 +1,1228 @@
+{
+ "matchday": 21,
+ "rounds": [
+  21
+ ],
+ "deadline_utc": "2027-01-06T19:29:00.000000Z",
+ "nights": [
+  "2027-01-06",
+  "2027-01-07",
+  "2027-01-08"
+ ],
+ "generated_utc": "2026-12-31T17:12:47Z",
+ "team": "UnderTakers86",
+ "budget": 124.3,
+ "trades_left": 4,
+ "odds_games": 0,
+ "kept": [],
+ "market": {
+  "mu_price": 0.0,
+  "model": {
+   "form": "pts_price",
+   "slope": 0.0326,
+   "price_coef": -0.0402,
+   "intercept": 0.0943,
+   "r2": 0.839,
+   "n": 4441,
+   "matchdays": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "fitted": true
+  },
+  "best_price_gain": 3.38,
+  "hold_price_gain": 3.13,
+  "best_price_value": 0.0
+ },
+ "baseline": {
+  "label": "locked squad",
+  "open": true,
+  "note": "trade window open - 0 pending change(s) are reversible",
+  "max_trades": 4,
+  "pending_trades": 0,
+  "locked_known": true
+ },
+ "pending": {
+  "expected": 154.7,
+  "cost": 124.3,
+  "status": "Optimal (night-balance relaxed)",
+  "captain": "Moses Wright",
+  "coach": "Anton Gavel",
+  "squad": [
+   {
+    "role": "starter",
+    "name": "Moses Wright",
+    "pos": "Center",
+    "team": "MIL",
+    "quotation": 18.2,
+    "dprice": 0.489,
+    "md_pts": 25.08,
+    "md_p90": 38.9,
+    "md_sd": 10.78,
+    "elite_own": 22,
+    "why": "27 min proj (starter, last 24), 0.79 PIR/min over 20 g · T2 vs HTA (DvP +0.6, win 56%) → 25.1",
+    "flags": "",
+    "captain": true,
+    "first_turn": 2,
+    "games_json": "[{\"turn\": 2, \"opp\": \"HTA\", \"home\": true, \"fp\": 25.08, \"sd\": 10.78, \"pw\": 0.555}]"
+   },
+   {
+    "role": "starter",
+    "name": "Sasha Vezenkov",
+    "pos": "Forward",
+    "team": "OLY",
+    "quotation": 20.4,
+    "dprice": 0.092,
+    "md_pts": 23.3,
+    "md_p90": 34.3,
+    "md_sd": 8.59,
+    "elite_own": 23,
+    "why": "27 min proj (starter, last 23), 0.77 PIR/min over 18 g · T2 @ MAD (DvP -0.2, win 57%) → 23.3",
+    "flags": "",
+    "captain": false,
+    "first_turn": 2,
+    "games_json": "[{\"turn\": 2, \"opp\": \"MAD\", \"home\": false, \"fp\": 23.3, \"sd\": 8.59, \"pw\": 0.572}]"
+   },
+   {
+    "role": "starter",
+    "name": "Carlik Jones",
+    "pos": "Guard",
+    "team": "PAR",
+    "quotation": 17.4,
+    "dprice": 0.291,
+    "md_pts": 21.86,
+    "md_p90": 35.0,
+    "md_sd": 10.25,
+    "elite_own": 14,
+    "why": "30 min proj (starter, last 32), 0.66 PIR/min over 20 g · T2 @ PAM (DvP +0.1, win 29%) → 21.9",
+    "flags": "",
+    "captain": false,
+    "first_turn": 2,
+    "games_json": "[{\"turn\": 2, \"opp\": \"PAM\", \"home\": false, \"fp\": 21.86, \"sd\": 10.25, \"pw\": 0.292}]"
+   },
+   {
+    "role": "starter",
+    "name": "Theo Maledon",
+    "pos": "Guard",
+    "team": "RMB",
+    "quotation": 15.6,
+    "dprice": 0.283,
+    "md_pts": 19.55,
+    "md_p90": 31.66,
+    "md_sd": 9.45,
+    "elite_own": 27,
+    "why": "22 min proj (starter, last 21), 0.86 PIR/min over 17 g · T2 vs OLY (DvP -5.1, win 43%) → 19.5",
+    "flags": "",
+    "captain": false,
+    "first_turn": 2,
+    "games_json": "[{\"turn\": 2, \"opp\": \"OLY\", \"home\": true, \"fp\": 19.55, \"sd\": 9.45, \"pw\": 0.428}]"
+   },
+   {
+    "role": "starter",
+    "name": "Tyson Carter",
+    "pos": "Guard",
+    "team": "CZV",
+    "quotation": 9.7,
+    "dprice": 0.519,
+    "md_pts": 14.94,
+    "md_p90": 26.71,
+    "md_sd": 9.19,
+    "elite_own": 4,
+    "why": "23 min proj (starter, last 25), 0.53 PIR/min over 20 g · T3 vs ASV (DvP +3.8, win 90%) → 14.9",
+    "flags": "",
+    "captain": false,
+    "first_turn": 3,
+    "games_json": "[{\"turn\": 3, \"opp\": \"ASV\", \"home\": true, \"fp\": 14.94, \"sd\": 9.19, \"pw\": 0.898}]"
+   },
+   {
+    "role": "sixth",
+    "name": "Andres Feliz",
+    "pos": "Guard",
+    "team": "RMB",
+    "quotation": 10.6,
+    "dprice": 0.255,
+    "md_pts": 13.07,
+    "md_p90": 25.35,
+    "md_sd": 9.58,
+    "elite_own": 7,
+    "why": "24 min proj (bench, last 24), 0.56 PIR/min over 20 g · T2 vs OLY (DvP -5.1, win 43%) → 13.1",
+    "flags": "",
+    "captain": false,
+    "first_turn": 2,
+    "games_json": "[{\"turn\": 2, \"opp\": \"OLY\", \"home\": true, \"fp\": 13.07, \"sd\": 9.58, \"pw\": 0.428}]"
+   },
+   {
+    "role": "bench",
+    "name": "Aliou Diarra",
+    "pos": "Center",
+    "team": "VIR",
+    "quotation": 14.3,
+    "dprice": 0.503,
+    "md_pts": 20.43,
+    "md_p90": 29.17,
+    "md_sd": 6.82,
+    "elite_own": 17,
+    "why": "20 min proj (starter, last 21), 0.90 PIR/min over 20 g · T3 @ BAS (DvP +3.1, win 53%) → 20.4",
+    "flags": "",
+    "captain": false,
+    "first_turn": 3,
+    "games_json": "[{\"turn\": 3, \"opp\": \"BAS\", \"home\": false, \"fp\": 20.43, \"sd\": 6.82, \"pw\": 0.532}]"
+   },
+   {
+    "role": "bench",
+    "name": "Awudu Abass",
+    "pos": "Forward",
+    "team": "VIR",
+    "quotation": 4.8,
+    "dprice": 0.246,
+    "md_pts": 5.81,
+    "md_p90": 13.58,
+    "md_sd": 6.06,
+    "elite_own": 5,
+    "why": "17 min proj (starter, last 16), 0.40 PIR/min over 7 g · T3 @ BAS (DvP +0.2, win 53%) → 5.8",
+    "flags": "",
+    "captain": false,
+    "first_turn": 3,
+    "games_json": "[{\"turn\": 3, \"opp\": \"BAS\", \"home\": false, \"fp\": 5.81, \"sd\": 6.06, \"pw\": 0.532}]"
+   },
+   {
+    "role": "bench",
+    "name": "Nikos Rogkavopoulos",
+    "pos": "Forward",
+    "team": "PAO",
+    "quotation": 4.5,
+    "dprice": 0.27,
+    "md_pts": 5.71,
+    "md_p90": 14.41,
+    "md_sd": 6.79,
+    "elite_own": 13,
+    "why": "14 min proj (bench, last 16), 0.42 PIR/min over 13 g · T2 @ TEL (DvP +4.4, win 72%) → 5.7",
+    "flags": "",
+    "captain": false,
+    "first_turn": 2,
+    "games_json": "[{\"turn\": 2, \"opp\": \"TEL\", \"home\": false, \"fp\": 5.71, \"sd\": 6.79, \"pw\": 0.721}]"
+   },
+   {
+    "role": "bench",
+    "name": "Stefan Joksimovic",
+    "pos": "Forward",
+    "team": "KBA",
+    "quotation": 4.8,
+    "dprice": 0.186,
+    "md_pts": 5.13,
+    "md_p90": 13.39,
+    "md_sd": 6.45,
+    "elite_own": 9,
+    "why": "16 min proj (bench, last 16), 0.33 PIR/min over 20 g · T3 vs VIR (DvP +1.8, win 47%) → 5.1",
+    "flags": "",
+    "captain": false,
+    "first_turn": 3,
+    "games_json": "[{\"turn\": 3, \"opp\": \"VIR\", \"home\": true, \"fp\": 5.13, \"sd\": 6.45, \"pw\": 0.468}]"
+   },
+   {
+    "role": "coach",
+    "name": "Anton Gavel",
+    "pos": "Head Coach",
+    "team": "BAY",
+    "quotation": 4.0,
+    "dprice": 0.0,
+    "md_pts": -6.74,
+    "md_p90": 9.42,
+    "md_sd": 12.61,
+    "elite_own": 0,
+    "why": "@ DUB: margin -11, win 18% → EV -6.7",
+    "flags": "coach",
+    "captain": false,
+    "first_turn": 3,
+    "games_json": "[{\"turn\": 3, \"opp\": \"DUB\", \"home\": false, \"fp\": -6.74, \"sd\": 12.0, \"pw\": 0.177}]"
+   }
+  ],
+  "differs": false
+ },
+ "changes_vs_pending": {
+  "remove": [
+   {
+    "name": "Theo Maledon",
+    "pos": "Guard",
+    "team": "RMB",
+    "price": 15.6,
+    "md_pts": 19.55
+   },
+   {
+    "name": "Anton Gavel",
+    "pos": "Head Coach",
+    "team": "BAY",
+    "price": 4.0,
+    "md_pts": -6.74
+   },
+   {
+    "name": "Awudu Abass",
+    "pos": "Forward",
+    "team": "VIR",
+    "price": 4.8,
+    "md_pts": 5.81
+   },
+   {
+    "name": "Stefan Joksimovic",
+    "pos": "Forward",
+    "team": "KBA",
+    "price": 4.8,
+    "md_pts": 5.13
+   }
+  ],
+  "add": [
+   {
+    "name": "Olivier Nkamhoua",
+    "pos": "Forward",
+    "team": "BAR",
+    "price": 7.1,
+    "md_pts": 8.95
+   },
+   {
+    "name": "Ibon Navarro",
+    "pos": "Head Coach",
+    "team": "CZV",
+    "price": 7.3,
+    "md_pts": 16.59
+   },
+   {
+    "name": "Dario Brizuela",
+    "pos": "Guard",
+    "team": "BAR",
+    "price": 5.8,
+    "md_pts": 7.35
+   },
+   {
+    "name": "Joel Parra",
+    "pos": "Forward",
+    "team": "BAR",
+    "price": 9.0,
+    "md_pts": 12.94
+   }
+  ]
+ },
+ "hold": {
+  "expected": 154.7,
+  "inround_gain": 3.6,
+  "cost": 124.3,
+  "status": "Optimal (night-balance relaxed)",
+  "captain": "Moses Wright",
+  "coach": "Anton Gavel",
+  "squad": [
+   {
+    "role": "starter",
+    "name": "Moses Wright",
+    "pos": "Center",
+    "team": "MIL",
+    "quotation": 18.2,
+    "dprice": 0.489,
+    "md_pts": 25.08,
+    "md_p90": 38.9,
+    "md_sd": 10.78,
+    "elite_own": 22,
+    "why": "27 min proj (starter, last 24), 0.79 PIR/min over 20 g · T2 vs HTA (DvP +0.6, win 56%) → 25.1",
+    "flags": "",
+    "captain": true,
+    "first_turn": 2,
+    "games_json": "[{\"turn\": 2, \"opp\": \"HTA\", \"home\": true, \"fp\": 25.08, \"sd\": 10.78, \"pw\": 0.555}]"
+   },
+   {
+    "role": "starter",
+    "name": "Sasha Vezenkov",
+    "pos": "Forward",
+    "team": "OLY",
+    "quotation": 20.4,
+    "dprice": 0.092,
+    "md_pts": 23.3,
+    "md_p90": 34.3,
+    "md_sd": 8.59,
+    "elite_own": 23,
+    "why": "27 min proj (starter, last 23), 0.77 PIR/min over 18 g · T2 @ MAD (DvP -0.2, win 57%) → 23.3",
+    "flags": "",
+    "captain": false,
+    "first_turn": 2,
+    "games_json": "[{\"turn\": 2, \"opp\": \"MAD\", \"home\": false, \"fp\": 23.3, \"sd\": 8.59, \"pw\": 0.572}]"
+   },
+   {
+    "role": "starter",
+    "name": "Carlik Jones",
+    "pos": "Guard",
+    "team": "PAR",
+    "quotation": 17.4,
+    "dprice": 0.291,
+    "md_pts": 21.86,
+    "md_p90": 35.0,
+    "md_sd": 10.25,
+    "elite_own": 14,
+    "why": "30 min proj (starter, last 32), 0.66 PIR/min over 20 g · T2 @ PAM (DvP +0.1, win 29%) → 21.9",
+    "flags": "",
+    "captain": false,
+    "first_turn": 2,
+    "games_json": "[{\"turn\": 2, \"opp\": \"PAM\", \"home\": false, \"fp\": 21.86, \"sd\": 10.25, \"pw\": 0.292}]"
+   },
+   {
+    "role": "starter",
+    "name": "Theo Maledon",
+    "pos": "Guard",
+    "team": "RMB",
+    "quotation": 15.6,
+    "dprice": 0.283,
+    "md_pts": 19.55,
+    "md_p90": 31.66,
+    "md_sd": 9.45,
+    "elite_own": 27,
+    "why": "22 min proj (starter, last 21), 0.86 PIR/min over 17 g · T2 vs OLY (DvP -5.1, win 43%) → 19.5",
+    "flags": "",
+    "captain": false,
+    "first_turn": 2,
+    "games_json": "[{\"turn\": 2, \"opp\": \"OLY\", \"home\": true, \"fp\": 19.55, \"sd\": 9.45, \"pw\": 0.428}]"
+   },
+   {
+    "role": "starter",
+    "name": "Tyson Carter",
+    "pos": "Guard",
+    "team": "CZV",
+    "quotation": 9.7,
+    "dprice": 0.519,
+    "md_pts": 14.94,
+    "md_p90": 26.71,
+    "md_sd": 9.19,
+    "elite_own": 4,
+    "why": "23 min proj (starter, last 25), 0.53 PIR/min over 20 g · T3 vs ASV (DvP +3.8, win 90%) → 14.9",
+    "flags": "",
+    "captain": false,
+    "first_turn": 3,
+    "games_json": "[{\"turn\": 3, \"opp\": \"ASV\", \"home\": true, \"fp\": 14.94, \"sd\": 9.19, \"pw\": 0.898}]"
+   },
+   {
+    "role": "sixth",
+    "name": "Andres Feliz",
+    "pos": "Guard",
+    "team": "RMB",
+    "quotation": 10.6,
+    "dprice": 0.255,
+    "md_pts": 13.07,
+    "md_p90": 25.35,
+    "md_sd": 9.58,
+    "elite_own": 7,
+    "why": "24 min proj (bench, last 24), 0.56 PIR/min over 20 g · T2 vs OLY (DvP -5.1, win 43%) → 13.1",
+    "flags": "",
+    "captain": false,
+    "first_turn": 2,
+    "games_json": "[{\"turn\": 2, \"opp\": \"OLY\", \"home\": true, \"fp\": 13.07, \"sd\": 9.58, \"pw\": 0.428}]"
+   },
+   {
+    "role": "bench",
+    "name": "Aliou Diarra",
+    "pos": "Center",
+    "team": "VIR",
+    "quotation": 14.3,
+    "dprice": 0.503,
+    "md_pts": 20.43,
+    "md_p90": 29.17,
+    "md_sd": 6.82,
+    "elite_own": 17,
+    "why": "20 min proj (starter, last 21), 0.90 PIR/min over 20 g · T3 @ BAS (DvP +3.1, win 53%) → 20.4",
+    "flags": "",
+    "captain": false,
+    "first_turn": 3,
+    "games_json": "[{\"turn\": 3, \"opp\": \"BAS\", \"home\": false, \"fp\": 20.43, \"sd\": 6.82, \"pw\": 0.532}]"
+   },
+   {
+    "role": "bench",
+    "name": "Awudu Abass",
+    "pos": "Forward",
+    "team": "VIR",
+    "quotation": 4.8,
+    "dprice": 0.246,
+    "md_pts": 5.81,
+    "md_p90": 13.58,
+    "md_sd": 6.06,
+    "elite_own": 5,
+    "why": "17 min proj (starter, last 16), 0.40 PIR/min over 7 g · T3 @ BAS (DvP +0.2, win 53%) → 5.8",
+    "flags": "",
+    "captain": false,
+    "first_turn": 3,
+    "games_json": "[{\"turn\": 3, \"opp\": \"BAS\", \"home\": false, \"fp\": 5.81, \"sd\": 6.06, \"pw\": 0.532}]"
+   },
+   {
+    "role": "bench",
+    "name": "Nikos Rogkavopoulos",
+    "pos": "Forward",
+    "team": "PAO",
+    "quotation": 4.5,
+    "dprice": 0.27,
+    "md_pts": 5.71,
+    "md_p90": 14.41,
+    "md_sd": 6.79,
+    "elite_own": 13,
+    "why": "14 min proj (bench, last 16), 0.42 PIR/min over 13 g · T2 @ TEL (DvP +4.4, win 72%) → 5.7",
+    "flags": "",
+    "captain": false,
+    "first_turn": 2,
+    "games_json": "[{\"turn\": 2, \"opp\": \"TEL\", \"home\": false, \"fp\": 5.71, \"sd\": 6.79, \"pw\": 0.721}]"
+   },
+   {
+    "role": "bench",
+    "name": "Stefan Joksimovic",
+    "pos": "Forward",
+    "team": "KBA",
+    "quotation": 4.8,
+    "dprice": 0.186,
+    "md_pts": 5.13,
+    "md_p90": 13.39,
+    "md_sd": 6.45,
+    "elite_own": 9,
+    "why": "16 min proj (bench, last 16), 0.33 PIR/min over 20 g · T3 vs VIR (DvP +1.8, win 47%) → 5.1",
+    "flags": "",
+    "captain": false,
+    "first_turn": 3,
+    "games_json": "[{\"turn\": 3, \"opp\": \"VIR\", \"home\": true, \"fp\": 5.13, \"sd\": 6.45, \"pw\": 0.468}]"
+   },
+   {
+    "role": "coach",
+    "name": "Anton Gavel",
+    "pos": "Head Coach",
+    "team": "BAY",
+    "quotation": 4.0,
+    "dprice": 0.0,
+    "md_pts": -6.74,
+    "md_p90": 9.42,
+    "md_sd": 12.61,
+    "elite_own": 0,
+    "why": "@ DUB: margin -11, win 18% → EV -6.7",
+    "flags": "coach",
+    "captain": false,
+    "first_turn": 3,
+    "games_json": "[{\"turn\": 3, \"opp\": \"DUB\", \"home\": false, \"fp\": -6.74, \"sd\": 12.0, \"pw\": 0.177}]"
+   }
+  ]
+ },
+ "between_nights": null,
+ "best": {
+  "expected": 151.9,
+  "inround_gain": 26.4,
+  "cost": 124.3,
+  "status": "Optimal",
+  "captain": "Joel Parra",
+  "coach": "Ibon Navarro",
+  "captain_plan": {
+   "start": "Joel Parra",
+   "fallback": "Moses Wright",
+   "fallback_id": "3843",
+   "threshold": 25.1,
+   "option": 0.3
+  },
+  "trades_out": [
+   {
+    "name": "Awudu Abass",
+    "pos": "Forward",
+    "team": "VIR",
+    "price": 4.8,
+    "md_pts": 5.81
+   },
+   {
+    "name": "Anton Gavel",
+    "pos": "Head Coach",
+    "team": "BAY",
+    "price": 4.0,
+    "md_pts": -6.74
+   },
+   {
+    "name": "Theo Maledon",
+    "pos": "Guard",
+    "team": "RMB",
+    "price": 15.6,
+    "md_pts": 19.55
+   },
+   {
+    "name": "Stefan Joksimovic",
+    "pos": "Forward",
+    "team": "KBA",
+    "price": 4.8,
+    "md_pts": 5.13
+   }
+  ],
+  "trades_in": [
+   {
+    "name": "Joel Parra",
+    "pos": "Forward",
+    "team": "BAR",
+    "price": 9.0,
+    "md_pts": 12.94
+   },
+   {
+    "name": "Ibon Navarro",
+    "pos": "Head Coach",
+    "team": "CZV",
+    "price": 7.3,
+    "md_pts": 16.59
+   },
+   {
+    "name": "Olivier Nkamhoua",
+    "pos": "Forward",
+    "team": "BAR",
+    "price": 7.1,
+    "md_pts": 8.95
+   },
+   {
+    "name": "Dario Brizuela",
+    "pos": "Guard",
+    "team": "BAR",
+    "price": 5.8,
+    "md_pts": 7.35
+   }
+  ],
+  "squad": [
+   {
+    "role": "starter",
+    "name": "Moses Wright",
+    "pos": "Center",
+    "team": "MIL",
+    "quotation": 18.2,
+    "dprice": 0.489,
+    "md_pts": 25.08,
+    "md_p90": 38.9,
+    "md_sd": 10.78,
+    "elite_own": 22,
+    "why": "27 min proj (starter, last 24), 0.79 PIR/min over 20 g · T2 vs HTA (DvP +0.6, win 56%) → 25.1",
+    "flags": "",
+    "captain": false,
+    "first_turn": 2,
+    "games_json": "[{\"turn\": 2, \"opp\": \"HTA\", \"home\": true, \"fp\": 25.08, \"sd\": 10.78, \"pw\": 0.555}]"
+   },
+   {
+    "role": "starter",
+    "name": "Carlik Jones",
+    "pos": "Guard",
+    "team": "PAR",
+    "quotation": 17.4,
+    "dprice": 0.291,
+    "md_pts": 21.86,
+    "md_p90": 35.0,
+    "md_sd": 10.25,
+    "elite_own": 14,
+    "why": "30 min proj (starter, last 32), 0.66 PIR/min over 20 g · T2 @ PAM (DvP +0.1, win 29%) → 21.9",
+    "flags": "",
+    "captain": false,
+    "first_turn": 2,
+    "games_json": "[{\"turn\": 2, \"opp\": \"PAM\", \"home\": false, \"fp\": 21.86, \"sd\": 10.25, \"pw\": 0.292}]"
+   },
+   {
+    "role": "starter",
+    "name": "Joel Parra",
+    "pos": "Forward",
+    "team": "BAR",
+    "quotation": 9.0,
+    "dprice": 0.418,
+    "md_pts": 12.94,
+    "md_p90": 23.93,
+    "md_sd": 8.57,
+    "elite_own": 2,
+    "why": "25 min proj (starter, last 26), 0.44 PIR/min over 19 g · T1 vs BES (DvP +2.5, win 71%) → 12.9",
+    "flags": "",
+    "captain": true,
+    "first_turn": 1,
+    "games_json": "[{\"turn\": 1, \"opp\": \"BES\", \"home\": true, \"fp\": 12.94, \"sd\": 8.57, \"pw\": 0.714}]"
+   },
+   {
+    "role": "starter",
+    "name": "Olivier Nkamhoua",
+    "pos": "Forward",
+    "team": "BAR",
+    "quotation": 7.1,
+    "dprice": 0.273,
+    "md_pts": 8.95,
+    "md_p90": 15.92,
+    "md_sd": 5.44,
+    "elite_own": 0,
+    "why": "16 min proj (bench, last 8), 0.48 PIR/min over 19 g · T1 vs BES (DvP +2.5, win 71%) → 9.0",
+    "flags": "",
+    "captain": false,
+    "first_turn": 1,
+    "games_json": "[{\"turn\": 1, \"opp\": \"BES\", \"home\": true, \"fp\": 8.95, \"sd\": 5.44, \"pw\": 0.714}]"
+   },
+   {
+    "role": "starter",
+    "name": "Dario Brizuela",
+    "pos": "Guard",
+    "team": "BAR",
+    "quotation": 5.8,
+    "dprice": 0.273,
+    "md_pts": 7.35,
+    "md_p90": 19.46,
+    "md_sd": 9.45,
+    "elite_own": 0,
+    "why": "19 min proj (bench, last 19), 0.31 PIR/min over 18 g · T1 vs BES (DvP +4.3, win 71%) → 7.4",
+    "flags": "",
+    "captain": false,
+    "first_turn": 1,
+    "games_json": "[{\"turn\": 1, \"opp\": \"BES\", \"home\": true, \"fp\": 7.35, \"sd\": 9.45, \"pw\": 0.714}]"
+   },
+   {
+    "role": "sixth",
+    "name": "Tyson Carter",
+    "pos": "Guard",
+    "team": "CZV",
+    "quotation": 9.7,
+    "dprice": 0.519,
+    "md_pts": 14.94,
+    "md_p90": 26.71,
+    "md_sd": 9.19,
+    "elite_own": 4,
+    "why": "23 min proj (starter, last 25), 0.53 PIR/min over 20 g · T3 vs ASV (DvP +3.8, win 90%) → 14.9",
+    "flags": "",
+    "captain": false,
+    "first_turn": 3,
+    "games_json": "[{\"turn\": 3, \"opp\": \"ASV\", \"home\": true, \"fp\": 14.94, \"sd\": 9.19, \"pw\": 0.898}]"
+   },
+   {
+    "role": "bench",
+    "name": "Sasha Vezenkov",
+    "pos": "Forward",
+    "team": "OLY",
+    "quotation": 20.4,
+    "dprice": 0.092,
+    "md_pts": 23.3,
+    "md_p90": 34.3,
+    "md_sd": 8.59,
+    "elite_own": 23,
+    "why": "27 min proj (starter, last 23), 0.77 PIR/min over 18 g · T2 @ MAD (DvP -0.2, win 57%) → 23.3",
+    "flags": "",
+    "captain": false,
+    "first_turn": 2,
+    "games_json": "[{\"turn\": 2, \"opp\": \"MAD\", \"home\": false, \"fp\": 23.3, \"sd\": 8.59, \"pw\": 0.572}]"
+   },
+   {
+    "role": "bench",
+    "name": "Aliou Diarra",
+    "pos": "Center",
+    "team": "VIR",
+    "quotation": 14.3,
+    "dprice": 0.503,
+    "md_pts": 20.43,
+    "md_p90": 29.17,
+    "md_sd": 6.82,
+    "elite_own": 17,
+    "why": "20 min proj (starter, last 21), 0.90 PIR/min over 20 g · T3 @ BAS (DvP +3.1, win 53%) → 20.4",
+    "flags": "",
+    "captain": false,
+    "first_turn": 3,
+    "games_json": "[{\"turn\": 3, \"opp\": \"BAS\", \"home\": false, \"fp\": 20.43, \"sd\": 6.82, \"pw\": 0.532}]"
+   },
+   {
+    "role": "bench",
+    "name": "Andres Feliz",
+    "pos": "Guard",
+    "team": "RMB",
+    "quotation": 10.6,
+    "dprice": 0.255,
+    "md_pts": 13.07,
+    "md_p90": 25.35,
+    "md_sd": 9.58,
+    "elite_own": 7,
+    "why": "24 min proj (bench, last 24), 0.56 PIR/min over 20 g · T2 vs OLY (DvP -5.1, win 43%) → 13.1",
+    "flags": "",
+    "captain": false,
+    "first_turn": 2,
+    "games_json": "[{\"turn\": 2, \"opp\": \"OLY\", \"home\": true, \"fp\": 13.07, \"sd\": 9.58, \"pw\": 0.428}]"
+   },
+   {
+    "role": "bench",
+    "name": "Nikos Rogkavopoulos",
+    "pos": "Forward",
+    "team": "PAO",
+    "quotation": 4.5,
+    "dprice": 0.27,
+    "md_pts": 5.71,
+    "md_p90": 14.41,
+    "md_sd": 6.79,
+    "elite_own": 13,
+    "why": "14 min proj (bench, last 16), 0.42 PIR/min over 13 g · T2 @ TEL (DvP +4.4, win 72%) → 5.7",
+    "flags": "",
+    "captain": false,
+    "first_turn": 2,
+    "games_json": "[{\"turn\": 2, \"opp\": \"TEL\", \"home\": false, \"fp\": 5.71, \"sd\": 6.79, \"pw\": 0.721}]"
+   },
+   {
+    "role": "coach",
+    "name": "Ibon Navarro",
+    "pos": "Head Coach",
+    "team": "CZV",
+    "quotation": 7.3,
+    "dprice": 0.0,
+    "md_pts": 16.59,
+    "md_p90": 32.75,
+    "md_sd": 12.61,
+    "elite_own": 1,
+    "why": "vs ASV: margin +15, win 90% → EV +16.6",
+    "flags": "coach",
+    "captain": false,
+    "first_turn": 3,
+    "games_json": "[{\"turn\": 3, \"opp\": \"ASV\", \"home\": true, \"fp\": 16.59, \"sd\": 12.0, \"pw\": 0.898}]"
+   }
+  ],
+  "plan": [
+   "Sasha Vezenkov (F, T2) is promoted from the bench in 100% of simulations",
+   "Andres Feliz (G, T2) is promoted from the bench in 72% of simulations",
+   "Aliou Diarra (C, T3) is promoted from the bench in 34% of simulations",
+   "captaincy is moved between nights in 65% of simulations"
+  ]
+ },
+ "variant": {
+  "mu_price": 8.0,
+  "expected": 164.0,
+  "price_gain": 3.38,
+  "cost": 124.3,
+  "status": "Optimal",
+  "captain": "Moses Wright",
+  "coach": "Ibon Navarro",
+  "differs": true,
+  "swaps": [],
+  "summary": "captain Joel Parra → Moses Wright for +12.1 pts and +0.0 credits",
+  "trades_out": [
+   {
+    "name": "Awudu Abass",
+    "pos": "Forward",
+    "team": "VIR",
+    "price": 4.8,
+    "md_pts": 5.81
+   },
+   {
+    "name": "Anton Gavel",
+    "pos": "Head Coach",
+    "team": "BAY",
+    "price": 4.0,
+    "md_pts": -6.74
+   },
+   {
+    "name": "Theo Maledon",
+    "pos": "Guard",
+    "team": "RMB",
+    "price": 15.6,
+    "md_pts": 19.55
+   },
+   {
+    "name": "Stefan Joksimovic",
+    "pos": "Forward",
+    "team": "KBA",
+    "price": 4.8,
+    "md_pts": 5.13
+   }
+  ],
+  "trades_in": [
+   {
+    "name": "Joel Parra",
+    "pos": "Forward",
+    "team": "BAR",
+    "price": 9.0,
+    "md_pts": 12.94
+   },
+   {
+    "name": "Ibon Navarro",
+    "pos": "Head Coach",
+    "team": "CZV",
+    "price": 7.3,
+    "md_pts": 16.59
+   },
+   {
+    "name": "Olivier Nkamhoua",
+    "pos": "Forward",
+    "team": "BAR",
+    "price": 7.1,
+    "md_pts": 8.95
+   },
+   {
+    "name": "Dario Brizuela",
+    "pos": "Guard",
+    "team": "BAR",
+    "price": 5.8,
+    "md_pts": 7.35
+   }
+  ],
+  "squad": [
+   {
+    "role": "starter",
+    "name": "Moses Wright",
+    "pos": "Center",
+    "team": "MIL",
+    "quotation": 18.2,
+    "dprice": 0.489,
+    "md_pts": 25.08,
+    "md_p90": 38.9,
+    "md_sd": 10.78,
+    "elite_own": 22,
+    "why": "27 min proj (starter, last 24), 0.79 PIR/min over 20 g · T2 vs HTA (DvP +0.6, win 56%) → 25.1",
+    "flags": "",
+    "captain": true,
+    "first_turn": 2,
+    "games_json": "[{\"turn\": 2, \"opp\": \"HTA\", \"home\": true, \"fp\": 25.08, \"sd\": 10.78, \"pw\": 0.555}]"
+   },
+   {
+    "role": "starter",
+    "name": "Carlik Jones",
+    "pos": "Guard",
+    "team": "PAR",
+    "quotation": 17.4,
+    "dprice": 0.291,
+    "md_pts": 21.86,
+    "md_p90": 35.0,
+    "md_sd": 10.25,
+    "elite_own": 14,
+    "why": "30 min proj (starter, last 32), 0.66 PIR/min over 20 g · T2 @ PAM (DvP +0.1, win 29%) → 21.9",
+    "flags": "",
+    "captain": false,
+    "first_turn": 2,
+    "games_json": "[{\"turn\": 2, \"opp\": \"PAM\", \"home\": false, \"fp\": 21.86, \"sd\": 10.25, \"pw\": 0.292}]"
+   },
+   {
+    "role": "starter",
+    "name": "Tyson Carter",
+    "pos": "Guard",
+    "team": "CZV",
+    "quotation": 9.7,
+    "dprice": 0.519,
+    "md_pts": 14.94,
+    "md_p90": 26.71,
+    "md_sd": 9.19,
+    "elite_own": 4,
+    "why": "23 min proj (starter, last 25), 0.53 PIR/min over 20 g · T3 vs ASV (DvP +3.8, win 90%) → 14.9",
+    "flags": "",
+    "captain": false,
+    "first_turn": 3,
+    "games_json": "[{\"turn\": 3, \"opp\": \"ASV\", \"home\": true, \"fp\": 14.94, \"sd\": 9.19, \"pw\": 0.898}]"
+   },
+   {
+    "role": "starter",
+    "name": "Joel Parra",
+    "pos": "Forward",
+    "team": "BAR",
+    "quotation": 9.0,
+    "dprice": 0.418,
+    "md_pts": 12.94,
+    "md_p90": 23.93,
+    "md_sd": 8.57,
+    "elite_own": 2,
+    "why": "25 min proj (starter, last 26), 0.44 PIR/min over 19 g · T1 vs BES (DvP +2.5, win 71%) → 12.9",
+    "flags": "",
+    "captain": false,
+    "first_turn": 1,
+    "games_json": "[{\"turn\": 1, \"opp\": \"BES\", \"home\": true, \"fp\": 12.94, \"sd\": 8.57, \"pw\": 0.714}]"
+   },
+   {
+    "role": "starter",
+    "name": "Olivier Nkamhoua",
+    "pos": "Forward",
+    "team": "BAR",
+    "quotation": 7.1,
+    "dprice": 0.273,
+    "md_pts": 8.95,
+    "md_p90": 15.92,
+    "md_sd": 5.44,
+    "elite_own": 0,
+    "why": "16 min proj (bench, last 8), 0.48 PIR/min over 19 g · T1 vs BES (DvP +2.5, win 71%) → 9.0",
+    "flags": "",
+    "captain": false,
+    "first_turn": 1,
+    "games_json": "[{\"turn\": 1, \"opp\": \"BES\", \"home\": true, \"fp\": 8.95, \"sd\": 5.44, \"pw\": 0.714}]"
+   },
+   {
+    "role": "sixth",
+    "name": "Dario Brizuela",
+    "pos": "Guard",
+    "team": "BAR",
+    "quotation": 5.8,
+    "dprice": 0.273,
+    "md_pts": 7.35,
+    "md_p90": 19.46,
+    "md_sd": 9.45,
+    "elite_own": 0,
+    "why": "19 min proj (bench, last 19), 0.31 PIR/min over 18 g · T1 vs BES (DvP +4.3, win 71%) → 7.4",
+    "flags": "",
+    "captain": false,
+    "first_turn": 1,
+    "games_json": "[{\"turn\": 1, \"opp\": \"BES\", \"home\": true, \"fp\": 7.35, \"sd\": 9.45, \"pw\": 0.714}]"
+   },
+   {
+    "role": "bench",
+    "name": "Sasha Vezenkov",
+    "pos": "Forward",
+    "team": "OLY",
+    "quotation": 20.4,
+    "dprice": 0.092,
+    "md_pts": 23.3,
+    "md_p90": 34.3,
+    "md_sd": 8.59,
+    "elite_own": 23,
+    "why": "27 min proj (starter, last 23), 0.77 PIR/min over 18 g · T2 @ MAD (DvP -0.2, win 57%) → 23.3",
+    "flags": "",
+    "captain": false,
+    "first_turn": 2,
+    "games_json": "[{\"turn\": 2, \"opp\": \"MAD\", \"home\": false, \"fp\": 23.3, \"sd\": 8.59, \"pw\": 0.572}]"
+   },
+   {
+    "role": "bench",
+    "name": "Aliou Diarra",
+    "pos": "Center",
+    "team": "VIR",
+    "quotation": 14.3,
+    "dprice": 0.503,
+    "md_pts": 20.43,
+    "md_p90": 29.17,
+    "md_sd": 6.82,
+    "elite_own": 17,
+    "why": "20 min proj (starter, last 21), 0.90 PIR/min over 20 g · T3 @ BAS (DvP +3.1, win 53%) → 20.4",
+    "flags": "",
+    "captain": false,
+    "first_turn": 3,
+    "games_json": "[{\"turn\": 3, \"opp\": \"BAS\", \"home\": false, \"fp\": 20.43, \"sd\": 6.82, \"pw\": 0.532}]"
+   },
+   {
+    "role": "bench",
+    "name": "Andres Feliz",
+    "pos": "Guard",
+    "team": "RMB",
+    "quotation": 10.6,
+    "dprice": 0.255,
+    "md_pts": 13.07,
+    "md_p90": 25.35,
+    "md_sd": 9.58,
+    "elite_own": 7,
+    "why": "24 min proj (bench, last 24), 0.56 PIR/min over 20 g · T2 vs OLY (DvP -5.1, win 43%) → 13.1",
+    "flags": "",
+    "captain": false,
+    "first_turn": 2,
+    "games_json": "[{\"turn\": 2, \"opp\": \"OLY\", \"home\": true, \"fp\": 13.07, \"sd\": 9.58, \"pw\": 0.428}]"
+   },
+   {
+    "role": "bench",
+    "name": "Nikos Rogkavopoulos",
+    "pos": "Forward",
+    "team": "PAO",
+    "quotation": 4.5,
+    "dprice": 0.27,
+    "md_pts": 5.71,
+    "md_p90": 14.41,
+    "md_sd": 6.79,
+    "elite_own": 13,
+    "why": "14 min proj (bench, last 16), 0.42 PIR/min over 13 g · T2 @ TEL (DvP +4.4, win 72%) → 5.7",
+    "flags": "",
+    "captain": false,
+    "first_turn": 2,
+    "games_json": "[{\"turn\": 2, \"opp\": \"TEL\", \"home\": false, \"fp\": 5.71, \"sd\": 6.79, \"pw\": 0.721}]"
+   },
+   {
+    "role": "coach",
+    "name": "Ibon Navarro",
+    "pos": "Head Coach",
+    "team": "CZV",
+    "quotation": 7.3,
+    "dprice": 0.0,
+    "md_pts": 16.59,
+    "md_p90": 32.75,
+    "md_sd": 12.61,
+    "elite_own": 1,
+    "why": "vs ASV: margin +15, win 90% → EV +16.6",
+    "flags": "coach",
+    "captain": false,
+    "first_turn": 3,
+    "games_json": "[{\"turn\": 3, \"opp\": \"ASV\", \"home\": true, \"fp\": 16.59, \"sd\": 12.0, \"pw\": 0.898}]"
+   }
+  ]
+ },
+ "rule_costs": [
+  {
+   "rule": "availability gate (games / chance to play)",
+   "d_pts": 12.1,
+   "out": [],
+   "in": []
+  },
+  {
+   "rule": "trade hurdle",
+   "d_pts": 12.1,
+   "out": [],
+   "in": []
+  },
+  {
+   "rule": "club cap penalty (>3 per club)",
+   "d_pts": 12.1,
+   "out": [],
+   "in": []
+  },
+  {
+   "rule": "bench price floor penalty",
+   "d_pts": 0.0,
+   "out": [],
+   "in": []
+  },
+  {
+   "rule": "night balance",
+   "d_pts": 22.8,
+   "out": [
+    "Dario Brizuela",
+    "Joel Parra",
+    "Olivier Nkamhoua",
+    "Sasha Vezenkov"
+   ],
+   "in": [
+    "Awudu Abass",
+    "Azuolas Tubelis",
+    "Marius Grigonis",
+    "Theo Maledon"
+   ]
+  },
+  {
+   "rule": "3-matchday horizon (this matchday only)",
+   "d_pts": 14.5,
+   "out": [
+    "Andres Feliz",
+    "Olivier Nkamhoua"
+   ],
+   "in": [
+    "Awudu Abass",
+    "Kevin Punter"
+   ]
+  }
+ ],
+ "blocked": [],
+ "top_value": {
+  "Guard": [
+   {
+    "name": "Shaquielle Mckissic",
+    "team": "OLY",
+    "price": 6.7,
+    "md_pts": 10.03,
+    "elite_own": 0,
+    "flags": ""
+   },
+   {
+    "name": "Chris Jones",
+    "team": "CZV",
+    "price": 14.3,
+    "md_pts": 19.71,
+    "elite_own": 18,
+    "flags": ""
+   },
+   {
+    "name": "Devon Hall",
+    "team": "MIL",
+    "price": 10.0,
+    "md_pts": 13.66,
+    "elite_own": 1,
+    "flags": ""
+   },
+   {
+    "name": "Cory Joseph",
+    "team": "OLY",
+    "price": 7.8,
+    "md_pts": 10.15,
+    "elite_own": 2,
+    "flags": ""
+   },
+   {
+    "name": "David Kramer",
+    "team": "CZV",
+    "price": 4.6,
+    "md_pts": 5.93,
+    "elite_own": 0,
+    "flags": ""
+   }
+  ],
+  "Forward": [
+   {
+    "name": "Semi Ojeleye",
+    "team": "CZV",
+    "price": 7.4,
+    "md_pts": 11.09,
+    "elite_own": 0,
+    "flags": ""
+   },
+   {
+    "name": "Joel Parra",
+    "team": "BAR",
+    "price": 9.0,
+    "md_pts": 12.94,
+    "elite_own": 2,
+    "flags": ""
+   },
+   {
+    "name": "Ognjen Dobric",
+    "team": "CZV",
+    "price": 4.8,
+    "md_pts": 6.65,
+    "elite_own": 3,
+    "flags": ""
+   },
+   {
+    "name": "Eleftherios Mantzoukas",
+    "team": "PAO",
+    "price": 4.0,
+    "md_pts": 5.44,
+    "elite_own": 0,
+    "flags": ""
+   },
+   {
+    "name": "Marius Grigonis",
+    "team": "ZAL",
+    "price": 8.0,
+    "md_pts": 10.84,
+    "elite_own": 1,
+    "flags": ""
+   }
+  ],
+  "Center": [
+   {
+    "name": "Dain Dainja",
+    "team": "BAR",
+    "price": 9.0,
+    "md_pts": 12.96,
+    "elite_own": 1,
+    "flags": ""
+   },
+   {
+    "name": "Christian Koloko",
+    "team": "CZV",
+    "price": 9.2,
+    "md_pts": 12.28,
+    "elite_own": 0,
+    "flags": ""
+   },
+   {
+    "name": "Jasiel Rivero",
+    "team": "VBC",
+    "price": 7.9,
+    "md_pts": 10.28,
+    "elite_own": 0,
+    "flags": ""
+   },
+   {
+    "name": "Kenan Kamenjas",
+    "team": "KBA",
+    "price": 7.3,
+    "md_pts": 9.45,
+    "elite_own": 2,
+    "flags": ""
+   },
+   {
+    "name": "Mfiondu Kabengele",
+    "team": "DUB",
+    "price": 15.8,
+    "md_pts": 20.17,
+    "elite_own": 0,
+    "flags": ""
+   }
+  ]
+ },
+ "flags": []
+}

@@ -1,4 +1,4 @@
-## run reason: manual  (deadline 2027-01-06T19:29:00+00:00, 147.79 h away)
+## run reason: manual  (deadline 2027-01-06T19:29:00+00:00, 146.39 h away)
 ## pull-official
 E2026: 200 games played, 0 box scores fetched now
 
@@ -207,8 +207,8 @@ projected >= 15 min 2608       6.05       0.378           6.25           0.339
 5.91            0.413
 
 ## recommend
-                ^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/euroleague-fantasy-agent/euroleague-fantasy-agent/src/elfa/model/inround.py", line 59, in simulate
-    real[i, g["turn"]] = rng.normal(g["fp"], g["sd"])
-    ~~~~^^^^^^^^^^^^^^
-IndexError: index 3 is out of bounds for axis 1 with size 3
+- Trade discipline: each incoming player must clear 2.0 pts + 0.00×sd; no 
+trade-ins with < 3 season games (unless ≥ 2 games and ≥ 20 projected minutes) or
+< 70% to play (objective discount on this squad: 8.0; not deducted from the 
+expected points).
+- Optimiser status: Optimal / Optimal (night-balance relaxed).
