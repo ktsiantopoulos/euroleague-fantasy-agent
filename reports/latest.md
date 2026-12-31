@@ -1,6 +1,6 @@
-## run reason: manual  (deadline 2027-01-06T19:29:00+00:00, 150.79 h away)
+## run reason: manual  (deadline 2027-01-06T19:29:00+00:00, 149.79 h away)
 ## pull-official
-E2026: 200 games played, 5 box scores fetched now
+E2026: 200 games played, 0 box scores fetched now
 
 ## pull-platform
 pulled -> 
@@ -182,7 +182,7 @@ learn: train R4-R18, hold-out R19, R20
 health: no drift flags
 
 ## top-100
-top-100: 262 roster previews fetched now
+top-100: 0 roster previews fetched now
 # Top-376 managers — matchdays 1–20
 
 ## Ownership in the top 376, matchday 20

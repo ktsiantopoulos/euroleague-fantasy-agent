@@ -23,7 +23,7 @@
 | Evan Fournier | G | OLY | 11.6 | 5 | 17 | 0 |
 | Gabriele Procida | F | RMB | 6.7 | 5 | 13 | 0 |
 | Chima Moneke | F | CZV | 15.1 | 5 | 10 | 4 |
-| Tyson Carter | G | CZV | 9.3 | 4 | 11 | 0 |
+| Tyson Carter | G | CZV | 9.3 | 4 | 12 | 0 |
 
 **Most over-owned by the elite vs the crowd** (where their edge is): Georgios Bartzokas (+9 pp), Mikael Jantunen (+3 pp), Dan Oturu (+3 pp), Perry Dozier (+2 pp), Metecan Birsen (+0 pp), Daulton Hommes (+0 pp), Dylan Osetkowski (+0 pp), Reggie Perry (+0 pp)
 
