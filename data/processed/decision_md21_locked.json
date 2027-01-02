@@ -1,6 +1,6 @@
 {
  "matchday": 21,
- "frozen_utc": "2026-12-31T17:12:47Z",
+ "frozen_utc": "2027-01-02T20:41:15Z",
  "lock_utc": "2027-01-06T19:29:00Z",
  "budget": 124.3,
  "trades_left": 4,
@@ -18,7 +18,7 @@
   "8644"
  ],
  "hold": {
-  "expected": 154.7,
+  "expected": 153.5,
   "captain": "Moses Wright",
   "squad": [
    {
@@ -27,7 +27,7 @@
     "pos": "Center",
     "role": "starter",
     "captain": true,
-    "md_pts": 25.08,
+    "md_pts": 25.09,
     "md_sd": 10.78
    },
    {
@@ -36,7 +36,7 @@
     "pos": "Forward",
     "role": "starter",
     "captain": false,
-    "md_pts": 23.3,
+    "md_pts": 23.18,
     "md_sd": 8.59
    },
    {
@@ -45,7 +45,7 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 21.86,
+    "md_pts": 21.87,
     "md_sd": 10.25
    },
    {
@@ -54,7 +54,7 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 19.55,
+    "md_pts": 19.65,
     "md_sd": 9.45
    },
    {
@@ -63,7 +63,7 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 14.94,
+    "md_pts": 14.83,
     "md_sd": 9.19
    },
    {
@@ -72,7 +72,7 @@
     "pos": "Guard",
     "role": "sixth",
     "captain": false,
-    "md_pts": 13.07,
+    "md_pts": 13.13,
     "md_sd": 9.58
    },
    {
@@ -117,7 +117,7 @@
     "pos": "Head Coach",
     "role": "coach",
     "captain": false,
-    "md_pts": -6.74,
+    "md_pts": -7.83,
     "md_sd": 12.61
    }
   ],
@@ -125,12 +125,12 @@
    "start": "Moses Wright",
    "fallback": "Tyson Carter",
    "fallback_id": "7217",
-   "threshold": 14.9,
-   "option": 1.0
+   "threshold": 14.8,
+   "option": 0.98
   }
  },
  "best": {
-  "expected": 151.9,
+  "expected": 150.2,
   "captain": "Joel Parra",
   "squad": [
    {
@@ -139,7 +139,7 @@
     "pos": "Center",
     "role": "starter",
     "captain": false,
-    "md_pts": 25.08,
+    "md_pts": 25.09,
     "md_sd": 10.78
    },
    {
@@ -148,7 +148,7 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 21.86,
+    "md_pts": 21.87,
     "md_sd": 10.25
    },
    {
@@ -157,7 +157,7 @@
     "pos": "Forward",
     "role": "starter",
     "captain": true,
-    "md_pts": 12.94,
+    "md_pts": 12.96,
     "md_sd": 8.57
    },
    {
@@ -166,7 +166,7 @@
     "pos": "Forward",
     "role": "starter",
     "captain": false,
-    "md_pts": 8.95,
+    "md_pts": 8.96,
     "md_sd": 5.44
    },
    {
@@ -175,7 +175,7 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 7.35,
+    "md_pts": 7.36,
     "md_sd": 9.45
    },
    {
@@ -184,7 +184,7 @@
     "pos": "Guard",
     "role": "sixth",
     "captain": false,
-    "md_pts": 14.94,
+    "md_pts": 14.83,
     "md_sd": 9.19
    },
    {
@@ -193,7 +193,7 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 23.3,
+    "md_pts": 23.18,
     "md_sd": 8.59
    },
    {
@@ -211,7 +211,7 @@
     "pos": "Guard",
     "role": "bench",
     "captain": false,
-    "md_pts": 13.07,
+    "md_pts": 13.13,
     "md_sd": 9.58
    },
    {
@@ -229,7 +229,7 @@
     "pos": "Head Coach",
     "role": "coach",
     "captain": false,
-    "md_pts": 16.59,
+    "md_pts": 14.99,
     "md_sd": 12.61
    }
   ],
@@ -241,10 +241,10 @@
    "option": 0.3
   },
   "trades_out": [
-   "Awudu Abass",
    "Anton Gavel",
-   "Theo Maledon",
-   "Stefan Joksimovic"
+   "Awudu Abass",
+   "Stefan Joksimovic",
+   "Theo Maledon"
   ],
   "trades_in": [
    "Joel Parra",
@@ -252,7 +252,7 @@
    "Olivier Nkamhoua",
    "Dario Brizuela"
   ],
-  "price_gain": 3.38
+  "price_gain": 3.37
  },
  "params": {
   "w_minutes": [
@@ -290,10 +290,10 @@
    "start": "Moses Wright",
    "fallback": "Tyson Carter",
    "fallback_id": "7217",
-   "threshold": 14.9,
-   "option": 1.0
+   "threshold": 14.8,
+   "option": 0.98
   },
-  "expected": 164.0,
+  "expected": 162.4,
   "captain": "Moses Wright",
   "squad": [
    {
@@ -302,7 +302,7 @@
     "pos": "Center",
     "role": "starter",
     "captain": true,
-    "md_pts": 25.08,
+    "md_pts": 25.09,
     "md_sd": 10.78
    },
    {
@@ -311,7 +311,7 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 21.86,
+    "md_pts": 21.87,
     "md_sd": 10.25
    },
    {
@@ -320,7 +320,7 @@
     "pos": "Guard",
     "role": "starter",
     "captain": false,
-    "md_pts": 14.94,
+    "md_pts": 14.83,
     "md_sd": 9.19
    },
    {
@@ -329,26 +329,26 @@
     "pos": "Forward",
     "role": "starter",
     "captain": false,
-    "md_pts": 12.94,
+    "md_pts": 12.96,
     "md_sd": 8.57
-   },
-   {
-    "platform_id": "11502",
-    "name": "Olivier Nkamhoua",
-    "pos": "Forward",
-    "role": "starter",
-    "captain": false,
-    "md_pts": 8.95,
-    "md_sd": 5.44
    },
    {
     "platform_id": "3967",
     "name": "Dario Brizuela",
     "pos": "Guard",
+    "role": "starter",
+    "captain": false,
+    "md_pts": 7.36,
+    "md_sd": 9.45
+   },
+   {
+    "platform_id": "11502",
+    "name": "Olivier Nkamhoua",
+    "pos": "Forward",
     "role": "sixth",
     "captain": false,
-    "md_pts": 7.35,
-    "md_sd": 9.45
+    "md_pts": 8.96,
+    "md_sd": 5.44
    },
    {
     "platform_id": "3766",
@@ -356,7 +356,7 @@
     "pos": "Forward",
     "role": "bench",
     "captain": false,
-    "md_pts": 23.3,
+    "md_pts": 23.18,
     "md_sd": 8.59
    },
    {
@@ -374,7 +374,7 @@
     "pos": "Guard",
     "role": "bench",
     "captain": false,
-    "md_pts": 13.07,
+    "md_pts": 13.13,
     "md_sd": 9.58
    },
    {
@@ -392,15 +392,15 @@
     "pos": "Head Coach",
     "role": "coach",
     "captain": false,
-    "md_pts": 16.59,
+    "md_pts": 14.99,
     "md_sd": 12.61
    }
   ],
   "trades_out": [
-   "Awudu Abass",
    "Anton Gavel",
-   "Theo Maledon",
-   "Stefan Joksimovic"
+   "Awudu Abass",
+   "Stefan Joksimovic",
+   "Theo Maledon"
   ],
   "trades_in": [
    "Joel Parra",
@@ -408,6 +408,6 @@
    "Olivier Nkamhoua",
    "Dario Brizuela"
   ],
-  "price_gain": 3.38
+  "price_gain": 3.37
  }
 }

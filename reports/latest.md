@@ -1,4 +1,4 @@
-## run reason: manual  (deadline 2027-01-06T19:29:00+00:00, 146.39 h away)
+## run reason: manual  (deadline 2027-01-06T19:29:00+00:00, 95.04 h away)
 ## pull-official
 E2026: 200 games played, 0 box scores fetched now
 
@@ -193,7 +193,7 @@ top-100: 0 roster previews fetched now
 | Sasha Vezenkov | F | OLY | 19.8 | 23 | 38 | 49 |
 | Moses Wright | C | MIL | 17.7 | 22 | 28 | 7 |
 | Chris Jones | G | CZV | 14.2 | 18 | 24 | 5 |
-| Georgios Bartzokas | H | OLY | 10.8 | 17 | 8 | 0 |
+| Georgios Bartzokas | H | OLY | 10.8 | 17 | 7 | 0 |
 | Aliou Diarra | C | VIR | 14.3 | 17 | 36 | 0 |
 
 ## backtest

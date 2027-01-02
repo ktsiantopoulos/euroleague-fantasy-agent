@@ -8,24 +8,24 @@
 | Sasha Vezenkov | F | OLY | 19.8 | 23 | 38 | 49 |
 | Moses Wright | C | MIL | 17.7 | 22 | 28 | 7 |
 | Chris Jones | G | CZV | 14.2 | 18 | 24 | 5 |
-| Georgios Bartzokas | H | OLY | 10.8 | 17 | 8 | 0 |
+| Georgios Bartzokas | H | OLY | 10.8 | 17 | 7 | 0 |
 | Aliou Diarra | C | VIR | 14.3 | 17 | 36 | 0 |
 | Carlik Jones | G | PAR | 17.0 | 14 | 28 | 22 |
 | Nikos Rogkavopoulos | F | PAO | 4.6 | 13 | 15 | 0 |
-| Mikael Jantunen | F | RMB | 6.7 | 12 | 9 | 0 |
-| Azuolas Tubelis | F | ZAL | 13.9 | 10 | 25 | 0 |
+| Mikael Jantunen | F | RMB | 6.7 | 12 | 8 | 0 |
+| Azuolas Tubelis | F | ZAL | 13.9 | 10 | 24 | 0 |
 | Stefan Joksimovic | F | KBA | 4.9 | 9 | 18 | 0 |
 | Dan Oturu | C | HTA | 14.4 | 9 | 6 | 0 |
-| Sergio Scariolo | H | HTA | 6.6 | 8 | 12 | 0 |
+| Sergio Scariolo | H | HTA | 6.6 | 8 | 11 | 0 |
 | Andres Feliz | G | RMB | 10.2 | 7 | 14 | 0 |
 | Awudu Abass | F | VIR | 5.0 | 5 | 7 | 0 |
 | Perry Dozier | G | EFS | 5.3 | 5 | 3 | 0 |
-| Evan Fournier | G | OLY | 11.6 | 5 | 17 | 0 |
-| Gabriele Procida | F | RMB | 6.7 | 5 | 13 | 0 |
+| Evan Fournier | G | OLY | 11.6 | 5 | 16 | 0 |
+| Gabriele Procida | F | RMB | 6.7 | 5 | 12 | 0 |
 | Chima Moneke | F | CZV | 15.1 | 5 | 10 | 4 |
 | Tyson Carter | G | CZV | 9.3 | 4 | 12 | 0 |
 
-**Most over-owned by the elite vs the crowd** (where their edge is): Georgios Bartzokas (+9 pp), Mikael Jantunen (+3 pp), Dan Oturu (+3 pp), Perry Dozier (+2 pp), Metecan Birsen (+0 pp), Daulton Hommes (+0 pp), Dylan Osetkowski (+0 pp), Reggie Perry (+0 pp)
+**Most over-owned by the elite vs the crowd** (where their edge is): Georgios Bartzokas (+10 pp), Mikael Jantunen (+4 pp), Dan Oturu (+3 pp), Perry Dozier (+2 pp), Metecan Birsen (+0 pp), Daulton Hommes (+0 pp), Dylan Osetkowski (+0 pp), Reggie Perry (+0 pp)
 
 ## Captain choices (top 3 per matchday)
 - MD1: Sasha Vezenkov (239), Jonas Valanciunas (40), Mathias Lessort (28)
