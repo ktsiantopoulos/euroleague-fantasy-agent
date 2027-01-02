@@ -1,29 +1,29 @@
-"""One-off: can the GitHub runner reach the injury pages, and how are they built?"""
-import re
+"""One-off: fetch candidate injury pages from the runner and keep them for parser work (temporary branch)."""
+import pathlib
 import requests
 
 UA = {"User-Agent": "elfa/0.1 (personal fantasy tooling)"}
-URLS = [
-    "https://basketnews.com/robots.txt",
-    "https://basketnews.com/news-212393-euroleague-injury-report-updated.html",
-    "https://www.euroleaguebasketball.net/robots.txt",
-    "https://www.euroleaguebasketball.com/en/news/injury-report-round-20-el2627",
-    "https://www.pirscout.com/robots.txt",
-    "https://www.pirscout.com/en/injuries",
-    "https://basketballsphere.com/robots.txt",
-    "https://basketballsphere.com/en/injuries/euroleague/",
-]
-for u in URLS:
+URLS = {
+    "basketnews": "https://basketnews.com/news-212393-euroleague-injury-report-updated.html",
+    "bsphere": "https://basketballsphere.com/en/injuries/euroleague/",
+    "official": "https://www.euroleaguebasketball.com/en/news/injury-report-round-20-el2627",
+    "official21": "https://www.euroleaguebasketball.com/en/news/injury-report-round-21-el2627",
+    "official_robots": "https://www.euroleaguebasketball.com/robots.txt",
+    "ebs": "https://eurobasketstats.com/en/injury-report/",
+    "ebs_robots": "https://eurobasketstats.com/robots.txt",
+    "efh": "https://eurofantasyhoops.com/injuries/",
+    "efh_robots": "https://eurofantasyhoops.com/robots.txt",
+    "rotowire": "https://www.rotowire.com/euro/news.php?view=injuries",
+    "rotowire_robots": "https://www.rotowire.com/robots.txt",
+}
+out = pathlib.Path("probe")
+out.mkdir(exist_ok=True)
+for name, u in URLS.items():
     try:
         r = requests.get(u, headers=UA, timeout=30)
     except requests.RequestException as e:
-        print("=====", u, type(e).__name__)
+        print("=====", name, type(e).__name__)
         continue
-    print("=====", u, r.status_code, len(r.text))
-    if u.endswith("robots.txt"):
-        print(r.text[:1200])
-        continue
-    m = re.search(r"Larkin|Bolmaro|Marinkovic", r.text)
-    if m:
-        print(r.text[max(0, m.start() - 1500): m.start() + 1200])
-    print("tables:", r.text.count("<table"), "rows:", r.text.count("<tr"), "json-ld:", r.text.count("ld+json"), "next-data:", "__NEXT_DATA__" in r.text)
+    print("=====", name, r.status_code, len(r.text))
+    if r.ok:
+        (out / f"{name}.html").write_text(r.text, encoding="utf-8")

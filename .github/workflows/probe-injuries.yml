@@ -2,9 +2,15 @@ name: probe-injuries
 on:
   push:
     branches: [injury-probe]
+    paths: [scripts/probe_injuries.py]
+permissions:
+  contents: write
 jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - run: pip install requests && python scripts/probe_injuries.py
+      - run: |
+          git config user.name elfa-bot && git config user.email elfa-bot@users.noreply.github.com
+          git add -f probe && git commit -qm "probe: pages" && git push
