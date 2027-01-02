@@ -119,6 +119,12 @@ jobs:
           echo -e "\n## pull-external" | tee -a reports/latest.md
           elfa pull-external 2>&1 | tee -a reports/latest.md || true
 
+      - name: Injury reports (third party)
+        if: steps.gate.outputs.run == 'true' && (env.FANTAKING_TOKEN != '')
+        run: |
+          echo -e "\n## pull-injuries" | tee -a reports/latest.md
+          elfa pull-injuries 2>&1 | tee -a reports/latest.md || true
+
       - name: Build features and maps
         if: steps.gate.outputs.run == 'true' && (env.FANTAKING_TOKEN != '')
         run: |

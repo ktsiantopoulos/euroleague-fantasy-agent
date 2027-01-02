@@ -249,6 +249,8 @@ def project(
         flags = []
         if pos != "Head Coach" and (fl := availability_flag(m.get("is_injured"), prob_play)):
             flags.append(fl)
+        if m.get("injury_note"):
+            flags.append(f"reports - {m['injury_note']}")
         prob_platform = prob_play                    # the flag, the gate and the output keep the platform's value ...
         prob_play = effective_prob_play(prob_play)   # ... the points use the haircut one
         why = []

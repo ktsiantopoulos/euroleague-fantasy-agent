@@ -98,6 +98,16 @@ def pull_external():
     rprint("price base: " + ", ".join(f"{k} {v}" for k, v in pb.source.value_counts().items()))
 
 
+@app.command("pull-injuries")
+def pull_injuries():
+    """Combine third-party injury reports for the current matchday (data/external/injuries.csv)."""
+    from elfa.ingest import injuries
+    from elfa.report.recommend import load_latest_market
+
+    md_number, market, _cfg = load_latest_market()
+    injuries.pull(market, md_number)
+
+
 @app.command("probe-trend")
 def probe_trend(ids: str = typer.Option("3766,7424,3850", help="comma-separated platform player ids")):
     """Dump raw /trend, /profile and /upcoming-matches responses for a few players (looking for a price series)."""

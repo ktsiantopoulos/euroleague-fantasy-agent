@@ -14,6 +14,7 @@ from elfa.features.dvp import attach_positions, compute_dvp, dvp_summary
 from elfa.features.mapping import load_latest_market
 from elfa.features.matchdays import matchday_turns
 from elfa.features.trade_windows import FULL_HORIZON, horizon_length, next_window
+from elfa.ingest import injuries
 from elfa.ingest.odds import fetch_odds, odds_dir
 from elfa.model.baseline import changes_between, trade_baseline
 from elfa.model.inround import between_nights, between_nights_lines, realised_from_boxscores, simulate
@@ -182,6 +183,7 @@ def _stale_warning(md_number: int, first: list, cfg: dict) -> list[str]:
 def recommend(horizon_rounds: tuple[int, int, int] | None = None, mu_price: float | None = None, params: Params | None = None,
               keep: list[str] | None = None) -> Path:
     md_number, market, cfg = load_latest_market()
+    market = injuries.apply(market, md_number)                       # outside injury reports, most cautious wins
     md_dir = RAW / "fantaking" / f"md_{md_number:02d}"
     roster = json.loads((md_dir / "roster.json").read_text(encoding="utf-8"))
     tmd = json.loads((md_dir / "team_matchday.json").read_text(encoding="utf-8"))
